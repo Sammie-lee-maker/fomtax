@@ -1,188 +1,2437 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#101b27"><title>FOMTAX | Investing in Lasting Value</title><meta name="description" content="Auren Capital — a modern investment firm focused on thoughtful capital allocation, enduring partnerships and long-term value creation."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet"><style>
-:root{--navy:#101b27;--navy2:#172635;--navy3:#203346;--gold:#b69a69;--gold-light:#d4bd91;--cream:#f5f3ee;--white:#ffffff;--muted:#858d91;--ink:#17232d;--line:rgba(182,154,105,.35);--serif:"Playfair Display",Georgia,serif;--sans:"Manrope",sans-serif;--body:"DM Sans",sans-serif;--container:1280px;}*{margin:0;padding:0;box-sizing:border-box;}html{scroll-behavior:smooth;scroll-padding-top:90px;}body{font-family:var(--body);background:var(--cream);color:var(--ink);overflow-x:hidden;}body.menu-open{overflow:hidden;}a{text-decoration:none;color:inherit;}button{font:inherit;}img{display:block;width:100%;object-fit:cover;}.container{width:min(var(--container),calc(100% - 100px));margin:auto;}.eyebrow{display:flex;align-items:center;gap:13px;color:var(--gold);text-transform:uppercase;letter-spacing:2.8px;font-size:10px;font-weight:700;}.eyebrow::before{content:"";width:29px;height:1px;background:currentColor;}.section-heading{font-family:var(--serif);font-weight:400;font-size:clamp(36px,4.4vw,62px);line-height:1.13;letter-spacing:-1.6px;}.section-heading em{color:var(--gold);font-weight:400;}.section-description{color:#777f82;font-size:14px;line-height:1.95;max-width:500px;}.gold-link{display:inline-flex;align-items:center;gap:17px;color:var(--gold);text-transform:uppercase;font-size:10px;font-weight:700;letter-spacing:1.6px;transition:gap .3s;}.gold-link:hover{gap:25px;}.gold-link span{font-size:20px;line-height:10px;}.btn{display:inline-flex;justify-content:center;align-items:center;gap:18px;padding:17px 24px;font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;transition:.35s ease;border:1px solid var(--gold);cursor:pointer;}.btn-gold{color:var(--navy);background:var(--gold);}.btn-gold:hover{background:var(--gold-light);border-color:var(--gold-light);transform:translateY(-3px);}.btn-outline{color:white;border-color:rgba(255,255,255,.5);background:transparent;}.btn-outline:hover{background:white;color:var(--navy);}.btn-dark{background:var(--navy);color:white;}.btn-dark:hover{background:var(--gold);color:var(--navy);}.header{height:88px;position:fixed;z-index:1000;top:0;left:0;width:100%;display:flex;align-items:center;transition:.4s ease;border-bottom:1px solid rgba(255,255,255,.15);}.header.scrolled{height:74px;background:rgba(16,27,39,.97);backdrop-filter:blur(18px);border-color:rgba(182,154,105,.18);box-shadow:0 8px 30px rgba(0,0,0,.12);}.nav-wrap{display:flex;align-items:center;justify-content:space-between;width:min(1450px,calc(100% - 90px));margin:auto;}.brand{display:flex;align-items:center;gap:13px;color:white;min-width:195px;}.brand-mark{width:38px;height:38px;border:1px solid var(--gold);color:var(--gold);display:grid;place-items:center;font-family:var(--serif);font-size:23px;transform:rotate(45deg);}.brand-mark span{transform:rotate(-45deg);}.brand-name{font-family:var(--serif);font-size:21px;letter-spacing:2px;line-height:1;}.brand-sub{display:block;font-family:var(--sans);font-size:7px;letter-spacing:3.2px;margin-top:7px;color:var(--gold-light);}.nav-links{display:flex;align-items:center;gap:25px;}.nav-links a{color:rgba(255,255,255,.82);font-size:9px;text-transform:uppercase;letter-spacing:1.05px;font-weight:600;position:relative;white-space:nowrap;transition:color .3s;}.nav-links a::after{content:"";position:absolute;bottom:-9px;left:0;width:0;height:1px;background:var(--gold);transition:width .3s;}.nav-links a:hover{color:var(--gold-light);}.nav-links a:hover::after{width:100%;}.nav-contact{border:1px solid var(--gold);color:var(--gold-light);padding:13px 17px;font-size:9px;font-weight:700;letter-spacing:1px;text-transform:uppercase;transition:.3s;}.nav-contact:hover{background:var(--gold);color:var(--navy);}.menu-toggle{display:none;width:42px;height:42px;background:transparent;border:1px solid var(--line);color:white;cursor:pointer;font-size:22px;}.hero{height:min(880px,100svh);min-height:690px;position:relative;overflow:hidden;background:#101b27;color:white;}.hero-videos,.hero-videos video{position:absolute;inset:0;width:100%;height:100%;}.hero-videos video{object-fit:cover;opacity:0;transition:opacity 1.1s ease;}.hero-videos video.active{opacity:1;}.hero-overlay{position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,17,26,.86) 0%,rgba(8,17,26,.58) 48%,rgba(8,17,26,.22) 100%),linear-gradient(0deg,rgba(8,17,26,.65),transparent 55%);z-index:1;}.hero-grain{position:absolute;inset:0;z-index:2;opacity:.08;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.35'/%3E%3C/svg%3E");}.hero-content{position:relative;z-index:3;height:100%;width:min(var(--container),calc(100% - 100px));margin:auto;display:flex;flex-direction:column;justify-content:center;padding-top:70px;}.hero-kicker{display:flex;align-items:center;gap:13px;color:var(--gold-light);letter-spacing:3px;font-size:10px;text-transform:uppercase;font-weight:700;margin-bottom:30px;animation:rise .9s both;}.hero-kicker::before{content:"";width:36px;height:1px;background:var(--gold);}.hero h1{font-family:var(--serif);font-size:clamp(57px,7.5vw,108px);font-weight:400;letter-spacing:-3.6px;line-height:1.04;max-width:850px;animation:rise 1s .1s both;}.hero h1 em{color:var(--gold-light);font-weight:400;}.hero-copy{color:rgba(255,255,255,.76);max-width:480px;line-height:1.9;font-size:14px;margin-top:27px;animation:rise 1s .2s both;}.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:38px;animation:rise 1s .3s both;}.hero-bottom{position:absolute;bottom:37px;left:0;width:100%;z-index:3;display:flex;justify-content:space-between;align-items:end;padding:0 50px;}.hero-location{color:rgba(255,255,255,.58);text-transform:uppercase;letter-spacing:2px;font-size:9px;}.hero-counter{color:white;font-family:var(--serif);font-size:19px;}.hero-counter span{color:var(--gold);font-size:12px;}.hero-scroll{display:flex;align-items:center;gap:12px;color:rgba(255,255,255,.72);text-transform:uppercase;letter-spacing:2px;font-size:9px;}.scroll-line{width:55px;height:1px;background:var(--gold);}.intro{background:var(--cream);padding:125px 0 115px;}.intro-top{display:grid;grid-template-columns:1fr 1fr;gap:100px;align-items:start;}.intro-heading{margin-top:25px;max-width:650px;}.intro-right{padding-top:49px;}.intro-right p{color:#747d80;font-size:14px;line-height:2;margin-bottom:26px;max-width:500px;}.intro-metrics{display:grid;grid-template-columns:repeat(3,1fr);margin-top:85px;border-top:1px solid #d9d5cb;border-bottom:1px solid #d9d5cb;}.metric{padding:34px 25px 34px 0;border-right:1px solid #d9d5cb;}.metric:not(:first-child){padding-left:35px;}.metric:last-child{border:0;}.metric strong{display:block;font-family:var(--serif);font-size:34px;font-weight:400;color:var(--navy);margin-bottom:8px;}.metric span{font-size:9px;text-transform:uppercase;letter-spacing:1.5px;color:#838b8d;}.focus{background:var(--navy);padding:120px 0;color:white;position:relative;overflow:hidden;}.focus::before{content:"A";position:absolute;font-family:var(--serif);font-size:650px;color:rgba(255,255,255,.018);right:-20px;top:-220px;pointer-events:none;}.focus-heading-row{display:flex;justify-content:space-between;align-items:end;gap:50px;margin-bottom:65px;position:relative;}.focus .section-heading{max-width:620px;}.focus .section-description{color:#aab2b5;max-width:380px;}.focus-grid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(255,255,255,.17);border-bottom:1px solid rgba(255,255,255,.17);}.focus-card{padding:35px 26px 37px 0;min-height:305px;border-right:1px solid rgba(255,255,255,.17);position:relative;transition:background .4s,padding .4s;}.focus-card:not(:first-child){padding-left:25px;}.focus-card:last-child{border-right:0;}.focus-card:hover{background:rgba(255,255,255,.035);padding-top:28px;}.focus-number{font-family:var(--serif);font-size:14px;color:var(--gold);margin-bottom:42px;}.focus-icon{width:38px;height:38px;margin-bottom:25px;color:var(--gold-light);}.focus-icon svg{width:100%;height:100%;stroke:currentColor;stroke-width:1.2;fill:none;}.focus-card h3{font-family:var(--serif);font-size:24px;font-weight:400;margin-bottom:14px;}.focus-card p{font-size:12px;line-height:1.9;color:#aab2b5;max-width:230px;}.approach{padding:125px 0;background:#fff;}.approach-layout{display:grid;grid-template-columns:.9fr 1.1fr;gap:100px;align-items:center;}.approach-image-wrap{position:relative;padding:0 35px 35px 0;}.approach-image-wrap::before{content:"";position:absolute;top:25px;left:25px;width:calc(100% - 25px);height:calc(100% - 25px);border:1px solid var(--gold);z-index:0;}.approach-image{height:570px;position:relative;z-index:1;overflow:hidden;}.approach-image img{height:100%;transition:transform 1s;}.approach-image-wrap:hover img{transform:scale(1.05);}.image-label{position:absolute;z-index:2;bottom:22px;left:22px;background:var(--navy);color:white;padding:15px 20px;font-size:9px;letter-spacing:1.5px;text-transform:uppercase;}.approach-content .section-heading{margin:23px 0;}.approach-content>p{color:#777f82;line-height:2;font-size:13px;margin-bottom:38px;max-width:510px;}.approach-list{border-top:1px solid #e1ddd4;}.approach-item{display:grid;grid-template-columns:48px 1fr;gap:20px;padding:23px 0;border-bottom:1px solid #e1ddd4;}.approach-item>span{color:var(--gold);font-family:var(--serif);font-size:18px;}.approach-item h4{font-family:var(--serif);font-size:19px;font-weight:400;margin-bottom:7px;}.approach-item p{font-size:11px;color:#838b8d;line-height:1.8;}.opportunities{padding:120px 0;background:#eae8e1;}.opportunity-heading{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:55px;}.opportunity-heading .section-heading{margin-top:20px;}.opportunity-grid{display:grid;grid-template-columns:1.2fr .8fr .8fr;gap:17px;}.opportunity-card{position:relative;height:480px;overflow:hidden;background:var(--navy);color:white;}.opportunity-card img{height:100%;transition:transform .9s;}.opportunity-card:hover img{transform:scale(1.07);}.opportunity-card::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(8,17,26,.9),rgba(8,17,26,.03) 75%);}.opportunity-card:first-child{height:510px;}.opportunity-card-content{position:absolute;z-index:2;bottom:0;left:0;width:100%;padding:30px;}.opportunity-card-content span{color:var(--gold-light);text-transform:uppercase;font-size:9px;letter-spacing:2px;}.opportunity-card-content h3{font-family:var(--serif);font-size:29px;font-weight:400;margin:12px 0;}.opportunity-card-content p{font-size:11px;color:rgba(255,255,255,.72);line-height:1.8;max-width:330px;}.opportunity-card-content a{display:inline-block;margin-top:23px;color:var(--gold-light);font-size:9px;text-transform:uppercase;letter-spacing:1.5px;}.about{background:var(--cream);padding:125px 0;}.about-layout{display:grid;grid-template-columns:1fr 1fr;gap:95px;align-items:center;}.about-content .section-heading{margin:22px 0 25px;}.about-content>p{font-size:13px;color:#747d80;line-height:2;margin-bottom:22px;max-width:530px;}.about-image-grid{position:relative;min-height:580px;}.about-img-main{position:absolute;width:78%;height:470px;top:0;right:0;overflow:hidden;border:1px solid var(--gold);padding:7px;}.about-img-main img{height:100%;}.about-img-small{position:absolute;width:48%;height:265px;bottom:0;left:0;padding:7px;background:var(--cream);border:1px solid var(--gold);}.about-img-small img{height:100%;}.about-caption{position:absolute;right:0;bottom:-35px;color:#92999a;font-size:9px;letter-spacing:1.5px;text-transform:uppercase;}.portfolio{background:#fff;padding:120px 0;}.portfolio-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:55px;}.portfolio-head .section-heading{margin-top:20px;}.portfolio-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:20px;}.portfolio-feature{height:560px;position:relative;overflow:hidden;color:white;}.portfolio-feature img{height:100%;transition:transform 1s;}.portfolio-feature:hover img{transform:scale(1.05);}.portfolio-feature::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(8,17,26,.85),transparent 70%);}.portfolio-feature-text{position:absolute;z-index:2;left:36px;bottom:35px;}.portfolio-feature-text span{color:var(--gold-light);font-size:9px;text-transform:uppercase;letter-spacing:2px;}.portfolio-feature-text h3{font-family:var(--serif);font-size:34px;font-weight:400;margin:12px 0;}.portfolio-feature-text p{font-size:11px;color:rgba(255,255,255,.75);}.portfolio-side{display:grid;grid-template-rows:1fr 1fr;gap:20px;}.portfolio-small{position:relative;overflow:hidden;min-height:270px;color:white;}.portfolio-small img{height:100%;position:absolute;inset:0;transition:transform .8s;}.portfolio-small:hover img{transform:scale(1.07);}.portfolio-small::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(8,17,26,.85),transparent);}.portfolio-small div{position:absolute;z-index:2;bottom:25px;left:25px;}.portfolio-small span{color:var(--gold-light);font-size:8px;text-transform:uppercase;letter-spacing:2px;}.portfolio-small h3{font-family:var(--serif);font-size:25px;font-weight:400;margin-top:8px;}.global{padding:115px 0;background:var(--navy);color:white;position:relative;overflow:hidden;}.global-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:90px;align-items:center;}.global-content .section-heading{margin:22px 0;}.global-content p{color:#aeb6b8;font-size:13px;line-height:2;max-width:420px;margin-bottom:30px;}.global-visual{min-height:450px;border:1px solid rgba(182,154,105,.35);position:relative;overflow:hidden;}.global-visual img{position:absolute;inset:0;height:100%;opacity:.58;filter:grayscale(35%);}.global-visual::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(16,27,39,.35),rgba(16,27,39,.12));}.global-visual-label{position:absolute;z-index:2;left:28px;bottom:25px;color:white;font-size:9px;text-transform:uppercase;letter-spacing:2px;}.impact{padding:120px 0;background:#eeece6;}.impact-layout{display:grid;grid-template-columns:1fr 1fr;gap:95px;align-items:center;}.impact-image{height:550px;position:relative;border:1px solid var(--gold);padding:9px;}.impact-image img{height:100%;}.impact-content .section-heading{margin:22px 0;}.impact-content>p{font-size:13px;color:#747d80;line-height:2;margin-bottom:30px;}.impact-points{border-top:1px solid #d7d3c9;}.impact-point{display:flex;align-items:center;gap:17px;padding:17px 0;border-bottom:1px solid #d7d3c9;}.impact-point span{color:var(--gold);font-size:17px;}.impact-point p{font-size:11px;color:#5f696c;}.principles{background:#fff;padding:105px 0;}.principles-head{text-align:center;max-width:720px;margin:auto auto 55px;}.principles-head .eyebrow{justify-content:center;}.principles-head .section-heading{margin:22px 0;}.principles-head p{font-size:13px;color:#7d8587;line-height:1.9;}.principles-grid{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid #e2ded5;}.principle{padding:38px;border-right:1px solid #e2ded5;}.principle:last-child{border:0;}.principle span{font-family:var(--serif);font-size:14px;color:var(--gold);}.principle h3{font-family:var(--serif);font-size:25px;font-weight:400;margin:28px 0 13px;}.principle p{color:#828a8c;font-size:11px;line-height:1.9;}.team{background:var(--cream);padding:120px 0;}.team-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:55px;}.team-head .section-heading{margin-top:20px;}.team-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:17px;}.team-card{position:relative;}.team-photo{height:350px;overflow:hidden;position:relative;background:#dedbd2;}.team-photo img{height:100%;filter:grayscale(100%);transition:filter .5s,transform .8s;}.team-card:hover img{filter:grayscale(0);transform:scale(1.04);}.team-info{padding:19px 0;border-bottom:1px solid #d8d4ca;}.team-info h3{font-family:var(--serif);font-size:20px;font-weight:400;margin-bottom:6px;}.team-info p{color:#858d8e;font-size:9px;text-transform:uppercase;letter-spacing:1.3px;}.insights{background:#fff;padding:120px 0;}.insights-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:55px;gap:30px;}.insights-head .section-heading{margin-top:20px;}.insights-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}.insight-card{border-bottom:1px solid #dedad1;}.insight-image{height:250px;overflow:hidden;position:relative;}.insight-image img{height:100%;transition:transform .8s;}.insight-card:hover .insight-image img{transform:scale(1.06);}.insight-body{padding:23px 0 28px;}.insight-meta{display:flex;gap:14px;color:var(--gold);text-transform:uppercase;letter-spacing:1.2px;font-size:8px;font-weight:700;}.insight-body h3{font-family:var(--serif);font-size:23px;font-weight:400;line-height:1.4;margin:17px 0 13px;}.insight-body p{font-size:11px;color:#828a8c;line-height:1.8;margin-bottom:20px;}.insight-body a{font-size:9px;color:var(--navy);text-transform:uppercase;letter-spacing:1.4px;font-weight:700;}.contact-cta{padding:105px 0;background:var(--navy2);color:white;position:relative;overflow:hidden;}.contact-cta::before{content:"";position:absolute;width:550px;height:550px;border:1px solid rgba(182,154,105,.2);border-radius:50%;right:-100px;top:-200px;box-shadow:0 0 0 60px rgba(182,154,105,.025),0 0 0 120px rgba(182,154,105,.02);}.cta-inner{position:relative;display:flex;align-items:center;justify-content:space-between;gap:50px;}.cta-inner .section-heading{max-width:740px;margin-top:22px;}.cta-inner p{color:#b0b7b9;font-size:12px;margin-top:17px;line-height:1.8;}.cta-button{flex-shrink:0;}.footer{background:#0b131c;color:white;padding:85px 0 25px;}.footer-top{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:65px;padding-bottom:70px;}.footer-brand p{color:#929da2;font-size:11px;line-height:1.9;max-width:290px;margin-top:24px;}.footer-brand .brand{margin-bottom:5px;}.footer-column h4{color:var(--gold-light);font-size:9px;text-transform:uppercase;letter-spacing:2px;margin-bottom:26px;}.footer-column a{display:block;color:#929da2;font-size:11px;margin-bottom:17px;transition:color .3s;}.footer-column a:hover{color:var(--gold-light);}.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:24px;display:flex;justify-content:space-between;gap:25px;align-items:center;color:#78848a;font-size:9px;}.footer-legal{display:flex;gap:24px;}.footer-legal a:hover{color:var(--gold-light);}.socials{display:flex;gap:10px;margin-top:25px;}.socials a{width:33px;height:33px;border:1px solid rgba(182,154,105,.4);display:grid;place-items:center;color:var(--gold-light);font-size:10px;transition:.3s;}.socials a:hover{background:var(--gold);color:var(--navy);}@keyframes rise{from{opacity:0;transform:translateY(28px);}to{opacity:1;transform:translateY(0);}}.reveal{opacity:0;transform:translateY(35px);transition:opacity .8s ease,transform .8s ease;}.reveal.visible{opacity:1;transform:translateY(0);}.delay-1{transition-delay:.12s;}.delay-2{transition-delay:.24s;}.delay-3{transition-delay:.36s;}.intro-right p,.section-description,.approach-content>p,.approach-item p,.about-content>p,.principles-head p,.principle p,.insight-body p{color:#555f63;}.metric span,.team-info p,.about-caption{color:#626d70;}.focus-card p,.global-content p{color:#d0d6d8;}.impact-content>p{color:#555f63;}.impact-point p{color:#465155;}.footer-brand p,.footer-column a{color:#b4bec2;}.portfolio-feature-text p,.opportunity-card-content p,.portfolio-small span{color:#f0f1f1;}@media(max-width:1150px){.nav-links{gap:14px;}.nav-links a{font-size:8px;}.nav-contact{padding:11px 12px;font-size:8px;}.brand{min-width:165px;}.brand-name{font-size:18px;}.approach-layout,.about-layout,.impact-layout,.global-layout{gap:55px;}.team-photo{height:290px;}}@media(max-width:900px){.container{width:calc(100% - 50px);}.nav-wrap{width:calc(100% - 50px);}.menu-toggle{display:block;}.nav-contact{display:none;}.nav-links{position:fixed;top:0;right:-100%;height:100svh;width:min(390px,85%);padding:110px 35px 50px;background:var(--navy);display:flex;flex-direction:column;align-items:flex-start;gap:0;transition:right .4s ease;box-shadow:-20px 0 60px rgba(0,0,0,.2);}.nav-links.open{right:0;}.nav-links a{font-size:12px;padding:17px 0;width:100%;border-bottom:1px solid rgba(255,255,255,.1);}.nav-links a::after{display:none;}.intro-top,.approach-layout,.about-layout,.impact-layout,.global-layout{grid-template-columns:1fr;gap:40px;}.intro-right{padding-top:0;}.approach-image-wrap{max-width:650px;}.about-image-grid{max-width:620px;width:100%;}.global-visual{min-height:350px;}.focus-grid{grid-template-columns:repeat(2,1fr);}.focus-card:nth-child(2){border-right:0;}.focus-card:nth-child(3),.focus-card:nth-child(4){border-top:1px solid rgba(255,255,255,.17);}.opportunity-grid{grid-template-columns:1fr 1fr;}.opportunity-card:first-child{grid-column:span 2;}.opportunity-card{height:410px;}.portfolio-grid{grid-template-columns:1fr;}.portfolio-feature{height:460px;}.portfolio-side{grid-template-columns:1fr 1fr;grid-template-rows:260px;}.team-grid{grid-template-columns:repeat(2,1fr);}.footer-top{grid-template-columns:1fr 1fr;}}@media(max-width:600px){.container{width:calc(100% - 38px);}.nav-wrap{width:calc(100% - 38px);}.header{height:75px;}.brand-mark{width:33px;height:33px;font-size:20px;}.brand-name{font-size:18px;}.brand-sub{font-size:6px;}.hero{min-height:690px;height:92svh;}.hero-content{width:calc(100% - 42px);padding-top:55px;}.hero h1{font-size:clamp(48px,12vw,68px);letter-spacing:-2px;}.hero-copy{font-size:12px;max-width:340px;}.hero-kicker{font-size:8px;letter-spacing:2px;}.hero-bottom{padding:0 22px;bottom:23px;}.hero-location{font-size:7px;}.hero-scroll{font-size:7px;}.scroll-line{width:25px;}.hero-counter{font-size:15px;}.btn{padding:15px 17px;font-size:8px;}.section-heading{font-size:39px;letter-spacing:-1px;}.intro,.approach,.about,.impact,.team,.portfolio,.insights{padding:85px 0;}.focus,.opportunities,.global{padding:85px 0;}.intro-metrics{margin-top:55px;}.metric{padding:23px 8px 23px 0;}.metric:not(:first-child){padding-left:12px;}.metric strong{font-size:24px;}.metric span{font-size:7px;letter-spacing:.7px;line-height:1.6;}.focus-heading-row,.opportunity-heading,.portfolio-head,.team-head,.insights-head{display:block;}.focus-heading-row .section-description{margin-top:20px;}.focus-grid{grid-template-columns:1fr 1fr;}.focus-card{min-height:300px;padding:25px 13px 25px 0;}.focus-card:not(:first-child){padding-left:13px;}.focus-card h3{font-size:20px;}.focus-card p{font-size:10px;}.opportunity-heading .gold-link,.portfolio-head .gold-link,.team-head .gold-link,.insights-head .gold-link{margin-top:23px;}.opportunity-grid{grid-template-columns:1fr;}.opportunity-card,.opportunity-card:first-child{height:400px;grid-column:auto;}.approach-image{height:400px;}.about-image-grid{min-height:430px;}.about-img-main{height:350px;}.about-img-small{height:195px;}.portfolio-feature{height:390px;}.portfolio-feature-text{left:22px;bottom:23px;}.portfolio-feature-text h3{font-size:27px;}.portfolio-side{grid-template-columns:1fr;grid-template-rows:250px 250px;}.portfolio-small{min-height:250px;}.impact-image{height:390px;}.principles{padding:85px 0;}.principles-grid{grid-template-columns:1fr;}.principle{border-right:0;border-bottom:1px solid #e2ded5;padding:28px;}.principle:last-child{border-bottom:0;}.team-grid{grid-template-columns:1fr 1fr;gap:20px 12px;}.team-photo{height:240px;}.team-info h3{font-size:17px;}.team-info p{font-size:8px;line-height:1.6;}.insights-grid{grid-template-columns:1fr;gap:35px;}.insight-image{height:235px;}.cta-inner{display:block;}.cta-inner .section-heading{font-size:40px;}.cta-button{margin-top:30px;}.footer{padding-top:65px;}.footer-top{grid-template-columns:1fr 1fr;gap:40px 22px;}.footer-brand{grid-column:span 2;}.footer-column h4{font-size:8px;}.footer-column a{font-size:10px;}.footer-bottom{flex-direction:column;align-items:flex-start;}.footer-legal{flex-wrap:wrap;gap:14px;}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto !important;animation-duration:.01ms !important;transition-duration:.01ms !important;}}</style></head><body>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ffffff">
+<title>FOMTAX | Investment. Development. Growth.</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --navy: #071b3e;
+  --blue: #174ea6;
+  --blue-light: #2f70d4;
+  --pale: #edf4ff;
+  --pale-2: #f5f8fd;
+  --white: #ffffff;
+  --ink: #101d32;
+  --text: #526078;
+  --muted: #8290a5;
+  --line: #dfe7f2;
+  --container: 1280px;
+  --heading: "Manrope", sans-serif;
+  --body: "DM Sans", sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  font-family: var(--body);
+  color: var(--ink);
+  background: var(--white);
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font: inherit;
+}
+
+img {
+  display: block;
+  width: 100%;
+  object-fit: cover;
+}
+
+.container {
+  width: min(var(--container), calc(100% - 100px));
+  margin: auto;
+}
+
+.section-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--blue);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.section-label::before {
+  content: "";
+  width: 25px;
+  height: 2px;
+  background: var(--blue-light);
+}
+
+.section-heading {
+  font-family: var(--heading);
+  font-size: clamp(36px, 4.5vw, 64px);
+  line-height: 1.1;
+  letter-spacing: -2.8px;
+  font-weight: 700;
+  color: var(--navy);
+}
+
+.section-heading span {
+  color: var(--blue-light);
+}
+
+.section-copy {
+  color: var(--text);
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.blue-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  padding: 16px 23px;
+  background: var(--blue);
+  color: white;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .5px;
+  transition: .3s ease;
+  border: 1px solid var(--blue);
+}
+
+.blue-button:hover {
+  background: var(--navy);
+  border-color: var(--navy);
+  transform: translateY(-3px);
+}
+
+.blue-button .arrow {
+  font-size: 17px;
+  transition: transform .3s ease;
+}
+
+.blue-button:hover .arrow {
+  transform: translateX(5px);
+}
+
+/* HEADER */
+
+header {
+  height: 88px;
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  background: rgba(255,255,255,.96);
+  border-bottom: 1px solid rgba(15,48,91,.08);
+  backdrop-filter: blur(16px);
+}
+
+.navbar {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-family: var(--heading);
+  font-size: 27px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  color: var(--navy);
+}
+
+.logo span {
+  color: var(--blue-light);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 34px;
+}
+
+.nav-links a {
+  font-size: 12px;
+  color: #45536a;
+  font-weight: 600;
+  transition: .3s;
+}
+
+.nav-links a:hover {
+  color: var(--blue-light);
+}
+
+.nav-cta {
+  padding: 13px 20px;
+  background: var(--navy);
+  color: white !important;
+}
+
+.nav-cta:hover {
+  background: var(--blue);
+}
+
+.menu-toggle {
+  display: none;
+  border: 0;
+  background: transparent;
+  color: var(--navy);
+  font-size: 27px;
+  cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 760px;
+  padding-top: 88px;
+  position: relative;
+  background: var(--navy);
+  color: white;
+  overflow: hidden;
+}
+
+.hero-inner {
+  min-height: 672px;
+  display: grid;
+  grid-template-columns: 1.05fr .95fr;
+  align-items: center;
+  gap: 50px;
+  position: relative;
+  z-index: 2;
+}
+
+.hero-content {
+  padding: 65px 0;
+}
+
+.hero-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #a9c9ff;
+  font-size: 11px;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+.hero-eyebrow::before {
+  content: "";
+  width: 34px;
+  height: 1px;
+  background: #7eaeff;
+}
+
+.hero h1 {
+  font-family: var(--heading);
+  font-size: clamp(52px, 6.5vw, 88px);
+  line-height: 1.02;
+  letter-spacing: -5px;
+  max-width: 700px;
+  font-weight: 700;
+}
+
+.hero h1 span {
+  color: #8dbaff;
+}
+
+.hero-description {
+  max-width: 510px;
+  margin-top: 27px;
+  font-size: 15px;
+  line-height: 1.9;
+  color: #c4d2e8;
+}
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  margin-top: 37px;
+}
+
+.hero-actions .blue-button {
+  background: white;
+  color: var(--navy);
+  border-color: white;
+}
+
+.hero-actions .blue-button:hover {
+  background: #dceaff;
+  border-color: #dceaff;
+}
+
+.hero-text-link {
+  color: white;
+  font-size: 12px;
+  font-weight: 700;
+  border-bottom: 1px solid rgba(255,255,255,.5);
+  padding-bottom: 7px;
+}
+
+.hero-visual {
+  height: 510px;
+  position: relative;
+}
+
+.hero-image {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 1s ease;
+}
+
+.hero-image.active {
+  opacity: 1;
+}
+
+.hero-image img {
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-visual::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(7,27,62,.12), transparent 40%),
+              linear-gradient(0deg, rgba(7,27,62,.35), transparent 50%);
+  pointer-events: none;
+}
+
+.hero-image-label {
+  position: absolute;
+  z-index: 3;
+  bottom: 25px;
+  left: 25px;
+  color: white;
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.hero-bottom {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  border-top: 1px solid rgba(255,255,255,.18);
+  z-index: 4;
+}
+
+.hero-bottom-inner {
+  min-height: 78px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #d0dced;
+  font-size: 11px;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+}
+
+.hero-bottom strong {
+  color: white;
+  font-size: 12px;
+}
+
+/* INTRODUCTION */
+
+.introduction {
+  padding: 140px 0;
+  background: white;
+}
+
+.intro-grid {
+  display: grid;
+  grid-template-columns: .8fr 1.2fr;
+  gap: 100px;
+}
+
+.intro-side {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.intro-number {
+  font-family: var(--heading);
+  font-size: 130px;
+  line-height: 1;
+  color: #e6effc;
+  font-weight: 800;
+  letter-spacing: -10px;
+}
+
+.intro-main h2 {
+  font-family: var(--heading);
+  font-size: clamp(37px, 4.5vw, 61px);
+  line-height: 1.15;
+  letter-spacing: -2.5px;
+  color: var(--navy);
+  margin-bottom: 28px;
+}
+
+.intro-main h2 span {
+  color: var(--blue-light);
+}
+
+.intro-main p {
+  max-width: 720px;
+  font-size: 16px;
+  line-height: 1.95;
+  color: var(--text);
+}
+
+.intro-bottom {
+  margin-top: 35px;
+}
+
+/* INVESTMENT FOCUS */
+
+.focus {
+  padding: 125px 0 135px;
+  background: var(--pale-2);
+}
+
+.focus-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 50px;
+  margin-bottom: 65px;
+}
+
+.focus-header .section-heading {
+  max-width: 650px;
+  margin-top: 20px;
+}
+
+.focus-header p {
+  max-width: 330px;
+  font-size: 14px;
+  line-height: 1.9;
+  color: var(--text);
+}
+
+.focus-list {
+  border-top: 1px solid #cfdced;
+}
+
+.focus-item {
+  display: grid;
+  grid-template-columns: 90px 1fr 1fr 50px;
+  align-items: center;
+  gap: 35px;
+  padding: 35px 0;
+  border-bottom: 1px solid #cfdced;
+  transition: .3s;
+}
+
+.focus-item:hover {
+  padding-left: 15px;
+  background: rgba(255,255,255,.6);
+}
+
+.focus-index {
+  color: var(--blue-light);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.focus-item h3 {
+  font-family: var(--heading);
+  font-size: 26px;
+  color: var(--navy);
+}
+
+.focus-item p {
+  color: var(--text);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.focus-arrow {
+  color: var(--blue);
+  font-size: 24px;
+}
+
+/* APPROACH */
+
+.approach {
+  padding: 130px 0;
+  background: var(--navy);
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+.approach::after {
+  content: "F";
+  position: absolute;
+  right: -20px;
+  bottom: -210px;
+  font-family: var(--heading);
+  font-size: 600px;
+  line-height: 1;
+  font-weight: 800;
+  color: rgba(255,255,255,.025);
+  pointer-events: none;
+}
+
+.approach-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 100px;
+  position: relative;
+  z-index: 1;
+}
+
+.approach .section-label {
+  color: #9ec4ff;
+}
+
+.approach .section-heading {
+  color: white;
+  margin-top: 23px;
+}
+
+.approach .section-heading span {
+  color: #83b2ff;
+}
+
+.approach-copy {
+  color: #c0cee2;
+  font-size: 15px;
+  line-height: 2;
+  margin-top: 28px;
+  max-width: 510px;
+}
+
+.approach-steps {
+  display: flex;
+  flex-direction: column;
+}
+
+.approach-step {
+  padding: 25px 0;
+  border-bottom: 1px solid rgba(255,255,255,.17);
+  display: grid;
+  grid-template-columns: 55px 1fr;
+  gap: 25px;
+}
+
+.approach-step:first-child {
+  border-top: 1px solid rgba(255,255,255,.17);
+}
+
+.approach-step span {
+  color: #8bb8ff;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.approach-step h3 {
+  font-family: var(--heading);
+  font-size: 21px;
+  margin-bottom: 9px;
+}
+
+.approach-step p {
+  font-size: 13px;
+  line-height: 1.8;
+  color: #bdcbe0;
+}
+
+/* OPPORTUNITIES */
+
+.opportunities {
+  padding: 135px 0;
+  background: white;
+}
+
+.opportunities-top {
+  display: grid;
+  grid-template-columns: 1fr .7fr;
+  align-items: end;
+  gap: 60px;
+  margin-bottom: 60px;
+}
+
+.opportunities-top .section-heading {
+  margin-top: 20px;
+  max-width: 700px;
+}
+
+.opportunities-top p {
+  color: var(--text);
+  font-size: 14px;
+  line-height: 1.9;
+  padding-bottom: 5px;
+}
+
+.opportunity-grid {
+  display: grid;
+  grid-template-columns: 1.2fr .8fr;
+  gap: 22px;
+}
+
+.opportunity-feature {
+  min-height: 480px;
+  position: relative;
+  overflow: hidden;
+  background: var(--navy);
+}
+
+.opportunity-feature img,
+.opportunity-small img {
+  height: 100%;
+  transition: transform .7s ease;
+}
+
+.opportunity-feature:hover img,
+.opportunity-small:hover img {
+  transform: scale(1.05);
+}
+
+.opportunity-feature::after,
+.opportunity-small::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(0deg, rgba(5,22,49,.9), transparent 75%);
+}
+
+.opportunity-feature-content {
+  position: absolute;
+  z-index: 2;
+  bottom: 35px;
+  left: 35px;
+  right: 35px;
+  color: white;
+}
+
+.opportunity-feature-content span,
+.opportunity-small-content span {
+  color: #a9cbff;
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.opportunity-feature-content h3 {
+  font-family: var(--heading);
+  font-size: 35px;
+  margin-top: 12px;
+}
+
+.opportunity-feature-content p {
+  color: #d2deee;
+  font-size: 13px;
+  line-height: 1.8;
+  max-width: 480px;
+  margin-top: 10px;
+}
+
+.opportunity-side {
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+  gap: 22px;
+}
+
+.opportunity-small {
+  min-height: 228px;
+  position: relative;
+  overflow: hidden;
+  background: var(--navy);
+}
+
+.opportunity-small-content {
+  position: absolute;
+  z-index: 2;
+  bottom: 23px;
+  left: 25px;
+  color: white;
+}
+
+.opportunity-small-content h3 {
+  font-family: var(--heading);
+  font-size: 22px;
+  margin-top: 8px;
+}
+
+/* ABOUT */
+
+.about {
+  padding: 135px 0;
+  background: var(--pale);
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: .9fr 1.1fr;
+  gap: 90px;
+  align-items: center;
+}
+
+.about-image-wrap {
+  position: relative;
+  min-height: 540px;
+}
+
+.about-image-wrap img {
+  height: 540px;
+}
+
+.about-image-note {
+  position: absolute;
+  right: -30px;
+  bottom: 35px;
+  width: 190px;
+  padding: 25px;
+  background: var(--blue);
+  color: white;
+}
+
+.about-image-note strong {
+  display: block;
+  font-family: var(--heading);
+  font-size: 38px;
+  margin-bottom: 7px;
+}
+
+.about-image-note span {
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.about-content .section-heading {
+  margin-top: 22px;
+  margin-bottom: 25px;
+}
+
+.about-content p {
+  font-size: 14px;
+  line-height: 1.95;
+  color: var(--text);
+  margin-bottom: 18px;
+}
+
+.about-content .blue-button {
+  margin-top: 17px;
+}
+
+/* PROJECTS */
+
+.projects {
+  padding: 135px 0;
+  background: white;
+}
+
+.projects-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 40px;
+  margin-bottom: 60px;
+}
+
+.projects-heading .section-heading {
+  max-width: 650px;
+  margin-top: 20px;
+}
+
+.project-feature {
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  min-height: 480px;
+  background: var(--pale-2);
+}
+
+.project-image {
+  min-height: 480px;
+  overflow: hidden;
+}
+
+.project-image img {
+  height: 100%;
+  transition: .7s;
+}
+
+.project-feature:hover .project-image img {
+  transform: scale(1.04);
+}
+
+.project-details {
+  padding: 65px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.project-details .section-label {
+  margin-bottom: 25px;
+}
+
+.project-details h3 {
+  font-family: var(--heading);
+  font-size: clamp(30px, 3vw, 43px);
+  line-height: 1.2;
+  letter-spacing: -1.5px;
+  color: var(--navy);
+  margin-bottom: 20px;
+}
+
+.project-details p {
+  font-size: 14px;
+  color: var(--text);
+  line-height: 1.9;
+}
+
+.project-meta {
+  display: flex;
+  gap: 35px;
+  border-top: 1px solid var(--line);
+  margin-top: 35px;
+  padding-top: 25px;
+}
+
+.project-meta span {
+  color: var(--muted);
+  font-size: 10px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.project-meta strong {
+  display: block;
+  color: var(--navy);
+  font-size: 13px;
+  margin-top: 8px;
+}
+
+/* GLOBAL REACH */
+
+.global {
+  padding: 120px 0;
+  background: #f4f8ff;
+  overflow: hidden;
+}
+
+.global-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 90px;
+}
+
+.global-content .section-heading {
+  margin-top: 22px;
+  margin-bottom: 25px;
+}
+
+.global-content p {
+  color: var(--text);
+  font-size: 14px;
+  line-height: 1.95;
+  max-width: 500px;
+}
+
+.global-visual {
+  position: relative;
+  min-height: 420px;
+}
+
+.global-visual img {
+  height: 420px;
+}
+
+.global-stat {
+  position: absolute;
+  left: -35px;
+  bottom: 35px;
+  background: white;
+  padding: 27px 32px;
+  box-shadow: 0 15px 45px rgba(7,27,62,.1);
+}
+
+.global-stat strong {
+  display: block;
+  font-family: var(--heading);
+  font-size: 38px;
+  color: var(--blue);
+}
+
+.global-stat span {
+  display: block;
+  color: var(--text);
+  font-size: 11px;
+  margin-top: 5px;
+}
+
+/* IMPACT */
+
+.impact {
+  padding: 115px 0;
+  background: var(--blue);
+  color: white;
+}
+
+.impact-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 60px;
+  margin-bottom: 65px;
+}
+
+.impact .section-label {
+  color: #c4dcff;
+}
+
+.impact .section-heading {
+  color: white;
+  margin-top: 20px;
+  max-width: 650px;
+}
+
+.impact .section-heading span {
+  color: #b8d4ff;
+}
+
+.impact-header p {
+  max-width: 340px;
+  color: #d7e6fb;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.impact-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border-top: 1px solid rgba(255,255,255,.25);
+  border-bottom: 1px solid rgba(255,255,255,.25);
+}
+
+.impact-stat {
+  padding: 40px 25px 40px 0;
+  border-right: 1px solid rgba(255,255,255,.2);
+}
+
+.impact-stat:not(:first-child) {
+  padding-left: 30px;
+}
+
+.impact-stat:last-child {
+  border-right: 0;
+}
+
+.impact-stat strong {
+  display: block;
+  font-family: var(--heading);
+  font-size: 42px;
+  letter-spacing: -2px;
+}
+
+.impact-stat span {
+  display: block;
+  margin-top: 12px;
+  color: #d4e5ff;
+  font-size: 11px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* PRINCIPLES */
+
+.principles {
+  padding: 135px 0;
+  background: white;
+}
+
+.principles-top {
+  display: grid;
+  grid-template-columns: .9fr 1.1fr;
+  gap: 90px;
+  margin-bottom: 70px;
+}
+
+.principles-top .section-heading {
+  margin-top: 20px;
+}
+
+.principles-top p {
+  font-size: 14px;
+  line-height: 1.9;
+  color: var(--text);
+  align-self: end;
+  max-width: 520px;
+}
+
+.principle-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid var(--line);
+  border-left: 1px solid var(--line);
+}
+
+.principle {
+  min-height: 250px;
+  padding: 35px;
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  transition: .3s;
+}
+
+.principle:hover {
+  background: var(--pale-2);
+}
+
+.principle-number {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--blue-light);
+}
+
+.principle h3 {
+  font-family: var(--heading);
+  font-size: 22px;
+  color: var(--navy);
+  margin: 35px 0 15px;
+}
+
+.principle p {
+  color: var(--text);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* TEAM */
+
+.team {
+  padding: 125px 0;
+  background: var(--pale-2);
+}
+
+.team-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 50px;
+  margin-bottom: 60px;
+}
+
+.team-heading .section-heading {
+  margin-top: 20px;
+}
+
+.team-heading p {
+  max-width: 340px;
+  font-size: 13px;
+  line-height: 1.9;
+  color: var(--text);
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.team-card {
+  background: white;
+}
+
+.team-photo {
+  height: 350px;
+  overflow: hidden;
+  background: #dce8f8;
+}
+
+.team-photo img {
+  height: 100%;
+  transition: .6s;
+}
+
+.team-card:hover .team-photo img {
+  transform: scale(1.04);
+}
+
+.team-info {
+  padding: 25px;
+}
+
+.team-info h3 {
+  font-family: var(--heading);
+  font-size: 19px;
+  color: var(--navy);
+}
+
+.team-info p {
+  color: var(--blue);
+  font-size: 11px;
+  margin-top: 8px;
+}
+
+/* INSIGHTS */
+
+.insights {
+  padding: 135px 0;
+  background: white;
+}
+
+.insights-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  margin-bottom: 55px;
+  gap: 40px;
+}
+
+.insights-heading .section-heading {
+  margin-top: 20px;
+}
+
+.insight-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.insight-card {
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 25px;
+}
+
+.insight-image {
+  height: 235px;
+  overflow: hidden;
+  margin-bottom: 25px;
+}
+
+.insight-image img {
+  height: 100%;
+  transition: .6s;
+}
+
+.insight-card:hover img {
+  transform: scale(1.05);
+}
+
+.insight-category {
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--blue);
+  font-weight: 700;
+}
+
+.insight-card h3 {
+  font-family: var(--heading);
+  font-size: 21px;
+  line-height: 1.4;
+  color: var(--navy);
+  margin-top: 13px;
+}
+
+.insight-card p {
+  font-size: 13px;
+  line-height: 1.8;
+  color: var(--text);
+  margin-top: 12px;
+}
+
+/* CONTACT */
+
+.contact {
+  padding: 110px 0;
+  background: var(--pale);
+}
+
+.contact-inner {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 50px;
+  padding: 70px;
+  background: var(--navy);
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+.contact-inner::after {
+  content: "";
+  width: 400px;
+  height: 400px;
+  border: 1px solid rgba(255,255,255,.1);
+  border-radius: 50%;
+  position: absolute;
+  right: 100px;
+  top: -200px;
+  box-shadow: 0 0 0 50px rgba(255,255,255,.025),
+              0 0 0 100px rgba(255,255,255,.02);
+}
+
+.contact-content {
+  position: relative;
+  z-index: 2;
+}
+
+.contact-content .section-label {
+  color: #9fc5ff;
+}
+
+.contact-content h2 {
+  font-family: var(--heading);
+  font-size: clamp(36px, 4.5vw, 60px);
+  line-height: 1.1;
+  letter-spacing: -2px;
+  margin-top: 20px;
+}
+
+.contact-content p {
+  color: #c1d0e6;
+  font-size: 14px;
+  margin-top: 20px;
+  line-height: 1.8;
+  max-width: 500px;
+}
+
+.contact-inner .blue-button {
+  position: relative;
+  z-index: 2;
+  background: white;
+  border-color: white;
+  color: var(--navy);
+  white-space: nowrap;
+}
+
+.contact-inner .blue-button:hover {
+  background: #dceaff;
+}
+
+/* FOOTER */
+
+footer {
+  background: #071b3e;
+  color: white;
+  padding: 85px 0 30px;
+}
+
+.footer-top {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr 1fr 1fr;
+  gap: 65px;
+  padding-bottom: 75px;
+}
+
+.footer-brand .logo {
+  color: white;
+  font-size: 30px;
+}
+
+.footer-brand p {
+  max-width: 270px;
+  color: #aebed4;
+  font-size: 13px;
+  line-height: 1.9;
+  margin-top: 23px;
+}
+
+.footer-column h4 {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: #8fbaff;
+  margin-bottom: 25px;
+}
+
+.footer-column a {
+  display: block;
+  font-size: 12px;
+  color: #c0cee1;
+  margin-bottom: 16px;
+  transition: .3s;
+}
+
+.footer-column a:hover {
+  color: white;
+  transform: translateX(4px);
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,.15);
+  padding-top: 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  color: #9eafc7;
+  font-size: 11px;
+}
+
+.footer-legal {
+  display: flex;
+  gap: 25px;
+}
+
+.footer-legal a:hover {
+  color: white;
+}
+
+/* REVEAL ANIMATION */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(25px);
+  transition: opacity .8s ease, transform .8s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 1050px) {
+  .container {
+    width: min(100% - 60px, var(--container));
+  }
+
+  .nav-links {
+    gap: 18px;
+  }
+
+  .hero-inner {
+    gap: 30px;
+  }
+
+  .intro-grid,
+  .about-grid,
+  .global-grid,
+  .approach-grid {
+    gap: 55px;
+  }
+
+  .project-details {
+    padding: 40px;
+  }
+
+  .footer-top {
+    gap: 35px;
+  }
+}
+
+@media(max-width: 800px) {
+  header {
+    height: 75px;
+  }
+
+  .container {
+    width: calc(100% - 40px);
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 75px;
+    left: 0;
+    width: 100%;
+    padding: 25px 25px 35px;
+    background: white;
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    border-top: 1px solid var(--line);
+    box-shadow: 0 15px 25px rgba(7,27,62,.08);
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .nav-links a {
+    padding: 15px 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .nav-links .nav-cta {
+    text-align: center;
+    margin-top: 15px;
+    padding: 15px;
+  }
+
+  .hero {
+    padding-top: 75px;
+  }
+
+  .hero-inner {
+    grid-template-columns: 1fr;
+    padding-bottom: 110px;
+  }
+
+  .hero-content {
+    padding: 70px 0 10px;
+  }
+
+  .hero h1 {
+    font-size: clamp(48px, 10vw, 75px);
+    letter-spacing: -3px;
+  }
+
+  .hero-visual {
+    height: 390px;
+  }
+
+  .hero-bottom-inner {
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 20px 0;
+  }
+
+  .introduction,
+  .focus,
+  .approach,
+  .opportunities,
+  .about,
+  .projects,
+  .global,
+  .principles,
+  .team,
+  .insights {
+    padding: 90px 0;
+  }
+
+  .intro-grid,
+  .approach-grid,
+  .about-grid,
+  .global-grid,
+  .principles-top {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .intro-number {
+    font-size: 90px;
+  }
+
+  .focus-header,
+  .opportunities-top,
+  .projects-heading,
+  .impact-header,
+  .team-heading,
+  .insights-heading {
+    display: block;
+  }
+
+  .focus-header p,
+  .opportunities-top p,
+  .impact-header p,
+  .team-heading p {
+    margin-top: 25px;
+  }
+
+  .focus-item {
+    grid-template-columns: 40px 1fr 30px;
+    gap: 15px;
+  }
+
+  .focus-item p {
+    grid-column: 2 / 3;
+    grid-row: 2;
+  }
+
+  .focus-arrow {
+    grid-column: 3;
+    grid-row: 1 / 3;
+  }
+
+  .opportunity-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .opportunity-feature {
+    min-height: 400px;
+  }
+
+  .opportunity-side {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 230px;
+  }
+
+  .about-image-wrap,
+  .about-image-wrap img {
+    min-height: 400px;
+    height: 400px;
+  }
+
+  .about-image-note {
+    right: 0;
+  }
+
+  .project-feature {
+    grid-template-columns: 1fr;
+  }
+
+  .project-image {
+    min-height: 350px;
+    height: 350px;
+  }
+
+  .impact-stats {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .impact-stat {
+    padding: 25px !important;
+    border-bottom: 1px solid rgba(255,255,255,.2);
+  }
+
+  .impact-stat:nth-child(2) {
+    border-right: 0;
+  }
+
+  .impact-stat:nth-child(3),
+  .impact-stat:nth-child(4) {
+    border-bottom: 0;
+  }
+
+  .principle-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .team-grid,
+  .insight-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .contact-inner {
+    grid-template-columns: 1fr;
+    padding: 45px 35px;
+  }
+
+  .contact-inner .blue-button {
+    width: fit-content;
+  }
+
+  .footer-top {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media(max-width: 520px) {
+  .container {
+    width: calc(100% - 36px);
+  }
+
+  .logo {
+    font-size: 24px;
+  }
+
+  .hero h1 {
+    font-size: 49px;
+  }
+
+  .hero-description {
+    font-size: 13px;
+  }
+
+  .hero-actions {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .hero-visual {
+    height: 300px;
+  }
+
+  .hero-bottom-inner {
+    font-size: 9px;
+  }
+
+  .section-heading {
+    letter-spacing: -1.5px;
+  }
+
+  .intro-main h2 {
+    font-size: 39px;
+  }
+
+  .focus-item h3 {
+    font-size: 19px;
+  }
+
+  .opportunity-side {
+    grid-template-columns: 1fr;
+    grid-template-rows: 220px 220px;
+  }
+
+  .about-image-wrap,
+  .about-image-wrap img {
+    height: 330px;
+    min-height: 330px;
+  }
+
+  .project-details {
+    padding: 35px 25px;
+  }
+
+  .project-meta {
+    gap: 20px;
+  }
+
+  .global-visual,
+  .global-visual img {
+    height: 300px;
+    min-height: 300px;
+  }
+
+  .global-stat {
+    left: 10px;
+    bottom: 15px;
+  }
+
+  .principle-grid,
+  .team-grid,
+  .insight-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .principle {
+    min-height: auto;
+  }
+
+  .team-photo {
+    height: 330px;
+  }
+
+  .impact-stat strong {
+    font-size: 34px;
+  }
+
+  .contact-inner {
+    padding: 40px 25px;
+  }
+
+  .contact-content h2 {
+    font-size: 39px;
+  }
+
+  .footer-top {
+    grid-template-columns: 1fr 1fr;
+    gap: 40px 20px;
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    line-height: 1.8;
+  }
+
+  .footer-legal {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+}
+</style>
+</head>
+
+<body>
+
 <!-- HEADER -->
-<header class="header" id="header"><div class="nav-wrap"><a href="index.html" class="brand" aria-label="FOMTAX home"><div class="brand-mark"><span>F</span></div><div><div class="brand-name">FOMTAX</div><span class="brand-sub">CAPITAL PARTNERS</span></div></a><nav class="nav-links" id="navLinks"><a href="about.html">About us</a><a href="what-we-do.html">What we do</a><a href="services.html">Services</a><a href="projects.html">Projects</a><a href="gallery.html">Gallery</a><a href="team.html">Team</a><a href="contact.html">Contact us</a></nav><a href="contact.html" class="nav-contact">Let's talk <span>↗</span></a><button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false"> ☰ </button></div></header>
+<header>
+  <div class="container navbar">
+    <a href="#home" class="logo">FOM<span>TAX</span></a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+      ☰
+    </button>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#focus">What we do</a>
+      <a href="#approach">Our approach</a>
+      <a href="#projects">Projects</a>
+      <a href="#team">Our people</a>
+      <a href="#insights">Insights</a>
+      <a href="#contact" class="nav-cta">Let's talk ↗</a>
+    </nav>
+  </div>
+</header>
+
 <main>
+
 <!-- HERO -->
-<section class="hero" id="home"><div class="hero-videos"><video class="hero-video active" autoplay muted playsinline loop poster="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1920&q=85"><source src="https://videos.pexels.com/video-files/35672605/35672605-hd_1920_1080_25fps.mp4" type="video/mp4"></video><video class="hero-video" muted playsinline loop poster="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?w=1920&q=85"><source src="https://videos.pexels.com/video-files/40369430/40369430-hd_1920_1080_25fps.mp4" type="video/mp4"></video><video class="hero-video" muted playsinline loop poster="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=1920&q=85"><source src="https://videos.pexels.com/video-files/35904584/35904584-hd_1920_1080_25fps.mp4" type="video/mp4"></video></div><div class="hero-overlay"></div><div class="hero-grain"></div><div class="hero-content"><div class="hero-kicker">A different perspective on capital</div><h1> Investing in<br> what <em>endures.</em></h1><p class="hero-copy"> We bring together thoughtful investment strategies, deep market understanding and enduring partnerships to help shape a more valuable future. </p><div class="hero-actions"><a href="#focus" class="btn btn-gold">Discover our approach <span>↗</span></a><a href="#about" class="btn btn-outline">Explore Auren <span>↗</span></a></div></div><div class="hero-bottom"><div class="hero-location">Independent thinking. Enduring value.</div><div class="hero-counter"><span>0</span><span id="slideNumber">1</span><span>/ 03</span></div><a href="#intro" class="hero-scroll"><span class="scroll-line"></span> Scroll to explore</a></div></section>
-<!-- 03. INTRODUCTION -->
-<section class="intro" id="intro"><div class="container"><div class="intro-top"><div class="reveal"><div class="eyebrow">Our perspective</div><h2 class="section-heading intro-heading"> Capital with a<br><em>longer vision.</em></h2></div><div class="intro-right reveal delay-1"><p> At FOMTAX, we believe that meaningful investment is built on more than identifying opportunities. It requires perspective, discipline and the ability to see potential beyond the immediate horizon. </p><p> Our approach brings together strategic insight, careful evaluation and a commitment to creating lasting value across the businesses and markets we engage with. </p><a href="#about" class="gold-link">Discover who we are <span>↗</span></a></div></div><div class="intro-metrics reveal"><div class="metric"><strong>Long-term</strong><span>Investment horizon</span></div><div class="metric"><strong>Multi-sector</strong><span>Investment perspective</span></div><div class="metric"><strong>Global</strong><span>Market outlook</span></div></div></div></section>
-<!-- 04. WHAT WE DO -->
-<section class="focus" id="focus"><div class="container"><div class="focus-heading-row reveal"><div><div class="eyebrow">What we do</div><h2 class="section-heading"> Investing across<br><em>possibilities.</em></h2></div><p class="section-description"> We explore opportunities across sectors with the potential to contribute to sustainable economic development and long-term enterprise value. </p></div><div class="focus-grid"><article class="focus-card reveal"><div class="focus-number">01 /</div><div class="focus-icon"><svg viewBox="0 0 40 40"><path d="M5 34V15L20 5l15 10v19M12 34V21h16v13M18 21v13M5 34h30M12 15h16"/></svg></div><h3>Real Estate</h3><p> Exploring property, commercial developments and real assets with enduring potential. </p></article><article class="focus-card reveal delay-1"><div class="focus-number">02 /</div><div class="focus-icon"><svg viewBox="0 0 40 40"><path d="M20 4v32M28 11c-2-5-14-6-15 1-2 9 17 5 15 14-2 8-16 8-18 1M5 34h30"/></svg></div><h3>Private Capital</h3><p> Supporting business ambitions through strategic capital and thoughtful partnerships. </p></article><article class="focus-card reveal delay-2"><div class="focus-number">03 /</div><div class="focus-icon"><svg viewBox="0 0 40 40"><path d="M5 34h30M8 30l9-10 7 5 11-15M28 10h7v7"/></svg></div><h3>Infrastructure</h3><p> Identifying opportunities connected to essential systems and economic progress. </p></article><article class="focus-card reveal delay-3"><div class="focus-number">04 /</div><div class="focus-icon"><svg viewBox="0 0 40 40"><path d="M20 4v32M7 12h26M7 28h26M12 12l8-8 8 8M12 28l8 8 8-8"/></svg></div><h3>Growth & Innovation</h3><p> Engaging with forward-looking enterprises and emerging areas of opportunity. </p></article></div></div></section>
-<!-- 05. INVESTMENT APPROACH -->
-<section class="approach" id="approach"><div class="container approach-layout"><div class="approach-image-wrap reveal"><div class="approach-image"><img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1000&q=90" alt="Modern commercial architecture"></div><div class="image-label">Perspective beyond the present</div></div><div class="approach-content reveal delay-1"><div class="eyebrow">Our investment approach</div><h2 class="section-heading"> Thoughtful decisions.<br><em>Lasting outcomes.</em></h2><p> Every opportunity deserves a considered perspective. We take a disciplined approach to understanding markets, assessing potential and building partnerships that align with long-term objectives. </p><div class="approach-list"><div class="approach-item"><span>01</span><div><h4>Understand the opportunity</h4><p>We begin with research, context and a clear understanding of the market.</p></div></div><div class="approach-item"><span>02</span><div><h4>Evaluate with discipline</h4><p>We examine fundamentals, potential challenges and strategic alignment.</p></div></div><div class="approach-item"><span>03</span><div><h4>Build meaningful partnerships</h4><p>We value collaboration, transparency and aligned long-term objectives.</p></div></div><div class="approach-item"><span>04</span><div><h4>Focus on enduring value</h4><p>We maintain a long-term perspective as opportunities develop and evolve.</p></div></div></div></div></div></section>
-<!-- 06. OPPORTUNITIES / GALLERY -->
-<section class="opportunities" id="opportunities"><div class="container"><div class="opportunity-heading reveal"><div><div class="eyebrow">Our areas of interest</div><h2 class="section-heading"> Where potential<br><em>meets opportunity.</em></h2></div><a href="#portfolio" class="gold-link">Explore our focus <span>↗</span></a></div><div class="opportunity-grid"><article class="opportunity-card reveal"><img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1200&q=90" alt="Modern city buildings"><div class="opportunity-card-content"><span>01 / Built environment</span><h3>Real estate & development</h3><p>Looking at the spaces, assets and developments shaping tomorrow's cities.</p><a href="#portfolio">Explore focus ↗</a></div></article><article class="opportunity-card reveal delay-1"><img src="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=900&q=90" alt="Renewable energy landscape"><div class="opportunity-card-content"><span>02 / Energy</span><h3>Energy transition</h3><p>Exploring the evolving landscape of energy and essential resources.</p><a href="#portfolio">Explore focus ↗</a></div></article><article class="opportunity-card reveal delay-2"><img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=900&q=90" alt="Modern commercial workspace"><div class="opportunity-card-content"><span>03 / Enterprise</span><h3>Business growth</h3><p>Recognising businesses with strong fundamentals and room to grow.</p><a href="#portfolio">Explore focus ↗</a></div></article></div></div></section>
-<!-- 07. ABOUT US -->
-<section class="about" id="about"><div class="container about-layout"><div class="about-content reveal"><div class="eyebrow">About FOMTAX</div><h2 class="section-heading"> A broader view.<br><em>A stronger future.</em></h2><p> We are built around a simple belief: the most meaningful opportunities are often those approached with patience, perspective and purpose. </p><p> FOMTAX represents a thoughtful approach to investment, bringing together strategic thinking, market awareness and collaborative relationships. </p><p> We seek to understand the bigger picture, recognise long-term potential and approach every engagement with integrity and care. </p><a href="#contact" class="gold-link">Learn more about us <span>↗</span></a></div><div class="about-image-grid reveal delay-1"><div class="about-img-main"><img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?w=1000&q=90" alt="Contemporary architecture"></div><div class="about-img-small"><img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=700&q=90" alt="Professional office interior"></div><div class="about-caption">Built on perspective and purpose</div></div></div></section>
-<!-- 08. PROJECTS / PORTFOLIO -->
-<section class="portfolio" id="portfolio"><div class="container"><div class="portfolio-head reveal"><div><div class="eyebrow">Selected opportunities</div><h2 class="section-heading"> Exploring what<br><em>comes next.</em></h2></div><a href="#contact" class="gold-link">Discuss an opportunity <span>↗</span></a></div><div class="portfolio-grid"><article class="portfolio-feature reveal"><img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1200&q=90" alt="Commercial city development"><div class="portfolio-feature-text"><span>Illustrative investment theme / 01</span><h3>Urban development</h3><p>Real assets · Commercial development · Urban growth</p></div></article><div class="portfolio-side"><article class="portfolio-small reveal delay-1"><img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=900&q=85" alt="Contemporary business space"><div><span>Illustrative investment theme / 02</span><h3>Enterprise & growth</h3></div></article><article class="portfolio-small reveal delay-2"><img src="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=900&q=85" alt="Sustainable energy"><div><span>Illustrative investment theme / 03</span><h3>Energy & infrastructure</h3></div></article></div></div><p style="font-size:10px;color:#92999a;margin-top:18px;line-height:1.8"> The visuals and investment themes shown are illustrative design content, not representations of completed investments or existing portfolio holdings. </p></div></section>
-<!-- 09. GLOBAL PRESENCE -->
-<section class="global"><div class="container global-layout"><div class="global-content reveal"><div class="eyebrow">A global perspective</div><h2 class="section-heading"> Looking beyond<br><em>boundaries.</em></h2><p> Markets are interconnected. Opportunities are shaped by local knowledge, global developments and the ability to recognise how different forces influence one another. </p><p> We approach investment with an international outlook and an appreciation of the unique characteristics of each market. </p><a href="#contact" class="gold-link">Connect with our team <span>↗</span></a></div><div class="global-visual reveal delay-1"><img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=1200&q=90" alt="Global city skyline"><div class="global-visual-label">A wider perspective on a connected world</div></div></div></section>
-<!-- 10. IMPACT -->
-<section class="impact"><div class="container impact-layout"><div class="impact-image reveal"><img src="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=1000&q=90" alt="Sustainable energy infrastructure"></div><div class="impact-content reveal delay-1"><div class="eyebrow">Responsible investment</div><h2 class="section-heading"> Value that looks<br><em>further ahead.</em></h2><p> We believe that investment decisions should consider not only financial objectives, but also the wider environment in which businesses and communities operate. </p><p> Long-term thinking means understanding risks, recognising change and considering how today's decisions influence tomorrow's opportunities. </p><div class="impact-points"><div class="impact-point"><span>✳</span><p>Responsible and considered decision-making</p></div><div class="impact-point"><span>✳</span><p>Long-term business and economic resilience</p></div><div class="impact-point"><span>✳</span><p>Awareness of environmental and social considerations</p></div></div></div></div></section>
-<!-- 11. OUR PRINCIPLES -->
-<section class="principles"><div class="container"><div class="principles-head reveal"><div class="eyebrow">What guides us</div><h2 class="section-heading"> Principles behind<br><em>every perspective.</em></h2><p> Our work is guided by a consistent set of principles that shape how we think, collaborate and approach opportunity. </p></div><div class="principles-grid"><article class="principle reveal"><span>01 /</span><h3>Integrity</h3><p> We value honest communication, responsible conduct and a clear commitment to doing what is right. </p></article><article class="principle reveal delay-1"><span>02 /</span><h3>Conviction</h3><p> We believe in independent thinking, informed decisions and the discipline to stay focused on long-term goals. </p></article><article class="principle reveal delay-2"><span>03 /</span><h3>Partnership</h3><p> We value meaningful relationships built on trust, shared ambition and a collaborative mindset. </p></article></div></div></section>
-<!-- 12. TEAM -->
-<section class="team" id="team"><div class="container"><div class="team-head reveal"><div><div class="eyebrow">Our people</div><h2 class="section-heading"> Experience with<br><em>perspective.</em></h2></div><a href="#contact" class="gold-link">Meet our team <span>↗</span></a></div><div class="team-grid"><article class="team-card reveal"><div class="team-photo"><img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=700&q=85" alt="Business executive portrait"></div><div class="team-info"><h3>Jonathan Mitchell</h3><p>Managing Partner</p></div></article><article class="team-card reveal delay-1"><div class="team-photo"><img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=700&q=85" alt="Business executive portrait"></div><div class="team-info"><h3>Alexandra Bennett</h3><p>Investment Director</p></div></article><article class="team-card reveal delay-2"><div class="team-photo"><img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=700&q=85" alt="Business executive portrait"></div><div class="team-info"><h3>Daniel Harrison</h3><p>Head of Strategy</p></div></article><article class="team-card reveal delay-3"><div class="team-photo"><img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=700&q=85" alt="Business executive portrait"></div><div class="team-info"><h3>Victoria Collins</h3><p>Director of Partnerships</p></div></article></div><p style="font-size:10px;color:#92999a;margin-top:20px"> Team names and portraits are demonstration placeholders. Replace them with approved company information. </p></div></section>
-<!-- 13. INSIGHTS -->
-<section class="insights" id="insights"><div class="container"><div class="insights-head reveal"><div><div class="eyebrow">Perspectives & insights</div><h2 class="section-heading"> Ideas shaping<br><em>what comes next.</em></h2></div><a href="#contact" class="gold-link">Explore our insights <span>↗</span></a></div><div class="insights-grid"><article class="insight-card reveal"><div class="insight-image"><img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=900&q=85" alt="Urban development"></div><div class="insight-body"><div class="insight-meta"><span>Market perspective</span><span>01</span></div><h3>Rethinking the future of modern urban development</h3><p>Exploring the evolving relationship between cities, infrastructure and long-term capital.</p><a href="#contact">Read perspective ↗</a></div></article><article class="insight-card reveal delay-1"><div class="insight-image"><img src="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=900&q=85" alt="Renewable energy"></div><div class="insight-body"><div class="insight-meta"><span>Industry insights</span><span>02</span></div><h3>Energy transition and the opportunities ahead</h3><p>A closer look at the changing energy landscape and its investment implications.</p><a href="#contact">Read perspective ↗</a></div></article><article class="insight-card reveal delay-2"><div class="insight-image"><img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=900&q=85" alt="Corporate office"></div><div class="insight-body"><div class="insight-meta"><span>Our thinking</span><span>03</span></div><h3>Why long-term thinking matters in investment</h3><p>Understanding the importance of perspective, discipline and enduring partnerships.</p><a href="#contact">Read perspective ↗</a></div></article></div></div></section>
-<!-- 14. CONTACT -->
-<section class="contact-cta" id="contact"><div class="container cta-inner"><div class="reveal"><div class="eyebrow">Start a conversation</div><h2 class="section-heading"> Let's explore<br><em>what's possible.</em></h2><p> Have an opportunity, a partnership proposal or a question about our approach? We'd welcome the conversation. </p></div><div class="cta-button reveal delay-1"><a href="mailto:info@aurencapital.com" class="btn btn-gold"> Get in touch <span>↗</span></a></div></div></section>
+<section class="hero" id="home">
+  <div class="container hero-inner">
+
+    <div class="hero-content">
+      <div class="hero-eyebrow">Investment. Development. Growth.</div>
+
+      <h1>Capital for <span>what's next.</span></h1>
+
+      <p class="hero-description">
+        FOMTAX invests in companies, businesses, real estate and infrastructure.
+        We build strategic partnerships, support business growth and pursue
+        projects that create long-term value and sustainable impact.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#focus" class="blue-button">Explore what we do <span class="arrow">↗</span></a>
+        <a href="#about" class="hero-text-link">Discover FOMTAX</a>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hero-image active">
+        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=2000&q=90" alt="Modern commercial buildings">
+      </div>
+
+      <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=2000&q=90" alt="Contemporary architecture">
+      </div>
+
+      <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=2000&q=90" alt="City skyline">
+      </div>
+
+      <div class="hero-image-label">Building opportunities. Creating value.</div>
+    </div>
+
+  </div>
+
+  <div class="hero-bottom">
+    <div class="container hero-bottom-inner">
+      <strong>Investment</strong>
+      <span>01 — 04</span>
+      <strong>Development</strong>
+      <span>Long-term value</span>
+    </div>
+  </div>
+</section>
+
+<!-- INTRODUCTION -->
+<section class="introduction" id="introduction">
+  <div class="container intro-grid">
+
+    <div class="intro-side reveal">
+      <span class="section-label">Who we are</span>
+      <div class="intro-number">01</div>
+    </div>
+
+    <div class="intro-main reveal">
+      <h2>We invest in ideas, businesses and projects that <span>move the future forward.</span></h2>
+
+      <p>
+        At FOMTAX, we believe meaningful growth comes from recognising
+        opportunity, investing with purpose and building strong partnerships.
+        Our work spans investment, real estate, infrastructure and business
+        development, bringing together capital, strategy and execution to
+        create lasting value.
+      </p>
+
+      <div class="intro-bottom">
+        <a href="#about" class="blue-button">More about FOMTAX <span class="arrow">↗</span></a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- INVESTMENT FOCUS -->
+<section class="focus" id="focus">
+  <div class="container">
+
+    <div class="focus-header reveal">
+      <div>
+        <span class="section-label">Our areas of focus</span>
+        <h2 class="section-heading">Where we see <span>opportunity.</span></h2>
+      </div>
+
+      <p>
+        We identify opportunities across industries and invest in the people,
+        businesses and projects with the potential to create meaningful growth.
+      </p>
+    </div>
+
+    <div class="focus-list">
+
+      <div class="focus-item reveal">
+        <span class="focus-index">01 /</span>
+        <h3>Business Investment</h3>
+        <p>
+          Investing in companies with strong potential, supporting their
+          expansion, operations and long-term business development.
+        </p>
+        <span class="focus-arrow">↗</span>
+      </div>
+
+      <div class="focus-item reveal">
+        <span class="focus-index">02 /</span>
+        <h3>Real Estate</h3>
+        <p>
+          Identifying property opportunities and supporting real estate
+          development that delivers sustainable value.
+        </p>
+        <span class="focus-arrow">↗</span>
+      </div>
+
+      <div class="focus-item reveal">
+        <span class="focus-index">03 /</span>
+        <h3>Infrastructure</h3>
+        <p>
+          Supporting essential projects and developments that contribute
+          to economic activity and long-term progress.
+        </p>
+        <span class="focus-arrow">↗</span>
+      </div>
+
+      <div class="focus-item reveal">
+        <span class="focus-index">04 /</span>
+        <h3>Strategic Partnerships</h3>
+        <p>
+          Working with businesses, entrepreneurs and project owners to
+          unlock opportunities and build stronger ventures.
+        </p>
+        <span class="focus-arrow">↗</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- APPROACH -->
+<section class="approach" id="approach">
+  <div class="container approach-grid">
+
+    <div class="approach-intro reveal">
+      <span class="section-label">How we work</span>
+      <h2 class="section-heading">A thoughtful approach to <span>lasting growth.</span></h2>
+
+      <p class="approach-copy">
+        We approach every opportunity with a long-term perspective. By
+        understanding the fundamentals, working with the right partners and
+        focusing on execution, we aim to create value that extends beyond
+        the initial investment.
+      </p>
+    </div>
+
+    <div class="approach-steps">
+
+      <div class="approach-step reveal">
+        <span>01</span>
+        <div>
+          <h3>Identify</h3>
+          <p>We seek out promising companies, projects and opportunities with clear potential.</p>
+        </div>
+      </div>
+
+      <div class="approach-step reveal">
+        <span>02</span>
+        <div>
+          <h3>Evaluate</h3>
+          <p>We assess fundamentals, understand risks and consider the potential for long-term value.</p>
+        </div>
+      </div>
+
+      <div class="approach-step reveal">
+        <span>03</span>
+        <div>
+          <h3>Partner</h3>
+          <p>We build relationships with capable people and organisations who share our ambitions.</p>
+        </div>
+      </div>
+
+      <div class="approach-step reveal">
+        <span>04</span>
+        <div>
+          <h3>Build and grow</h3>
+          <p>We support development, strengthen businesses and work towards sustainable progress.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- OPPORTUNITIES -->
+<section class="opportunities" id="opportunities">
+  <div class="container">
+
+    <div class="opportunities-top reveal">
+      <div>
+        <span class="section-label">Our opportunities</span>
+        <h2 class="section-heading">Investing across <span>connected industries.</span></h2>
+      </div>
+
+      <p>
+        Our investment interests are connected by one ambition:
+        to support growth, strengthen businesses and develop opportunities
+        that can deliver lasting results.
+      </p>
+    </div>
+
+    <div class="opportunity-grid">
+
+      <div class="opportunity-feature reveal">
+        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=85" alt="Commercial property development">
+
+        <div class="opportunity-feature-content">
+          <span>01 / Property and development</span>
+          <h3>Real estate with a long-term perspective.</h3>
+          <p>
+            Supporting property opportunities and development projects
+            designed around enduring value.
+          </p>
+        </div>
+      </div>
+
+      <div class="opportunity-side">
+
+        <div class="opportunity-small reveal">
+          <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1000&q=85" alt="Modern business office">
+          <div class="opportunity-small-content">
+            <span>02 / Business</span>
+            <h3>Backing business growth.</h3>
+          </div>
+        </div>
+
+        <div class="opportunity-small reveal">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1000&q=85" alt="Urban infrastructure">
+          <div class="opportunity-small-content">
+            <span>03 / Infrastructure</span>
+            <h3>Building essential foundations.</h3>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="container about-grid">
+
+    <div class="about-image-wrap reveal">
+      <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1200&q=85" alt="Modern corporate workspace">
+
+      <div class="about-image-note">
+        <strong>FOMTAX</strong>
+        <span>Creating value through investment, partnerships and development.</span>
+      </div>
+    </div>
+
+    <div class="about-content reveal">
+      <span class="section-label">About FOMTAX</span>
+
+      <h2 class="section-heading">Driven by opportunity. <span>Focused on value.</span></h2>
+
+      <p>
+        FOMTAX is focused on investment, real estate, infrastructure and
+        long-term value creation. We invest in companies, businesses and
+        projects with the potential to grow, develop and make a meaningful impact.
+      </p>
+
+      <p>
+        Our approach is built around recognising opportunities, forming
+        strategic relationships and supporting the growth of the ventures
+        we work with.
+      </p>
+
+      <p>
+        We believe that sustainable progress comes from a combination of
+        thoughtful investment, strong partnerships and a clear vision
+        for the future.
+      </p>
+
+      <a href="#contact" class="blue-button">Connect with us <span class="arrow">↗</span></a>
+    </div>
+
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="projects" id="projects">
+  <div class="container">
+
+    <div class="projects-heading reveal">
+      <div>
+        <span class="section-label">Our work</span>
+        <h2 class="section-heading">Turning potential into <span>progress.</span></h2>
+      </div>
+    </div>
+
+    <div class="project-feature reveal">
+
+      <div class="project-image">
+        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1400&q=90" alt="Contemporary business district">
+      </div>
+
+      <div class="project-details">
+        <span class="section-label">Investment and development</span>
+
+        <h3>Creating opportunities that stand the test of time.</h3>
+
+        <p>
+          From business investments to real estate and infrastructure,
+          we focus on opportunities that can generate long-term value.
+          Our work is guided by a commitment to strategic thinking,
+          collaboration and sustainable growth.
+        </p>
+
+        <div class="project-meta">
+          <div>
+            <span>Focus</span>
+            <strong>Long-term value</strong>
+          </div>
+
+          <div>
+            <span>Approach</span>
+            <strong>Strategic investment</strong>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GLOBAL REACH -->
+<section class="global" id="global">
+  <div class="container global-grid">
+
+    <div class="global-content reveal">
+      <span class="section-label">Our perspective</span>
+
+      <h2 class="section-heading">Thinking beyond <span>boundaries.</span></h2>
+
+      <p>
+        Opportunities can emerge across markets, industries and regions.
+        We maintain an open and forward-looking perspective, seeking
+        partnerships and investments that align with our long-term objectives.
+      </p>
+
+      <p style="margin-top:18px;">
+        By connecting ideas, resources and expertise, we aim to support
+        ventures that contribute to business development and wider economic progress.
+      </p>
+    </div>
+
+    <div class="global-visual reveal">
+      <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1200&q=85" alt="Business professionals collaborating">
+
+      <div class="global-stat">
+        <strong>Global</strong>
+        <span>A broader perspective on opportunity.</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- IMPACT -->
+<section class="impact" id="impact">
+  <div class="container">
+
+    <div class="impact-header reveal">
+      <div>
+        <span class="section-label">Our ambition</span>
+        <h2 class="section-heading">Growth that creates <span>lasting impact.</span></h2>
+      </div>
+
+      <p>
+        We look beyond immediate outcomes, focusing on the potential
+        for businesses, projects and partnerships to create enduring value.
+      </p>
+    </div>
+
+    <div class="impact-stats">
+
+      <div class="impact-stat reveal">
+        <strong>01</strong>
+        <span>Long-term thinking</span>
+      </div>
+
+      <div class="impact-stat reveal">
+        <strong>02</strong>
+        <span>Strategic investment</span>
+      </div>
+
+      <div class="impact-stat reveal">
+        <strong>03</strong>
+        <span>Business development</span>
+      </div>
+
+      <div class="impact-stat reveal">
+        <strong>04</strong>
+        <span>Meaningful partnerships</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PRINCIPLES -->
+<section class="principles" id="principles">
+  <div class="container">
+
+    <div class="principles-top reveal">
+      <div>
+        <span class="section-label">What guides us</span>
+        <h2 class="section-heading">The principles behind <span>our decisions.</span></h2>
+      </div>
+
+      <p>
+        Every opportunity we pursue is considered through a set of principles
+        that guide how we invest, collaborate and work towards sustainable growth.
+      </p>
+    </div>
+
+    <div class="principle-grid">
+
+      <div class="principle reveal">
+        <span class="principle-number">01 / PURPOSE</span>
+        <h3>Purposeful investment</h3>
+        <p>
+          We look for opportunities where investment can support
+          meaningful development and lasting value.
+        </p>
+      </div>
+
+      <div class="principle reveal">
+        <span class="principle-number">02 / INTEGRITY</span>
+        <h3>Integrity and trust</h3>
+        <p>
+          We believe strong relationships are built through transparency,
+          accountability and responsible decision-making.
+        </p>
+      </div>
+
+      <div class="principle reveal">
+        <span class="principle-number">03 / VISION</span>
+        <h3>Long-term vision</h3>
+        <p>
+          We consider the bigger picture and focus on opportunities
+          with the potential to develop over time.
+        </p>
+      </div>
+
+      <div class="principle reveal">
+        <span class="principle-number">04 / PARTNERSHIP</span>
+        <h3>Working together</h3>
+        <p>
+          We value collaboration and recognise the importance of
+          working with capable people and organisations.
+        </p>
+      </div>
+
+      <div class="principle reveal">
+        <span class="principle-number">05 / GROWTH</span>
+        <h3>Continuous development</h3>
+        <p>
+          We support progress through learning, strategic thinking
+          and a willingness to recognise new possibilities.
+        </p>
+      </div>
+
+      <div class="principle reveal">
+        <span class="principle-number">06 / IMPACT</span>
+        <h3>Creating lasting value</h3>
+        <p>
+          We aim to contribute to businesses, projects and communities
+          through thoughtful investment and development.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section class="team" id="team">
+  <div class="container">
+
+    <div class="team-heading reveal">
+      <div>
+        <span class="section-label">Our people</span>
+        <h2 class="section-heading">People behind <span>the vision.</span></h2>
+      </div>
+
+      <p>
+        Strong businesses and successful projects are built by people.
+        We value expertise, collaboration and shared ambition.
+      </p>
+    </div>
+
+    <div class="team-grid">
+
+      <div class="team-card reveal">
+        <div class="team-photo">
+          <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=900&q=85" alt="Business professional">
+        </div>
+        <div class="team-info">
+          <h3>Leadership</h3>
+          <p>Strategy and direction</p>
+        </div>
+      </div>
+
+      <div class="team-card reveal">
+        <div class="team-photo">
+          <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=900&q=85" alt="Business professional">
+        </div>
+        <div class="team-info">
+          <h3>Investment</h3>
+          <p>Opportunity and development</p>
+        </div>
+      </div>
+
+      <div class="team-card reveal">
+        <div class="team-photo">
+          <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=900&q=85" alt="Business professional">
+        </div>
+        <div class="team-info">
+          <h3>Partnerships</h3>
+          <p>Relationships and collaboration</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- INSIGHTS -->
+<section class="insights" id="insights">
+  <div class="container">
+
+    <div class="insights-heading reveal">
+      <div>
+        <span class="section-label">Ideas and perspectives</span>
+        <h2 class="section-heading">Thinking about <span>what's next.</span></h2>
+      </div>
+
+      <a href="#contact" class="blue-button">Start a conversation <span class="arrow">↗</span></a>
+    </div>
+
+    <div class="insight-grid">
+
+      <article class="insight-card reveal">
+        <div class="insight-image">
+          <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=85" alt="Business district">
+        </div>
+        <span class="insight-category">Investment</span>
+        <h3>Recognising opportunities for long-term business growth.</h3>
+        <p>
+          Understanding the potential behind companies and the role
+          strategic investment can play in their development.
+        </p>
+      </article>
+
+      <article class="insight-card reveal">
+        <div class="insight-image">
+          <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=900&q=85" alt="Modern architecture">
+        </div>
+        <span class="insight-category">Real estate</span>
+        <h3>Building value through thoughtful property development.</h3>
+        <p>
+          Exploring how careful planning and long-term thinking
+          contribute to meaningful development.
+        </p>
+      </article>
+
+      <article class="insight-card reveal">
+        <div class="insight-image">
+          <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=85" alt="Business collaboration">
+        </div>
+        <span class="insight-category">Partnerships</span>
+        <h3>The importance of strategic relationships in business.</h3>
+        <p>
+          How collaboration, shared ambition and complementary expertise
+          can unlock new opportunities.
+        </p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="container">
+
+    <div class="contact-inner reveal">
+      <div class="contact-content">
+        <span class="section-label">Let's connect</span>
+
+        <h2>Have an opportunity in mind?</h2>
+
+        <p>
+          Whether you are exploring an investment, developing a project
+          or looking for a strategic partner, we would welcome the opportunity
+          to hear from you.
+        </p>
+      </div>
+
+      <a href="mailto:info@fomtax.com" class="blue-button">
+        Get in touch <span class="arrow">↗</span>
+      </a>
+    </div>
+
+  </div>
+</section>
+
 </main>
+
 <!-- FOOTER -->
-<footer class="footer"><div class="container"><div class="footer-top"><div class="footer-brand"><a href="index.html" class="brand"><div class="brand-mark"><span>F</span></div><div><div class="brand-name">FOMTAX</div><span class="brand-sub">CAPITAL PARTNERS</span></div></a><p> A considered approach to investment, meaningful partnerships and the pursuit of enduring value. </p><div class="socials"><a href="#" aria-label="LinkedIn">in</a><a href="#" aria-label="Instagram">ig</a><a href="#" aria-label="X">X</a></div></div><div class="footer-column"><h4>Explore</h4><a href="about.html">About us</a><a href="what-we-do.html">What we do</a><a href="services.html">Our approach</a><a href="projects.html">Projects</a><a href="team.html">Our people</a></div><div class="footer-column"><h4>Our interests</h4><a href="#focus">Real estate</a><a href="#focus">Private capital</a><a href="#focus">Infrastructure</a><a href="#focus">Growth & innovation</a><a href="#impact">Responsible investing</a></div><div class="footer-column"><h4>Get in touch</h4><a href="mailto:info@aurencapital.com">info@aurencapital.com</a><a href="contact.html">Business enquiries</a><a href="contact.html">Partnership opportunities</a><a href="contact.html">General enquiries</a></div></div><div class="footer-bottom"><p>© <span id="year"></span> FOMTAX. All rights reserved.</p><div class="footer-legal"><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a><a href="disclaimer.html">Disclaimer</a></div><p>Investing in what endures.</p></div></div></footer>
+<footer>
+  <div class="container">
+
+    <div class="footer-top">
+
+      <div class="footer-brand">
+        <a href="#home" class="logo">FOM<span>TAX</span></a>
+
+        <p>
+          Investing in companies, businesses and projects.
+          Building partnerships and creating long-term value
+          through strategic investment and development.
+        </p>
+      </div>
+
+      <div class="footer-column">
+        <h4>Explore</h4>
+        <a href="#about">About FOMTAX</a>
+        <a href="#focus">What we do</a>
+        <a href="#approach">Our approach</a>
+        <a href="#projects">Our work</a>
+        <a href="#team">Our people</a>
+      </div>
+
+      <div class="footer-column">
+        <h4>Our interests</h4>
+        <a href="#focus">Business investment</a>
+        <a href="#focus">Real estate</a>
+        <a href="#focus">Infrastructure</a>
+        <a href="#focus">Strategic partnerships</a>
+      </div>
+
+      <div class="footer-column">
+        <h4>Get in touch</h4>
+        <a href="mailto:info@fomtax.com">Email us</a>
+        <a href="#contact">Start a conversation</a>
+        <a href="#contact">Investment enquiries</a>
+        <a href="#contact">Partnership enquiries</a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> FOMTAX. All rights reserved.</span>
+
+      <div class="footer-legal">
+        <a href="#">Privacy policy</a>
+        <a href="#">Terms of use</a>
+      </div>
+
+      <span>Investment. Development. Growth.</span>
+    </div>
+
+  </div>
+</footer>
 
 <script>
-/* =========================
-   STICKY HEADER
-========================= */
-const header = document.getElementById("header");
-function updateHeader() {
-  header.classList.toggle("scrolled", window.scrollY > 40);
-}
-window.addEventListener("scroll", updateHeader, { passive: true });
-updateHeader();
+/* MOBILE NAVIGATION */
 
-/* =========================
-   MOBILE MENU
-========================= */
 const menuToggle = document.getElementById("menuToggle");
 const navLinks = document.getElementById("navLinks");
-const navItems = navLinks.querySelectorAll("a");
-
-function closeMenu() {
-  navLinks.classList.remove("open");
-  document.body.classList.remove("menu-open");
-  menuToggle.textContent = "☰";
-  menuToggle.setAttribute("aria-expanded", "false");
-  menuToggle.setAttribute("aria-label", "Open menu");
-}
 
 menuToggle.addEventListener("click", () => {
-  const open = navLinks.classList.toggle("open");
-  document.body.classList.toggle("menu-open", open);
-  menuToggle.textContent = open ? "×" : "☰";
-  menuToggle.setAttribute("aria-expanded", String(open));
-  menuToggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+  const isOpen = navLinks.classList.toggle("open");
+  menuToggle.setAttribute("aria-expanded", isOpen);
+  menuToggle.innerHTML = isOpen ? "&times;" : "☰";
 });
 
-navItems.forEach(link => link.addEventListener("click", closeMenu));
-
-window.addEventListener("resize", () => {
-  if (window.innerWidth > 900) closeMenu();
-});
-
-/* =========================
-   HERO VIDEO SLIDER
-   Changes every 2 seconds.
-   Text remains fixed.
-========================= */
-const videos = Array.from(document.querySelectorAll(".hero-video"));
-const slideNumber = document.getElementById("slideNumber");
-let currentSlide = 0;
-let videoTimer;
-
-function showSlide(index) {
-  videos.forEach((video, i) => {
-    video.classList.toggle("active", i === index);
-
-    if (i === index) {
-      video.play().catch(() => {});
-    } else {
-      video.pause();
-    }
+document.querySelectorAll(".nav-links a").forEach(link => {
+  link.addEventListener("click", () => {
+    navLinks.classList.remove("open");
+    menuToggle.setAttribute("aria-expanded", "false");
+    menuToggle.innerHTML = "☰";
   });
-
-  slideNumber.textContent = String(index + 1);
-  currentSlide = index;
-}
-
-function startVideoSlider() {
-  clearInterval(videoTimer);
-
-  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-    showSlide(0);
-    return;
-  }
-
-  showSlide(currentSlide);
-
-  videoTimer = setInterval(() => {
-    const next = (currentSlide + 1) % videos.length;
-    showSlide(next);
-  }, 2000);
-}
-
-startVideoSlider();
-
-/* Pause videos when the tab is not visible. */
-document.addEventListener("visibilitychange", () => {
-  if (document.hidden) {
-    clearInterval(videoTimer);
-    videos.forEach(video => video.pause());
-  } else {
-    startVideoSlider();
-  }
 });
 
-/* =========================
-   SCROLL REVEAL ANIMATIONS
-========================= */
+/* HERO IMAGE SLIDER */
+
+const heroImages = document.querySelectorAll(".hero-image");
+let currentHeroImage = 0;
+
+function changeHeroImage() {
+  heroImages[currentHeroImage].classList.remove("active");
+
+  currentHeroImage = (currentHeroImage + 1) % heroImages.length;
+
+  heroImages[currentHeroImage].classList.add("active");
+}
+
+setInterval(changeHeroImage, 5000);
+
+/* SCROLL REVEAL */
+
 const revealElements = document.querySelectorAll(".reveal");
-let observer;
 
-if ("IntersectionObserver" in window) {
-  observer = new IntersectionObserver((entries, obs) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add("visible");
-        obs.unobserve(entry.target);
-      }
-    });
-  }, {
-    threshold: 0.12,
-    rootMargin: "0px 0px -35px 0px"
-  });
-}
-
-/* =========================
-   ANIMATE ALL CONTENT OUTSIDE THE HERO
-   The hero is deliberately excluded and remains untouched.
-========================= */
-const animatedContent = [
-  ".intro-top > *", ".metric", ".focus-heading-row", ".focus-card",
-  ".approach-image-wrap", ".approach-content", ".approach-item",
-  ".opportunity-heading", ".opportunity-card", ".about-content",
-  ".about-image-grid", ".portfolio-head", ".portfolio-feature",
-  ".portfolio-small", ".global-content", ".global-visual",
-  ".impact-image", ".impact-content", ".impact-point",
-  ".principles-head", ".principle", ".team-head", ".team-card",
-  ".insights-head", ".insight-card", ".cta-inner > *",
-  ".footer-top > *", ".footer-bottom > *"
-].join(",");
-
-document.querySelectorAll(animatedContent).forEach((element, index) => {
-  if (!element.closest(".hero") && !element.classList.contains("reveal")) {
-    element.classList.add("reveal");
-
-    if (index % 4) {
-      element.classList.add(`delay-${index % 4}`);
+const revealObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("visible");
+      revealObserver.unobserve(entry.target);
     }
-  }
+  });
+}, {
+  threshold: 0.12
 });
 
-/* Observe newly tagged elements as well as the original reveal elements. */
-if ("IntersectionObserver" in window) {
-  document.querySelectorAll(".reveal:not(.visible)").forEach(element => observer.observe(element));
-} else {
-  document.querySelectorAll(".reveal").forEach(element => element.classList.add("visible"));
-}
+revealElements.forEach(element => {
+  revealObserver.observe(element);
+});
 
-/* =========================
-   FOOTER YEAR
-========================= */
+/* AUTOMATIC COPYRIGHT YEAR */
+
 document.getElementById("year").textContent = new Date().getFullYear();
 </script>
 
-</body></html>
+</body>
+</html>
