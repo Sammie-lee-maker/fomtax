@@ -3,1686 +3,1752 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#0d0d10">
 <title>FOMTAX | Investment. Development. Growth.</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=Inter+Tight:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 
 <style>
-:root {
-  --navy: #071b3e;
-  --blue: #174ea6;
-  --blue-light: #2f70d4;
-  --pale: #edf4ff;
-  --pale-2: #f5f8fd;
-  --white: #ffffff;
-  --ink: #101d32;
-  --text: #526078;
-  --muted: #8290a5;
-  --line: #dfe7f2;
-  --container: 1280px;
-  --heading: "Manrope", sans-serif;
-  --body: "DM Sans", sans-serif;
-}
-
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-html {
-  scroll-behavior: smooth;
-  scroll-padding-top: 90px;
-}
-
-body {
-  font-family: var(--body);
-  color: var(--ink);
-  background: var(--white);
-  overflow-x: hidden;
-}
-
-a {
-  text-decoration: none;
-  color: inherit;
-}
-
-button {
-  font: inherit;
-}
-
-img {
-  display: block;
-  width: 100%;
-  object-fit: cover;
-}
-
-.container {
-  width: min(var(--container), calc(100% - 100px));
-  margin: auto;
-}
-
-.section-label {
-  display: inline-flex;
-  align-items: center;
-  gap: 12px;
-  color: var(--blue);
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-}
-
-.section-label::before {
-  content: "";
-  width: 25px;
-  height: 2px;
-  background: var(--blue-light);
-}
-
-.section-heading {
-  font-family: var(--heading);
-  font-size: clamp(36px, 4.5vw, 64px);
-  line-height: 1.1;
-  letter-spacing: -2.8px;
-  font-weight: 700;
-  color: var(--navy);
-}
-
-.section-heading span {
-  color: var(--blue-light);
-}
-
-.section-copy {
-  color: var(--text);
-  font-size: 15px;
-  line-height: 1.9;
-}
-
-.blue-button {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 18px;
-  padding: 16px 23px;
-  background: var(--blue);
-  color: white;
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: .5px;
-  transition: .3s ease;
-  border: 1px solid var(--blue);
-}
-
-.blue-button:hover {
-  background: var(--navy);
-  border-color: var(--navy);
-  transform: translateY(-3px);
-}
-
-.blue-button .arrow {
-  font-size: 17px;
-  transition: transform .3s ease;
-}
-
-.blue-button:hover .arrow {
-  transform: translateX(5px);
-}
-
-/* HEADER */
-
-header {
-  height: 88px;
-  width: 100%;
-  position: fixed;
-  top: 0;
-  left: 0;
-  z-index: 1000;
-  background: rgba(255,255,255,.96);
-  border-bottom: 1px solid rgba(15,48,91,.08);
-  backdrop-filter: blur(16px);
-}
-
-.navbar {
-  height: 100%;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-}
-
-.logo {
-  font-family: var(--heading);
-  font-size: 27px;
-  font-weight: 800;
-  letter-spacing: 3px;
-  color: var(--navy);
-}
-
-.logo span {
-  color: var(--blue-light);
-}
-
-.nav-links {
-  display: flex;
-  align-items: center;
-  gap: 34px;
-}
-
-.nav-links a {
-  font-size: 12px;
-  color: #45536a;
-  font-weight: 600;
-  transition: .3s;
-}
-
-.nav-links a:hover {
-  color: var(--blue-light);
-}
-
-.nav-cta {
-  padding: 13px 20px;
-  background: var(--navy);
-  color: white !important;
-}
-
-.nav-cta:hover {
-  background: var(--blue);
-}
-
-.menu-toggle {
-  display: none;
-  border: 0;
-  background: transparent;
-  color: var(--navy);
-  font-size: 27px;
-  cursor: pointer;
-}
-
-/* HERO */
-
-.hero {
-  min-height: 760px;
-  padding-top: 88px;
-  position: relative;
-  background: var(--navy);
-  color: white;
-  overflow: hidden;
-}
-
-.hero-inner {
-  min-height: 672px;
-  display: grid;
-  grid-template-columns: 1.05fr .95fr;
-  align-items: center;
-  gap: 50px;
-  position: relative;
-  z-index: 2;
-}
-
-.hero-content {
-  padding: 65px 0;
-}
-
-.hero-eyebrow {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  color: #a9c9ff;
-  font-size: 11px;
-  letter-spacing: 2.5px;
-  text-transform: uppercase;
-  font-weight: 700;
-  margin-bottom: 30px;
-}
-
-.hero-eyebrow::before {
-  content: "";
-  width: 34px;
-  height: 1px;
-  background: #7eaeff;
-}
-
-.hero h1 {
-  font-family: var(--heading);
-  font-size: clamp(52px, 6.5vw, 88px);
-  line-height: 1.02;
-  letter-spacing: -5px;
-  max-width: 700px;
-  font-weight: 700;
-}
-
-.hero h1 span {
-  color: #8dbaff;
-}
-
-.hero-description {
-  max-width: 510px;
-  margin-top: 27px;
-  font-size: 15px;
-  line-height: 1.9;
-  color: #c4d2e8;
-}
-
-.hero-actions {
-  display: flex;
-  align-items: center;
-  gap: 25px;
-  margin-top: 37px;
-}
-
-.hero-actions .blue-button {
-  background: white;
-  color: var(--navy);
-  border-color: white;
-}
-
-.hero-actions .blue-button:hover {
-  background: #dceaff;
-  border-color: #dceaff;
-}
-
-.hero-text-link {
-  color: white;
-  font-size: 12px;
-  font-weight: 700;
-  border-bottom: 1px solid rgba(255,255,255,.5);
-  padding-bottom: 7px;
-}
-
-.hero-visual {
-  height: 510px;
-  position: relative;
-}
-
-.hero-image {
-  width: 100%;
-  height: 100%;
-  position: absolute;
-  inset: 0;
-  opacity: 0;
-  transition: opacity 1s ease;
-}
-
-.hero-image.active {
-  opacity: 1;
-}
-
-.hero-image img {
-  height: 100%;
-  object-fit: cover;
-}
-
-.hero-visual::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(90deg, rgba(7,27,62,.12), transparent 40%),
-              linear-gradient(0deg, rgba(7,27,62,.35), transparent 50%);
-  pointer-events: none;
-}
-
-.hero-image-label {
-  position: absolute;
-  z-index: 3;
-  bottom: 25px;
-  left: 25px;
-  color: white;
-  font-size: 11px;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-}
-
-.hero-bottom {
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  width: 100%;
-  border-top: 1px solid rgba(255,255,255,.18);
-  z-index: 4;
-}
-
-.hero-bottom-inner {
-  min-height: 78px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  color: #d0dced;
-  font-size: 11px;
-  letter-spacing: 1.4px;
-  text-transform: uppercase;
-}
-
-.hero-bottom strong {
-  color: white;
-  font-size: 12px;
-}
-
-/* INTRODUCTION */
-
-.introduction {
-  padding: 140px 0;
-  background: white;
-}
-
-.intro-grid {
-  display: grid;
-  grid-template-columns: .8fr 1.2fr;
-  gap: 100px;
-}
-
-.intro-side {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-}
-
-.intro-number {
-  font-family: var(--heading);
-  font-size: 130px;
-  line-height: 1;
-  color: #e6effc;
-  font-weight: 800;
-  letter-spacing: -10px;
-}
-
-.intro-main h2 {
-  font-family: var(--heading);
-  font-size: clamp(37px, 4.5vw, 61px);
-  line-height: 1.15;
-  letter-spacing: -2.5px;
-  color: var(--navy);
-  margin-bottom: 28px;
-}
-
-.intro-main h2 span {
-  color: var(--blue-light);
-}
-
-.intro-main p {
-  max-width: 720px;
-  font-size: 16px;
-  line-height: 1.95;
-  color: var(--text);
-}
-
-.intro-bottom {
-  margin-top: 35px;
-}
-
-/* INVESTMENT FOCUS */
-
-.focus {
-  padding: 125px 0 135px;
-  background: var(--pale-2);
-}
-
-.focus-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: end;
-  gap: 50px;
-  margin-bottom: 65px;
-}
-
-.focus-header .section-heading {
-  max-width: 650px;
-  margin-top: 20px;
-}
-
-.focus-header p {
-  max-width: 330px;
-  font-size: 14px;
-  line-height: 1.9;
-  color: var(--text);
-}
-
-.focus-list {
-  border-top: 1px solid #cfdced;
-}
-
-.focus-item {
-  display: grid;
-  grid-template-columns: 90px 1fr 1fr 50px;
-  align-items: center;
-  gap: 35px;
-  padding: 35px 0;
-  border-bottom: 1px solid #cfdced;
-  transition: .3s;
-}
-
-.focus-item:hover {
-  padding-left: 15px;
-  background: rgba(255,255,255,.6);
-}
-
-.focus-index {
-  color: var(--blue-light);
-  font-size: 13px;
-  font-weight: 700;
-}
-
-.focus-item h3 {
-  font-family: var(--heading);
-  font-size: 26px;
-  color: var(--navy);
-}
-
-.focus-item p {
-  color: var(--text);
-  font-size: 13px;
-  line-height: 1.8;
-}
-
-.focus-arrow {
-  color: var(--blue);
-  font-size: 24px;
-}
-
-/* APPROACH */
-
-.approach {
-  padding: 130px 0;
-  background: var(--navy);
-  color: white;
-  position: relative;
-  overflow: hidden;
-}
-
-.approach::after {
-  content: "F";
-  position: absolute;
-  right: -20px;
-  bottom: -210px;
-  font-family: var(--heading);
-  font-size: 600px;
-  line-height: 1;
-  font-weight: 800;
-  color: rgba(255,255,255,.025);
-  pointer-events: none;
-}
-
-.approach-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 100px;
-  position: relative;
-  z-index: 1;
-}
-
-.approach .section-label {
-  color: #9ec4ff;
-}
-
-.approach .section-heading {
-  color: white;
-  margin-top: 23px;
-}
-
-.approach .section-heading span {
-  color: #83b2ff;
-}
-
-.approach-copy {
-  color: #c0cee2;
-  font-size: 15px;
-  line-height: 2;
-  margin-top: 28px;
-  max-width: 510px;
-}
-
-.approach-steps {
-  display: flex;
-  flex-direction: column;
-}
-
-.approach-step {
-  padding: 25px 0;
-  border-bottom: 1px solid rgba(255,255,255,.17);
-  display: grid;
-  grid-template-columns: 55px 1fr;
-  gap: 25px;
-}
-
-.approach-step:first-child {
-  border-top: 1px solid rgba(255,255,255,.17);
-}
-
-.approach-step span {
-  color: #8bb8ff;
-  font-size: 12px;
-  font-weight: 700;
-}
-
-.approach-step h3 {
-  font-family: var(--heading);
-  font-size: 21px;
-  margin-bottom: 9px;
-}
-
-.approach-step p {
-  font-size: 13px;
-  line-height: 1.8;
-  color: #bdcbe0;
-}
-
-/* OPPORTUNITIES */
-
-.opportunities {
-  padding: 135px 0;
-  background: white;
-}
-
-.opportunities-top {
-  display: grid;
-  grid-template-columns: 1fr .7fr;
-  align-items: end;
-  gap: 60px;
-  margin-bottom: 60px;
-}
-
-.opportunities-top .section-heading {
-  margin-top: 20px;
-  max-width: 700px;
-}
-
-.opportunities-top p {
-  color: var(--text);
-  font-size: 14px;
-  line-height: 1.9;
-  padding-bottom: 5px;
-}
-
-.opportunity-grid {
-  display: grid;
-  grid-template-columns: 1.2fr .8fr;
-  gap: 22px;
-}
-
-.opportunity-feature {
-  min-height: 480px;
-  position: relative;
-  overflow: hidden;
-  background: var(--navy);
-}
-
-.opportunity-feature img,
-.opportunity-small img {
-  height: 100%;
-  transition: transform .7s ease;
-}
-
-.opportunity-feature:hover img,
-.opportunity-small:hover img {
-  transform: scale(1.05);
-}
-
-.opportunity-feature::after,
-.opportunity-small::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(0deg, rgba(5,22,49,.9), transparent 75%);
-}
-
-.opportunity-feature-content {
-  position: absolute;
-  z-index: 2;
-  bottom: 35px;
-  left: 35px;
-  right: 35px;
-  color: white;
-}
-
-.opportunity-feature-content span,
-.opportunity-small-content span {
-  color: #a9cbff;
-  font-size: 10px;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-}
-
-.opportunity-feature-content h3 {
-  font-family: var(--heading);
-  font-size: 35px;
-  margin-top: 12px;
-}
-
-.opportunity-feature-content p {
-  color: #d2deee;
-  font-size: 13px;
-  line-height: 1.8;
-  max-width: 480px;
-  margin-top: 10px;
-}
-
-.opportunity-side {
-  display: grid;
-  grid-template-rows: 1fr 1fr;
-  gap: 22px;
-}
-
-.opportunity-small {
-  min-height: 228px;
-  position: relative;
-  overflow: hidden;
-  background: var(--navy);
-}
-
-.opportunity-small-content {
-  position: absolute;
-  z-index: 2;
-  bottom: 23px;
-  left: 25px;
-  color: white;
-}
-
-.opportunity-small-content h3 {
-  font-family: var(--heading);
-  font-size: 22px;
-  margin-top: 8px;
-}
-
-/* ABOUT */
-
-.about {
-  padding: 135px 0;
-  background: var(--pale);
-}
-
-.about-grid {
-  display: grid;
-  grid-template-columns: .9fr 1.1fr;
-  gap: 90px;
-  align-items: center;
-}
-
-.about-image-wrap {
-  position: relative;
-  min-height: 540px;
-}
-
-.about-image-wrap img {
-  height: 540px;
-}
-
-.about-image-note {
-  position: absolute;
-  right: -30px;
-  bottom: 35px;
-  width: 190px;
-  padding: 25px;
-  background: var(--blue);
-  color: white;
-}
-
-.about-image-note strong {
-  display: block;
-  font-family: var(--heading);
-  font-size: 38px;
-  margin-bottom: 7px;
-}
-
-.about-image-note span {
-  font-size: 11px;
-  line-height: 1.6;
-}
-
-.about-content .section-heading {
-  margin-top: 22px;
-  margin-bottom: 25px;
-}
-
-.about-content p {
-  font-size: 14px;
-  line-height: 1.95;
-  color: var(--text);
-  margin-bottom: 18px;
-}
-
-.about-content .blue-button {
-  margin-top: 17px;
-}
-
-/* PROJECTS */
-
-.projects {
-  padding: 135px 0;
-  background: white;
-}
-
-.projects-heading {
-  display: flex;
-  justify-content: space-between;
-  align-items: end;
-  gap: 40px;
-  margin-bottom: 60px;
-}
-
-.projects-heading .section-heading {
-  max-width: 650px;
-  margin-top: 20px;
-}
-
-.project-feature {
-  display: grid;
-  grid-template-columns: 1.1fr .9fr;
-  min-height: 480px;
-  background: var(--pale-2);
-}
-
-.project-image {
-  min-height: 480px;
-  overflow: hidden;
-}
-
-.project-image img {
-  height: 100%;
-  transition: .7s;
-}
-
-.project-feature:hover .project-image img {
-  transform: scale(1.04);
-}
-
-.project-details {
-  padding: 65px;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-}
-
-.project-details .section-label {
-  margin-bottom: 25px;
-}
-
-.project-details h3 {
-  font-family: var(--heading);
-  font-size: clamp(30px, 3vw, 43px);
-  line-height: 1.2;
-  letter-spacing: -1.5px;
-  color: var(--navy);
-  margin-bottom: 20px;
-}
-
-.project-details p {
-  font-size: 14px;
-  color: var(--text);
-  line-height: 1.9;
-}
-
-.project-meta {
-  display: flex;
-  gap: 35px;
-  border-top: 1px solid var(--line);
-  margin-top: 35px;
-  padding-top: 25px;
-}
-
-.project-meta span {
-  color: var(--muted);
-  font-size: 10px;
-  letter-spacing: 1px;
-  text-transform: uppercase;
-}
-
-.project-meta strong {
-  display: block;
-  color: var(--navy);
-  font-size: 13px;
-  margin-top: 8px;
-}
-
-/* GLOBAL REACH */
-
-.global {
-  padding: 120px 0;
-  background: #f4f8ff;
-  overflow: hidden;
-}
-
-.global-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  align-items: center;
-  gap: 90px;
-}
-
-.global-content .section-heading {
-  margin-top: 22px;
-  margin-bottom: 25px;
-}
-
-.global-content p {
-  color: var(--text);
-  font-size: 14px;
-  line-height: 1.95;
-  max-width: 500px;
-}
-
-.global-visual {
-  position: relative;
-  min-height: 420px;
-}
-
-.global-visual img {
-  height: 420px;
-}
-
-.global-stat {
-  position: absolute;
-  left: -35px;
-  bottom: 35px;
-  background: white;
-  padding: 27px 32px;
-  box-shadow: 0 15px 45px rgba(7,27,62,.1);
-}
-
-.global-stat strong {
-  display: block;
-  font-family: var(--heading);
-  font-size: 38px;
-  color: var(--blue);
-}
-
-.global-stat span {
-  display: block;
-  color: var(--text);
-  font-size: 11px;
-  margin-top: 5px;
-}
-
-/* IMPACT */
-
-.impact {
-  padding: 115px 0;
-  background: var(--blue);
-  color: white;
-}
-
-.impact-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: end;
-  gap: 60px;
-  margin-bottom: 65px;
-}
-
-.impact .section-label {
-  color: #c4dcff;
-}
-
-.impact .section-heading {
-  color: white;
-  margin-top: 20px;
-  max-width: 650px;
-}
-
-.impact .section-heading span {
-  color: #b8d4ff;
-}
-
-.impact-header p {
-  max-width: 340px;
-  color: #d7e6fb;
-  font-size: 13px;
-  line-height: 1.9;
-}
-
-.impact-stats {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  border-top: 1px solid rgba(255,255,255,.25);
-  border-bottom: 1px solid rgba(255,255,255,.25);
-}
-
-.impact-stat {
-  padding: 40px 25px 40px 0;
-  border-right: 1px solid rgba(255,255,255,.2);
-}
-
-.impact-stat:not(:first-child) {
-  padding-left: 30px;
-}
-
-.impact-stat:last-child {
-  border-right: 0;
-}
-
-.impact-stat strong {
-  display: block;
-  font-family: var(--heading);
-  font-size: 42px;
-  letter-spacing: -2px;
-}
-
-.impact-stat span {
-  display: block;
-  margin-top: 12px;
-  color: #d4e5ff;
-  font-size: 11px;
-  letter-spacing: 1px;
-  text-transform: uppercase;
-}
-
-/* PRINCIPLES */
-
-.principles {
-  padding: 135px 0;
-  background: white;
-}
-
-.principles-top {
-  display: grid;
-  grid-template-columns: .9fr 1.1fr;
-  gap: 90px;
-  margin-bottom: 70px;
-}
-
-.principles-top .section-heading {
-  margin-top: 20px;
-}
-
-.principles-top p {
-  font-size: 14px;
-  line-height: 1.9;
-  color: var(--text);
-  align-self: end;
-  max-width: 520px;
-}
-
-.principle-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  border-top: 1px solid var(--line);
-  border-left: 1px solid var(--line);
-}
-
-.principle {
-  min-height: 250px;
-  padding: 35px;
-  border-right: 1px solid var(--line);
-  border-bottom: 1px solid var(--line);
-  transition: .3s;
-}
-
-.principle:hover {
-  background: var(--pale-2);
-}
-
-.principle-number {
-  font-size: 11px;
-  font-weight: 700;
-  color: var(--blue-light);
-}
-
-.principle h3 {
-  font-family: var(--heading);
-  font-size: 22px;
-  color: var(--navy);
-  margin: 35px 0 15px;
-}
-
-.principle p {
-  color: var(--text);
-  font-size: 13px;
-  line-height: 1.8;
-}
-
-/* TEAM */
-
-.team {
-  padding: 125px 0;
-  background: var(--pale-2);
-}
-
-.team-heading {
-  display: flex;
-  justify-content: space-between;
-  align-items: end;
-  gap: 50px;
-  margin-bottom: 60px;
-}
-
-.team-heading .section-heading {
-  margin-top: 20px;
-}
-
-.team-heading p {
-  max-width: 340px;
-  font-size: 13px;
-  line-height: 1.9;
-  color: var(--text);
-}
-
-.team-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 25px;
-}
-
-.team-card {
-  background: white;
-}
-
-.team-photo {
-  height: 350px;
-  overflow: hidden;
-  background: #dce8f8;
-}
-
-.team-photo img {
-  height: 100%;
-  transition: .6s;
-}
-
-.team-card:hover .team-photo img {
-  transform: scale(1.04);
-}
-
-.team-info {
-  padding: 25px;
-}
-
-.team-info h3 {
-  font-family: var(--heading);
-  font-size: 19px;
-  color: var(--navy);
-}
-
-.team-info p {
-  color: var(--blue);
-  font-size: 11px;
-  margin-top: 8px;
-}
-
-/* INSIGHTS */
-
-.insights {
-  padding: 135px 0;
-  background: white;
-}
-
-.insights-heading {
-  display: flex;
-  justify-content: space-between;
-  align-items: end;
-  margin-bottom: 55px;
-  gap: 40px;
-}
-
-.insights-heading .section-heading {
-  margin-top: 20px;
-}
-
-.insight-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 25px;
-}
-
-.insight-card {
-  border-bottom: 1px solid var(--line);
-  padding-bottom: 25px;
-}
-
-.insight-image {
-  height: 235px;
-  overflow: hidden;
-  margin-bottom: 25px;
-}
-
-.insight-image img {
-  height: 100%;
-  transition: .6s;
-}
-
-.insight-card:hover img {
-  transform: scale(1.05);
-}
-
-.insight-category {
-  font-size: 10px;
-  letter-spacing: 1.5px;
-  text-transform: uppercase;
-  color: var(--blue);
-  font-weight: 700;
-}
-
-.insight-card h3 {
-  font-family: var(--heading);
-  font-size: 21px;
-  line-height: 1.4;
-  color: var(--navy);
-  margin-top: 13px;
-}
-
-.insight-card p {
-  font-size: 13px;
-  line-height: 1.8;
-  color: var(--text);
-  margin-top: 12px;
-}
-
-/* CONTACT */
-
-.contact {
-  padding: 110px 0;
-  background: var(--pale);
-}
-
-.contact-inner {
-  display: grid;
-  grid-template-columns: 1fr auto;
-  align-items: center;
-  gap: 50px;
-  padding: 70px;
-  background: var(--navy);
-  color: white;
-  position: relative;
-  overflow: hidden;
-}
-
-.contact-inner::after {
-  content: "";
-  width: 400px;
-  height: 400px;
-  border: 1px solid rgba(255,255,255,.1);
-  border-radius: 50%;
-  position: absolute;
-  right: 100px;
-  top: -200px;
-  box-shadow: 0 0 0 50px rgba(255,255,255,.025),
-              0 0 0 100px rgba(255,255,255,.02);
-}
-
-.contact-content {
-  position: relative;
-  z-index: 2;
-}
-
-.contact-content .section-label {
-  color: #9fc5ff;
-}
-
-.contact-content h2 {
-  font-family: var(--heading);
-  font-size: clamp(36px, 4.5vw, 60px);
-  line-height: 1.1;
-  letter-spacing: -2px;
-  margin-top: 20px;
-}
-
-.contact-content p {
-  color: #c1d0e6;
-  font-size: 14px;
-  margin-top: 20px;
-  line-height: 1.8;
-  max-width: 500px;
-}
-
-.contact-inner .blue-button {
-  position: relative;
-  z-index: 2;
-  background: white;
-  border-color: white;
-  color: var(--navy);
-  white-space: nowrap;
-}
-
-.contact-inner .blue-button:hover {
-  background: #dceaff;
-}
-
-/* FOOTER */
-
-footer {
-  background: #071b3e;
-  color: white;
-  padding: 85px 0 30px;
-}
-
-.footer-top {
-  display: grid;
-  grid-template-columns: 1.3fr 1fr 1fr 1fr;
-  gap: 65px;
-  padding-bottom: 75px;
-}
-
-.footer-brand .logo {
-  color: white;
-  font-size: 30px;
-}
-
-.footer-brand p {
-  max-width: 270px;
-  color: #aebed4;
-  font-size: 13px;
-  line-height: 1.9;
-  margin-top: 23px;
-}
-
-.footer-column h4 {
-  font-size: 11px;
-  text-transform: uppercase;
-  letter-spacing: 1.5px;
-  color: #8fbaff;
-  margin-bottom: 25px;
-}
-
-.footer-column a {
-  display: block;
-  font-size: 12px;
-  color: #c0cee1;
-  margin-bottom: 16px;
-  transition: .3s;
-}
-
-.footer-column a:hover {
-  color: white;
-  transform: translateX(4px);
-}
-
-.footer-bottom {
-  border-top: 1px solid rgba(255,255,255,.15);
-  padding-top: 25px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 20px;
-  color: #9eafc7;
-  font-size: 11px;
-}
-
-.footer-legal {
-  display: flex;
-  gap: 25px;
-}
-
-.footer-legal a:hover {
-  color: white;
-}
-
-/* REVEAL ANIMATION */
-
-.reveal {
-  opacity: 0;
-  transform: translateY(25px);
-  transition: opacity .8s ease, transform .8s ease;
-}
-
-.reveal.visible {
-  opacity: 1;
-  transform: translateY(0);
-}
-
-/* RESPONSIVE */
-
-@media(max-width: 1050px) {
-  .container {
-    width: min(100% - 60px, var(--container));
+/* ============================================================
+   FOMTAX — "Kinetic Editorial" build
+   Design language: bone paper + ink + signal orange,
+   3D carousel hero, notched slabs, staircases, orbiting rings,
+   marquee tickers, circular text badges, grain overlay.
+   ============================================================ */
+
+:root{
+  --ink:#0d0d10;
+  --ink-soft:#17171d;
+  --bone:#efeae0;
+  --paper:#faf8f3;
+  --accent:#ff4d1f;
+  --amber:#ffb020;
+  --text:#6e6960;
+  --text-light:#a8a29a;
+  --line:rgba(13,13,16,.13);
+  --line-light:rgba(239,234,224,.14);
+  --maxw:1400px;
+  --pad:clamp(18px,4vw,64px);
+  --f-display:'Bricolage Grotesque',sans-serif;
+  --f-body:'Inter Tight',sans-serif;
+  --f-serif:'Instrument Serif',serif;
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+
+html{
+  scroll-behavior:smooth;
+  scroll-padding-top:100px;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+body{
+  font-family:var(--f-body);
+  background:var(--paper);
+  color:var(--ink);
+  overflow-x:hidden;
+  line-height:1.5;
+}
+
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none}
+::selection{background:var(--accent);color:#fff}
+
+/* grain overlay */
+body::after{
+  content:"";
+  position:fixed;
+  inset:0;
+  z-index:9998;
+  pointer-events:none;
+  opacity:.038;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* scroll progress */
+.progress{
+  position:fixed;
+  top:0;left:0;
+  height:2px;
+  width:0;
+  background:var(--accent);
+  z-index:10000;
+  transition:width .1s linear;
+}
+
+.wrap{
+  width:min(var(--maxw), calc(100% - (var(--pad) * 2)));
+  margin-inline:auto;
+}
+
+/* ---------- shared type ---------- */
+
+.label{
+  display:inline-flex;
+  align-items:center;
+  gap:12px;
+  font-size:11px;
+  font-weight:600;
+  letter-spacing:.2em;
+  text-transform:uppercase;
+  color:var(--ink);
+}
+.label::before{
+  content:"";
+  width:9px;height:9px;
+  background:var(--accent);
+  border-radius:2px;
+  flex:none;
+}
+.is-dark .label{color:var(--bone)}
+
+.h2{
+  font-family:var(--f-display);
+  font-size:clamp(34px,4.6vw,72px);
+  line-height:1.02;
+  letter-spacing:-.04em;
+  font-weight:600;
+  color:var(--ink);
+}
+.h2 em{
+  font-family:var(--f-serif);
+  font-style:italic;
+  font-weight:400;
+  letter-spacing:-.01em;
+  color:var(--accent);
+}
+.is-dark .h2{color:var(--bone)}
+
+.lead{
+  font-size:14.5px;
+  line-height:1.85;
+  color:var(--text);
+}
+.is-dark .lead{color:var(--text-light)}
+
+.btn{
+  display:inline-flex;
+  align-items:center;
+  gap:14px;
+  padding:16px 26px;
+  background:var(--ink);
+  color:var(--bone);
+  border-radius:100px;
+  font-size:12.5px;
+  font-weight:600;
+  letter-spacing:.04em;
+  white-space:nowrap;
+  transition:background .35s, color .35s, transform .35s;
+}
+.btn:hover{background:var(--accent);transform:translateY(-3px)}
+.btn .arrow{transition:transform .35s;font-size:15px}
+.btn:hover .arrow{transform:translate(3px,-3px)}
+
+.btn-ghost{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  font-size:12.5px;
+  font-weight:600;
+  letter-spacing:.04em;
+  padding-bottom:6px;
+  border-bottom:1px solid currentColor;
+  transition:color .3s, gap .3s;
+}
+.btn-ghost:hover{color:var(--accent);gap:16px}
+
+/* ============================================================
+   HEADER
+   ============================================================ */
+
+.site-header{
+  position:fixed;
+  top:0;left:0;
+  width:100%;
+  z-index:1000;
+  border-bottom:1px solid transparent;
+  transition:background .4s, border-color .4s, backdrop-filter .4s;
+}
+.site-header.scrolled{
+  background:rgba(250,248,243,.82);
+  backdrop-filter:blur(16px);
+  -webkit-backdrop-filter:blur(16px);
+  border-bottom-color:var(--line);
+}
+.header-inner{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:24px;
+  height:84px;
+  padding:0 var(--pad);
+}
+
+.brand{
+  font-family:var(--f-display);
+  font-size:23px;
+  font-weight:800;
+  letter-spacing:-.02em;
+  color:var(--ink);
+  display:inline-flex;
+  align-items:center;
+  gap:7px;
+  transition:color .3s;
+}
+.brand b{font-weight:800}
+.brand span{color:var(--accent)}
+
+.nav{
+  display:flex;
+  align-items:center;
+  gap:2px;
+}
+.nav a{
+  position:relative;
+  font-size:12.5px;
+  font-weight:500;
+  padding:10px 14px;
+  color:var(--ink);
+  transition:color .3s;
+}
+.nav a::after{
+  content:"";
+  position:absolute;
+  left:14px;right:14px;
+  bottom:4px;
+  height:1px;
+  background:var(--accent);
+  transform:scaleX(0);
+  transform-origin:left;
+  transition:transform .4s cubic-bezier(.2,.7,.3,1);
+}
+.nav a:hover::after{transform:scaleX(1)}
+
+.nav .nav-cta{
+  background:var(--ink);
+  color:var(--bone);
+  border-radius:100px;
+  padding:11px 20px;
+  margin-left:10px;
+  transition:background .3s, transform .3s, color .3s;
+}
+.nav .nav-cta::after{display:none}
+.nav .nav-cta:hover{background:var(--accent);transform:translateY(-2px)}
+
+.burger{
+  display:none;
+  width:46px;height:46px;
+  border-radius:50%;
+  border:1px solid var(--line);
+  align-items:center;
+  justify-content:center;
+  font-size:18px;
+  color:var(--ink);
+  position:relative;
+  z-index:1001;
+  transition:border-color .3s, color .3s, transform .3s;
+}
+.burger:hover{transform:scale(1.06)}
+
+/* --- header over the dark hero (not yet scrolled) --- */
+.site-header:not(.scrolled) .brand{color:var(--bone)}
+.site-header:not(.scrolled) .nav a{color:var(--bone)}
+.site-header:not(.scrolled) .nav .nav-cta{background:var(--bone);color:var(--ink)}
+.site-header:not(.scrolled) .nav .nav-cta:hover{background:var(--accent);color:#fff}
+.site-header:not(.scrolled) .burger{
+  color:var(--bone);
+  border-color:rgba(239,234,224,.28);
+}
+
+/* mobile fullscreen menu */
+.mobile-menu{
+  position:fixed;
+  inset:0;
+  z-index:999;
+  background:var(--ink);
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  gap:0;
+  padding:0 var(--pad);
+  clip-path:circle(0% at calc(100% - 46px) 42px);
+  transition:clip-path .7s cubic-bezier(.7,0,.2,1);
+  pointer-events:none;
+}
+.mobile-menu.open{
+  clip-path:circle(160% at calc(100% - 46px) 42px);
+  pointer-events:auto;
+}
+.mobile-menu a{
+  font-family:var(--f-display);
+  font-size:clamp(30px,8vw,54px);
+  font-weight:600;
+  letter-spacing:-.03em;
+  color:var(--bone);
+  padding:12px 0;
+  border-bottom:1px solid var(--line-light);
+  display:flex;
+  align-items:baseline;
+  gap:18px;
+  opacity:0;
+  transform:translateY(20px);
+  transition:opacity .5s, transform .5s, color .3s;
+}
+.mobile-menu.open a{opacity:1;transform:translateY(0)}
+.mobile-menu.open a:nth-child(1){transition-delay:.12s}
+.mobile-menu.open a:nth-child(2){transition-delay:.18s}
+.mobile-menu.open a:nth-child(3){transition-delay:.24s}
+.mobile-menu.open a:nth-child(4){transition-delay:.30s}
+.mobile-menu.open a:nth-child(5){transition-delay:.36s}
+.mobile-menu.open a:nth-child(6){transition-delay:.42s}
+.mobile-menu.open a:nth-child(7){transition-delay:.48s}
+.mobile-menu a i{
+  font-style:normal;
+  font-family:var(--f-body);
+  font-size:11px;
+  letter-spacing:.16em;
+  color:var(--accent);
+}
+.mobile-menu a:hover{color:var(--accent)}
+
+body.menu-open .brand{color:var(--bone)}
+body.menu-open .burger{color:var(--bone);border-color:rgba(239,234,224,.3)}
+body.menu-open .site-header{background:transparent;backdrop-filter:none;border-color:transparent}
+
+/* ============================================================
+   HERO
+   ============================================================ */
+
+.hero{
+  position:relative;
+  background:var(--ink);
+  color:var(--bone);
+  padding-top:84px;
+  overflow:hidden;
+}
+.hero::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background-image:linear-gradient(90deg, rgba(239,234,224,.055) 1px, transparent 1px);
+  background-size:calc(100% / 6) 100%;
+  pointer-events:none;
+}
+.hero::after{
+  content:"";
+  position:absolute;
+  width:1000px;height:1000px;
+  right:-260px;top:-380px;
+  background:radial-gradient(circle, rgba(255,77,31,.30), rgba(255,176,32,.08) 45%, transparent 68%);
+  pointer-events:none;
+}
+
+.hero-inner{
+  position:relative;
+  z-index:2;
+  display:grid;
+  grid-template-columns:1.05fr .95fr;
+  gap:40px;
+  align-items:center;
+  padding:70px 0 90px;
+}
+
+.hero-eyebrow{
+  display:inline-flex;
+  align-items:center;
+  gap:14px;
+  font-size:11px;
+  letter-spacing:.22em;
+  text-transform:uppercase;
+  color:var(--text-light);
+  margin-bottom:34px;
+}
+.hero-eyebrow::before{
+  content:"";
+  width:42px;height:1px;
+  background:var(--accent);
+}
+
+.hero h1{
+  font-family:var(--f-display);
+  font-size:clamp(50px,7.2vw,112px);
+  line-height:.92;
+  letter-spacing:-.05em;
+  font-weight:700;
+}
+.hero h1 .line{display:block}
+.hero h1 em{
+  font-family:var(--f-serif);
+  font-style:italic;
+  font-weight:400;
+  letter-spacing:-.02em;
+  color:var(--accent);
+}
+
+.hero-description{
+  max-width:500px;
+  margin-top:30px;
+  font-size:15px;
+  line-height:1.85;
+  color:var(--text-light);
+}
+
+.hero-actions{
+  display:flex;
+  align-items:center;
+  gap:26px;
+  flex-wrap:wrap;
+  margin-top:40px;
+}
+.hero .btn{background:var(--bone);color:var(--ink)}
+.hero .btn:hover{background:var(--accent);color:#fff}
+.hero .btn-ghost{color:var(--bone)}
+.hero .btn-ghost:hover{color:var(--accent)}
+
+/* --- hero mini stats --- */
+.hero-meta{
+  display:flex;
+  gap:38px;
+  flex-wrap:wrap;
+  margin-top:48px;
+  padding-top:28px;
+  border-top:1px solid var(--line-light);
+  max-width:520px;
+}
+.hero-meta div{min-width:96px}
+.hero-meta strong{
+  display:block;
+  font-family:var(--f-display);
+  font-size:26px;
+  font-weight:700;
+  letter-spacing:-.03em;
+  color:var(--bone);
+  line-height:1;
+}
+.hero-meta span{
+  display:block;
+  margin-top:9px;
+  font-size:10.5px;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  color:var(--text-light);
+}
+
+/* --- 3D CAROUSEL STAGE --- */
+.hero-stage{
+  position:relative;
+  height:620px;
+  perspective:1700px;
+  display:grid;
+  place-items:center;
+}
+
+.stage-glow{
+  position:absolute;
+  width:560px;height:560px;
+  border-radius:50%;
+  background:radial-gradient(circle, rgba(255,77,31,.30), rgba(255,176,32,.10) 44%, transparent 70%);
+  filter:blur(24px);
+  pointer-events:none;
+  animation:glow-pulse 7s ease-in-out infinite;
+}
+@keyframes glow-pulse{
+  0%,100%{transform:scale(1);opacity:.8}
+  50%{transform:scale(1.14);opacity:1}
+}
+
+.stage-base{
+  position:absolute;
+  bottom:120px;
+  width:440px;height:86px;
+  border-radius:50%;
+  background:radial-gradient(ellipse at center, rgba(0,0,0,.78), rgba(0,0,0,.28) 45%, transparent 72%);
+  filter:blur(18px);
+  pointer-events:none;
+}
+
+.hero-ring{
+  position:absolute;
+  top:50%;left:50%;
+  width:480px;height:480px;
+  border-radius:50%;
+  border:1px dashed rgba(255,77,31,.34);
+  transform:translate(-50%,-50%) rotateX(74deg);
+  animation:ring-spin 18s linear infinite;
+  pointer-events:none;
+}
+.hero-ring.r2{
+  width:640px;height:640px;
+  border-color:rgba(239,234,224,.12);
+  animation-duration:28s;
+  animation-direction:reverse;
+}
+@keyframes ring-spin{
+  from{transform:translate(-50%,-50%) rotateX(74deg) rotateZ(0deg)}
+  to{transform:translate(-50%,-50%) rotateX(74deg) rotateZ(360deg)}
+}
+
+.carousel-tilt{
+  position:relative;
+  z-index:2;
+  transform-style:preserve-3d;
+  transform:rotateX(var(--tiltX,0deg)) rotateY(var(--tiltY,0deg));
+  transition:transform .5s cubic-bezier(.2,.7,.3,1);
+  will-change:transform;
+}
+
+.carousel{
+  position:relative;
+  width:200px;
+  height:290px;
+  transform-style:preserve-3d;
+  animation:carousel-spin 26s linear infinite;
+  will-change:transform;
+  --radius:250px;
+}
+@keyframes carousel-spin{
+  from{transform:rotateY(0deg)}
+  to{transform:rotateY(360deg)}
+}
+
+.carousel-face{
+  position:absolute;
+  inset:0;
+  border-radius:16px;
+  overflow:hidden;
+  background:#111;
+  border:1px solid rgba(239,234,224,.10);
+  box-shadow:0 40px 90px rgba(0,0,0,.62);
+}
+.carousel-face img{width:100%;height:100%;object-fit:cover}
+.carousel-face::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(180deg, rgba(13,13,16,.06), rgba(13,13,16,.60));
+  pointer-events:none;
+}
+.carousel-face:nth-child(1){transform:rotateY(0deg) translateZ(var(--radius))}
+.carousel-face:nth-child(2){transform:rotateY(60deg) translateZ(var(--radius))}
+.carousel-face:nth-child(3){transform:rotateY(120deg) translateZ(var(--radius))}
+.carousel-face:nth-child(4){transform:rotateY(180deg) translateZ(var(--radius))}
+.carousel-face:nth-child(5){transform:rotateY(240deg) translateZ(var(--radius))}
+.carousel-face:nth-child(6){transform:rotateY(300deg) translateZ(var(--radius))}
+
+.hero-float{
+  position:absolute;
+  z-index:5;
+  bottom:96px;
+  left:-8px;
+  background:var(--bone);
+  color:var(--ink);
+  padding:15px 20px;
+  border-radius:14px;
+  font-size:10.5px;
+  font-weight:600;
+  letter-spacing:.13em;
+  text-transform:uppercase;
+  line-height:1.5;
+  max-width:200px;
+  transform:rotate(-4deg);
+  box-shadow:0 24px 48px rgba(0,0,0,.4);
+}
+
+/* --- MARQUEE TICKER --- */
+.ticker{
+  position:relative;
+  z-index:3;
+  border-top:1px solid var(--line-light);
+  border-bottom:1px solid var(--line-light);
+  overflow:hidden;
+  padding:19px 0;
+}
+.ticker-track{
+  display:flex;
+  width:max-content;
+  animation:ticker 28s linear infinite;
+}
+@keyframes ticker{to{transform:translateX(-50%)}}
+.ticker-group{
+  display:flex;
+  align-items:center;
+  gap:44px;
+  padding-right:44px;
+}
+.ticker-group span{
+  font-family:var(--f-display);
+  font-size:13.5px;
+  font-weight:600;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  color:var(--bone);
+  white-space:nowrap;
+}
+.ticker-group i{
+  font-style:normal;
+  color:var(--accent);
+  font-size:13px;
+}
+
+/* ============================================================
+   INTRODUCTION
+   ============================================================ */
+
+.intro{
+  position:relative;
+  padding:140px 0;
+  background:var(--paper);
+  overflow:hidden;
+}
+.intro-num{
+  position:absolute;
+  right:-3%;
+  top:50%;
+  transform:translateY(-50%);
+  font-family:var(--f-display);
+  font-size:clamp(220px,36vw,600px);
+  font-weight:800;
+  line-height:.8;
+  letter-spacing:-.06em;
+  color:transparent;
+  -webkit-text-stroke:1px rgba(13,13,16,.13);
+  pointer-events:none;
+  user-select:none;
+}
+.intro-top{position:relative;z-index:1;margin-bottom:30px}
+.intro-h{
+  position:relative;
+  z-index:1;
+  font-family:var(--f-display);
+  font-size:clamp(34px,5.3vw,84px);
+  line-height:1.02;
+  letter-spacing:-.045em;
+  font-weight:600;
+  max-width:1080px;
+}
+.intro-h em{
+  font-family:var(--f-serif);
+  font-style:italic;
+  font-weight:400;
+  color:var(--accent);
+}
+.intro-bottom{
+  position:relative;
+  z-index:1;
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-end;
+  gap:40px;
+  margin-top:56px;
+  padding-top:36px;
+  border-top:1px solid var(--line);
+}
+.intro-bottom p{
+  max-width:620px;
+  font-size:16px;
+  line-height:1.85;
+  color:var(--text);
+}
+
+/* ============================================================
+   FOCUS — notched slabs
+   ============================================================ */
+
+.focus{
+  padding:130px 0;
+  background:var(--bone);
+  position:relative;
+}
+.focus-head{
+  display:grid;
+  grid-template-columns:1fr 330px;
+  gap:50px;
+  align-items:end;
+  margin-bottom:60px;
+}
+.focus-head .h2{margin-top:20px}
+
+.focus-list{display:flex;flex-direction:column;gap:12px}
+
+.focus-item{
+  position:relative;
+  display:grid;
+  grid-template-columns:86px 1fr 1.1fr 56px;
+  gap:28px;
+  align-items:center;
+  padding:36px 62px 36px 32px;
+  background:var(--paper);
+  clip-path:polygon(0 0, calc(100% - 46px) 0, 100% 50%, calc(100% - 46px) 100%, 0 100%);
+  transition:background .45s cubic-bezier(.2,.7,.3,1),
+             transform .45s cubic-bezier(.2,.7,.3,1);
+}
+.focus-item:hover{
+  background:var(--ink);
+  transform:translateX(16px);
+}
+.focus-index{
+  font-family:var(--f-display);
+  font-size:13px;
+  font-weight:700;
+  letter-spacing:.1em;
+  color:var(--accent);
+}
+.focus-item h3{
+  font-family:var(--f-display);
+  font-size:clamp(19px,2vw,29px);
+  font-weight:600;
+  letter-spacing:-.025em;
+  transition:color .45s;
+}
+.focus-item p{
+  font-size:13.5px;
+  line-height:1.75;
+  color:var(--text);
+  transition:color .45s;
+}
+.focus-arrow{
+  font-size:20px;
+  color:var(--accent);
+  justify-self:end;
+  transition:transform .45s;
+}
+.focus-item:hover h3{color:var(--bone)}
+.focus-item:hover p{color:var(--text-light)}
+.focus-item:hover .focus-arrow{transform:translate(5px,-5px)}
+
+/* ============================================================
+   APPROACH — staircase
+   ============================================================ */
+
+.approach{
+  padding:130px 0 150px;
+  background:var(--ink);
+  color:var(--bone);
+  position:relative;
+  overflow:hidden;
+}
+.approach::before{
+  content:"";
+  position:absolute;
+  width:760px;height:760px;
+  border-radius:50%;
+  border:1px dashed rgba(239,234,224,.11);
+  right:-280px;top:-240px;
+  animation:spin 70s linear infinite;
+}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+.approach-head{
+  position:relative;
+  z-index:1;
+  display:grid;
+  grid-template-columns:1fr 380px;
+  gap:50px;
+  align-items:end;
+}
+.approach-head .h2{margin-top:20px}
+
+.steps{
+  position:relative;
+  z-index:1;
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:20px;
+  align-items:start;
+  margin-top:72px;
+}
+.step{
+  position:relative;
+  padding:32px 28px 38px;
+  background:var(--ink-soft);
+  border:1px solid var(--line-light);
+  border-radius:22px;
+  transition:transform .55s cubic-bezier(.2,.7,.3,1),
+             border-color .55s, background .55s;
+  transform-style:preserve-3d;
+}
+.step:nth-child(1){margin-top:0}
+.step:nth-child(2){margin-top:58px}
+.step:nth-child(3){margin-top:116px}
+.step:nth-child(4){margin-top:174px}
+.step:hover{
+  transform:translateY(-12px) rotateX(-5deg);
+  border-color:var(--accent);
+  background:#1e1e26;
+}
+.step span{
+  display:block;
+  font-family:var(--f-display);
+  font-size:46px;
+  font-weight:800;
+  line-height:1;
+  letter-spacing:-.04em;
+  color:transparent;
+  -webkit-text-stroke:1px rgba(255,77,31,.75);
+  margin-bottom:26px;
+}
+.step h3{
+  font-family:var(--f-display);
+  font-size:21px;
+  font-weight:600;
+  letter-spacing:-.02em;
+  margin-bottom:10px;
+}
+.step p{
+  font-size:13px;
+  line-height:1.75;
+  color:var(--text-light);
+}
+
+/* ============================================================
+   OPPORTUNITIES — collage
+   ============================================================ */
+
+.opportunities{padding:130px 0;background:var(--paper)}
+.opp-head{
+  display:grid;
+  grid-template-columns:1fr 340px;
+  gap:50px;
+  align-items:end;
+  margin-bottom:62px;
+}
+.opp-head .h2{margin-top:20px}
+
+.opp-grid{
+  display:grid;
+  grid-template-columns:1.35fr 1fr 1fr;
+  gap:22px;
+  align-items:start;
+}
+.opp-card{
+  position:relative;
+  overflow:hidden;
+  background:var(--ink);
+  transition:transform .65s cubic-bezier(.2,.7,.3,1),
+             box-shadow .65s;
+  box-shadow:0 0 0 rgba(0,0,0,0);
+}
+.opp-card:hover{
+  transform:perspective(1300px) rotateY(-5deg) rotateX(2deg) translateY(-8px);
+  box-shadow:0 40px 80px rgba(13,13,16,.28);
+}
+.opp-card img{transition:transform 1s cubic-bezier(.2,.7,.3,1)}
+.opp-card:hover img{transform:scale(1.07)}
+
+.opp-card.big{
+  height:580px;
+  border-radius:240px 240px 22px 22px;
+}
+.opp-card.mid{
+  height:390px;
+  margin-top:64px;
+  border-radius:22px;
+}
+.opp-card.small{
+  height:430px;
+  margin-top:128px;
+  border-radius:22px;
+}
+.opp-card::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(0deg, rgba(13,13,16,.94) 0%, rgba(13,13,16,.45) 38%, transparent 72%);
+  pointer-events:none;
+}
+.opp-content{
+  position:absolute;
+  z-index:2;
+  left:28px;right:28px;bottom:28px;
+  color:var(--bone);
+}
+.opp-content .tag{
+  display:block;
+  font-size:10px;
+  letter-spacing:.2em;
+  text-transform:uppercase;
+  color:var(--amber);
+  margin-bottom:10px;
+}
+.opp-content h3{
+  font-family:var(--f-display);
+  font-size:clamp(20px,2.2vw,32px);
+  font-weight:600;
+  letter-spacing:-.03em;
+  line-height:1.15;
+}
+.opp-content p{
+  font-size:13px;
+  line-height:1.75;
+  color:#c9c4bb;
+  margin-top:10px;
+  max-width:420px;
+}
+
+/* ============================================================
+   ABOUT — full-bleed split
+   ============================================================ */
+
+.about{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  background:var(--bone);
+}
+.about-visual{
+  position:relative;
+  min-height:660px;
+  overflow:hidden;
+}
+.about-visual img{
+  position:absolute;
+  inset:0;
+  width:100%;height:100%;
+  object-fit:cover;
+  transition:transform 1.4s cubic-bezier(.2,.7,.3,1);
+}
+.about:hover .about-visual img{transform:scale(1.05)}
+
+.about-note{
+  position:absolute;
+  z-index:3;
+  left:36px;
+  bottom:36px;
+  max-width:230px;
+  padding:24px 26px;
+  background:var(--accent);
+  color:#fff;
+  border-radius:18px;
+  transform:rotate(-3deg);
+  box-shadow:0 28px 56px rgba(0,0,0,.32);
+}
+.about-note strong{
+  display:block;
+  font-family:var(--f-display);
+  font-size:30px;
+  font-weight:800;
+  letter-spacing:-.03em;
+  margin-bottom:8px;
+}
+.about-note span{
+  font-size:11px;
+  line-height:1.6;
+  opacity:.92;
+}
+
+.about-body{
+  padding:100px clamp(24px,6vw,100px);
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+}
+.about-body .h2{margin:22px 0 26px}
+.about-body p{
+  font-size:14.5px;
+  line-height:1.9;
+  color:var(--text);
+  margin-bottom:16px;
+  max-width:560px;
+}
+.about-body .btn{margin-top:18px;align-self:flex-start}
+
+/* ============================================================
+   PROJECTS — full-bleed stage + clipped panel
+   ============================================================ */
+
+.projects{padding:130px 0 0;background:var(--paper)}
+.projects-head{margin-bottom:56px}
+.projects-head .h2{margin-top:20px;max-width:760px}
+
+.project-stage{
+  position:relative;
+  height:660px;
+  overflow:hidden;
+  background:var(--ink);
+}
+.project-stage img{
+  position:absolute;
+  inset:-40px 0;
+  width:100%;
+  height:calc(100% + 80px);
+  object-fit:cover;
+  will-change:transform;
+}
+.project-panel{
+  position:absolute;
+  z-index:3;
+  right:0;
+  bottom:0;
+  width:min(640px,100%);
+  padding:clamp(28px,4.5vw,58px);
+  background:var(--paper);
+  clip-path:polygon(64px 0, 100% 0, 100% 100%, 0 100%);
+}
+.project-panel .label{margin-bottom:22px}
+.project-panel h3{
+  font-family:var(--f-display);
+  font-size:clamp(26px,3vw,42px);
+  line-height:1.08;
+  letter-spacing:-.035em;
+  font-weight:600;
+  color:var(--ink);
+}
+.project-panel p{
+  font-size:14px;
+  line-height:1.85;
+  color:var(--text);
+  margin-top:18px;
+}
+.project-meta{
+  display:flex;
+  gap:38px;
+  margin-top:32px;
+  padding-top:24px;
+  border-top:1px solid var(--line);
+}
+.project-meta span{
+  display:block;
+  font-size:10px;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  color:var(--text-light);
+}
+.project-meta strong{
+  display:block;
+  margin-top:8px;
+  font-size:13px;
+  font-weight:600;
+  color:var(--ink);
+}
+
+/* ============================================================
+   GLOBAL — orbiting rings
+   ============================================================ */
+
+.global{padding:130px 0;background:var(--paper)}
+.global-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:80px;
+  align-items:center;
+}
+.global-content .h2{margin:20px 0 26px}
+.global-content p{
+  font-size:14.5px;
+  line-height:1.9;
+  color:var(--text);
+  max-width:520px;
+}
+.global-content p + p{margin-top:16px}
+
+.global-visual{
+  position:relative;
+  min-height:540px;
+  display:grid;
+  place-items:center;
+  perspective:1300px;
+}
+.orbits{
+  position:absolute;
+  inset:0;
+  display:grid;
+  place-items:center;
+  transform-style:preserve-3d;
+  pointer-events:none;
+}
+.orbit{
+  grid-area:1/1;
+  border-radius:50%;
+  border:1px dashed rgba(13,13,16,.20);
+}
+.orbit.o1{
+  width:440px;height:440px;
+  transform:rotateX(72deg);
+  animation:orbit-a 18s linear infinite;
+}
+.orbit.o2{
+  width:560px;height:560px;
+  border-color:rgba(255,77,31,.35);
+  transform:rotateX(72deg) rotateY(58deg);
+  animation:orbit-b 26s linear infinite;
+}
+.orbit.o3{
+  width:340px;height:340px;
+  border-color:rgba(13,13,16,.12);
+  transform:rotateX(72deg) rotateY(-40deg);
+  animation:orbit-c 22s linear infinite reverse;
+}
+@keyframes orbit-a{
+  from{transform:rotateX(72deg) rotateZ(0)}
+  to{transform:rotateX(72deg) rotateZ(360deg)}
+}
+@keyframes orbit-b{
+  from{transform:rotateX(72deg) rotateY(58deg) rotateZ(0)}
+  to{transform:rotateX(72deg) rotateY(58deg) rotateZ(360deg)}
+}
+@keyframes orbit-c{
+  from{transform:rotateX(72deg) rotateY(-40deg) rotateZ(0)}
+  to{transform:rotateX(72deg) rotateY(-40deg) rotateZ(360deg)}
+}
+
+.globe{
+  position:relative;
+  z-index:2;
+  width:min(380px,74vw);
+  aspect-ratio:1;
+  border-radius:50%;
+  overflow:hidden;
+  box-shadow:0 40px 90px rgba(13,13,16,.22);
+}
+.globe img{width:100%;height:100%;object-fit:cover}
+
+.global-stat{
+  position:absolute;
+  z-index:4;
+  left:0;
+  bottom:14px;
+  background:var(--ink);
+  color:var(--bone);
+  padding:22px 26px;
+  border-radius:18px;
+  box-shadow:0 24px 52px rgba(13,13,16,.28);
+}
+.global-stat strong{
+  display:block;
+  font-family:var(--f-display);
+  font-size:30px;
+  font-weight:800;
+  letter-spacing:-.03em;
+  color:var(--accent);
+}
+.global-stat span{
+  display:block;
+  margin-top:6px;
+  font-size:11px;
+  line-height:1.55;
+  color:var(--text-light);
+  max-width:170px;
+}
+
+/* ============================================================
+   IMPACT
+   ============================================================ */
+
+.impact{
+  padding:120px 0;
+  background:var(--ink);
+  color:var(--bone);
+  position:relative;
+  overflow:hidden;
+}
+.impact::after{
+  content:"";
+  position:absolute;
+  width:900px;height:900px;
+  left:-320px;bottom:-560px;
+  background:radial-gradient(circle, rgba(255,77,31,.26), transparent 66%);
+  pointer-events:none;
+}
+.impact-head{
+  position:relative;
+  z-index:1;
+  display:grid;
+  grid-template-columns:1fr 340px;
+  gap:50px;
+  align-items:end;
+}
+.impact-head .h2{margin-top:20px}
+
+.impact-stats{
+  position:relative;
+  z-index:1;
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  margin-top:66px;
+  border-top:1px solid var(--line-light);
+}
+.impact-stat{
+  padding:44px 26px 44px 0;
+  border-right:1px solid var(--line-light);
+}
+.impact-stat:not(:first-child){padding-left:26px}
+.impact-stat:last-child{border-right:0}
+.impact-stat strong{
+  display:block;
+  font-family:var(--f-display);
+  font-size:clamp(40px,5vw,68px);
+  font-weight:800;
+  line-height:1;
+  letter-spacing:-.05em;
+  color:transparent;
+  -webkit-text-stroke:1px rgba(239,234,224,.45);
+  transition:color .5s, -webkit-text-stroke-color .5s;
+}
+.impact-stat:hover strong{
+  color:var(--accent);
+  -webkit-text-stroke-color:var(--accent);
+}
+.impact-stat span{
+  display:block;
+  margin-top:16px;
+  font-size:11px;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  color:var(--text-light);
+}
+
+/* ============================================================
+   PRINCIPLES — staggered bento
+   ============================================================ */
+
+.principles{padding:130px 0;background:var(--paper)}
+.principles-head{
+  display:grid;
+  grid-template-columns:1fr 400px;
+  gap:50px;
+  align-items:end;
+}
+.principles-head .h2{margin-top:20px}
+
+.principle-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+  align-items:start;
+  margin-top:62px;
+}
+.principle{
+  position:relative;
+  overflow:hidden;
+  padding:34px 30px 40px;
+  border:1px solid var(--line);
+  border-radius:22px;
+  background:var(--paper);
+  transition:transform .3s ease, color .5s;
+  transform-style:preserve-3d;
+}
+.principle:nth-child(3n+2){margin-top:46px}
+.principle::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:var(--ink);
+  transform:translateY(101%);
+  transition:transform .55s cubic-bezier(.7,0,.2,1);
+  z-index:0;
+}
+.principle:hover::before{transform:translateY(0)}
+.principle > *{position:relative;z-index:1}
+.principle:hover{color:var(--bone)}
+.principle:hover p{color:var(--text-light)}
+.principle-number{
+  font-size:11px;
+  font-weight:700;
+  letter-spacing:.18em;
+  color:var(--accent);
+}
+.principle h3{
+  font-family:var(--f-display);
+  font-size:22px;
+  font-weight:600;
+  letter-spacing:-.025em;
+  margin:34px 0 14px;
+}
+.principle p{
+  font-size:13.5px;
+  line-height:1.78;
+  color:var(--text);
+  transition:color .5s;
+}
+
+/* ============================================================
+   TEAM — arched portraits
+   ============================================================ */
+
+.team{padding:130px 0;background:var(--bone)}
+.team-head{
+  display:grid;
+  grid-template-columns:1fr 340px;
+  gap:50px;
+  align-items:end;
+  margin-bottom:60px;
+}
+.team-head .h2{margin-top:20px}
+
+.team-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:24px;
+}
+.team-card{position:relative}
+.team-photo{
+  height:430px;
+  overflow:hidden;
+  border-radius:210px 210px 22px 22px;
+  background:#ddd7cb;
+}
+.team-photo img{transition:transform 1s cubic-bezier(.2,.7,.3,1)}
+.team-card:hover .team-photo img{transform:scale(1.07)}
+.team-info{
+  display:flex;
+  justify-content:space-between;
+  align-items:baseline;
+  gap:16px;
+  padding:22px 4px 0;
+}
+.team-info h3{
+  font-family:var(--f-display);
+  font-size:20px;
+  font-weight:600;
+  letter-spacing:-.02em;
+}
+.team-info p{
+  font-size:10.5px;
+  letter-spacing:.13em;
+  text-transform:uppercase;
+  color:var(--accent);
+  text-align:right;
+}
+
+/* ============================================================
+   INSIGHTS — ledger rows
+   ============================================================ */
+
+.insights{padding:130px 0;background:var(--paper)}
+.insights-head{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-end;
+  gap:40px;
+  flex-wrap:wrap;
+}
+.insights-head .h2{margin-top:20px}
+
+.insight-list{
+  margin-top:58px;
+  border-top:1px solid var(--line);
+}
+.insight-row{
+  display:grid;
+  grid-template-columns:70px 190px 1fr 56px;
+  gap:32px;
+  align-items:center;
+  padding:28px 18px;
+  border-bottom:1px solid var(--line);
+  transition:background .45s cubic-bezier(.2,.7,.3,1),
+             padding .45s cubic-bezier(.2,.7,.3,1);
+}
+.insight-row:hover{
+  background:var(--ink);
+  padding-left:38px;
+}
+.insight-num{
+  font-family:var(--f-display);
+  font-size:14px;
+  font-weight:700;
+  letter-spacing:.08em;
+  color:var(--accent);
+}
+.insight-img{
+  height:124px;
+  border-radius:16px;
+  overflow:hidden;
+}
+.insight-img img{transition:transform .9s cubic-bezier(.2,.7,.3,1)}
+.insight-row:hover .insight-img img{transform:scale(1.09)}
+.insight-cat{
+  display:block;
+  font-size:10.5px;
+  letter-spacing:.18em;
+  text-transform:uppercase;
+  color:var(--accent);
+  margin-bottom:9px;
+}
+.insight-body h3{
+  font-family:var(--f-display);
+  font-size:clamp(19px,2.1vw,26px);
+  font-weight:600;
+  letter-spacing:-.025em;
+  line-height:1.28;
+  transition:color .45s;
+}
+.insight-body p{
+  font-size:13.5px;
+  line-height:1.72;
+  color:var(--text);
+  margin-top:9px;
+  max-width:640px;
+  transition:color .45s;
+}
+.insight-arrow{
+  font-size:20px;
+  color:var(--accent);
+  justify-self:end;
+  transition:transform .45s;
+}
+.insight-row:hover h3{color:var(--bone)}
+.insight-row:hover p{color:var(--text-light)}
+.insight-row:hover .insight-arrow{transform:translate(5px,-5px)}
+
+/* ============================================================
+   CONTACT — circular text badge
+   ============================================================ */
+
+.contact{padding:110px 0;background:var(--bone)}
+.contact-inner{
+  position:relative;
+  background:var(--ink);
+  color:var(--bone);
+  border-radius:40px;
+  padding:clamp(48px,7vw,108px) clamp(24px,5vw,72px);
+  text-align:center;
+  overflow:hidden;
+}
+.contact-inner::before{
+  content:"";
+  position:absolute;
+  width:820px;height:820px;
+  border-radius:50%;
+  border:1px dashed rgba(255,77,31,.30);
+  top:50%;left:50%;
+  transform:translate(-50%,-50%);
+  animation:spin-center 46s linear infinite;
+  pointer-events:none;
+}
+.contact-inner::after{
+  content:"";
+  position:absolute;
+  width:520px;height:520px;
+  border-radius:50%;
+  border:1px solid rgba(239,234,224,.08);
+  top:50%;left:50%;
+  transform:translate(-50%,-50%);
+  pointer-events:none;
+}
+@keyframes spin-center{
+  from{transform:translate(-50%,-50%) rotate(0)}
+  to{transform:translate(-50%,-50%) rotate(360deg)}
+}
+
+.contact-content{
+  position:relative;
+  z-index:2;
+  max-width:780px;
+  margin-inline:auto;
+}
+.contact-content h2{
+  font-family:var(--f-display);
+  font-size:clamp(34px,5.4vw,74px);
+  line-height:1.02;
+  letter-spacing:-.045em;
+  font-weight:700;
+  margin:22px 0 22px;
+}
+.contact-content p{
+  font-size:15px;
+  line-height:1.85;
+  color:var(--text-light);
+  max-width:560px;
+  margin-inline:auto;
+}
+
+.contact-orb{
+  position:relative;
+  z-index:2;
+  width:230px;height:230px;
+  margin:52px auto 0;
+  display:grid;
+  place-items:center;
+}
+.orb-ring{
+  position:absolute;
+  inset:0;
+  width:100%;height:100%;
+  animation:spin 20s linear infinite;
+}
+.orb-ring text{
+  font-family:var(--f-body);
+  font-size:11.5px;
+  font-weight:600;
+  letter-spacing:3.5px;
+  text-transform:uppercase;
+  fill:var(--text-light);
+}
+.contact-orb .core{
+  position:relative;
+  z-index:2;
+  width:138px;height:138px;
+  border-radius:50%;
+  background:var(--accent);
+  color:#fff;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:5px;
+  font-size:12.5px;
+  font-weight:600;
+  letter-spacing:.04em;
+  transition:transform .45s cubic-bezier(.2,.7,.3,1), box-shadow .45s;
+}
+.contact-orb .core b{font-size:18px;font-weight:400}
+.contact-orb:hover .core{
+  transform:scale(1.08);
+  box-shadow:0 0 0 14px rgba(255,77,31,.14);
+}
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+
+footer{
+  background:var(--ink);
+  color:var(--bone);
+  padding:82px 0 0;
+  overflow:hidden;
+}
+.footer-top{
+  display:grid;
+  grid-template-columns:1.4fr 1fr 1fr 1fr;
+  gap:50px;
+  padding-bottom:70px;
+}
+.footer-brand .brand{color:var(--bone);font-size:26px}
+.footer-brand p{
+  max-width:290px;
+  margin-top:22px;
+  font-size:13px;
+  line-height:1.85;
+  color:var(--text-light);
+}
+.footer-col h4{
+  font-size:11px;
+  letter-spacing:.18em;
+  text-transform:uppercase;
+  color:var(--amber);
+  margin-bottom:22px;
+}
+.footer-col a{
+  display:block;
+  font-size:12.5px;
+  color:#c0bdb6;
+  margin-bottom:14px;
+  transition:color .3s, transform .3s;
+}
+.footer-col a:hover{color:var(--bone);transform:translateX(5px)}
+
+.footer-word{
+  font-family:var(--f-display);
+  font-size:clamp(64px,17vw,250px);
+  font-weight:800;
+  line-height:.78;
+  letter-spacing:-.06em;
+  text-align:center;
+  color:transparent;
+  -webkit-text-stroke:1px rgba(239,234,224,.18);
+  user-select:none;
+  pointer-events:none;
+  padding:10px 0 0;
+  white-space:nowrap;
+  overflow:hidden;
+}
+
+.footer-bottom{
+  border-top:1px solid var(--line-light);
+  margin-top:14px;
+  padding:26px 0 30px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:20px;
+  flex-wrap:wrap;
+  font-size:11px;
+  color:#96938c;
+}
+.footer-legal{display:flex;gap:26px}
+.footer-legal a:hover{color:var(--bone)}
+
+/* ============================================================
+   REVEAL
+   ============================================================ */
+
+.reveal{
+  opacity:0;
+  transform:translateY(28px);
+  transition:opacity .9s cubic-bezier(.2,.7,.3,1),
+             transform .9s cubic-bezier(.2,.7,.3,1);
+}
+.reveal.visible{opacity:1;transform:translateY(0)}
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+
+@media(max-width:1080px){
+  .nav{display:none}
+  .burger{display:flex}
+
+  .hero-inner{grid-template-columns:1fr;gap:10px}
+  .hero-stage{height:520px}
+  .carousel{width:160px;height:230px;--radius:200px}
+  .hero-float{left:6px;bottom:70px}
+  .hero-ring{width:380px;height:380px}
+  .hero-ring.r2{width:520px;height:520px}
+  .stage-glow{width:440px;height:440px}
+  .stage-base{width:340px;height:66px;bottom:96px}
+
+  .focus-head,
+  .approach-head,
+  .opp-head,
+  .impact-head,
+  .team-head,
+  .principles-head{grid-template-columns:1fr;gap:26px}
+
+  .steps{grid-template-columns:1fr 1fr}
+  .step:nth-child(n){margin-top:0}
+  .step:nth-child(2n){margin-top:36px}
+
+  .opp-grid{grid-template-columns:1fr}
+  .opp-card.big{height:480px}
+  .opp-card.mid,
+  .opp-card.small{height:360px;margin-top:0}
+
+  .about{grid-template-columns:1fr}
+  .about-visual{min-height:440px}
+  .about-body{padding:70px clamp(22px,5vw,60px)}
+
+  .global-grid{grid-template-columns:1fr;gap:60px}
+  .global-visual{min-height:460px}
+
+  .principle-grid{grid-template-columns:1fr 1fr}
+  .principle:nth-child(3n+2){margin-top:0}
+  .principle:nth-child(2n){margin-top:38px}
+
+  .team-grid{grid-template-columns:1fr 1fr}
+  .team-photo{height:360px}
+
+  .footer-top{grid-template-columns:1fr 1fr;gap:44px}
+}
+
+@media(max-width:860px){
+  .intro{padding:100px 0}
+  .intro-bottom{flex-direction:column;align-items:flex-start;gap:28px}
+  .intro-bottom p{font-size:15px}
+
+  .focus,.approach,.opportunities,.projects,.global,.principles,.team,.insights{padding:96px 0}
+  .impact{padding:90px 0}
+  .contact{padding:80px 0}
+
+  .focus-item{
+    grid-template-columns:44px 1fr 30px;
+    gap:14px;
+    padding:28px 46px 28px 22px;
+    clip-path:polygon(0 0, calc(100% - 32px) 0, 100% 50%, calc(100% - 32px) 100%, 0 100%);
   }
+  .focus-item h3{font-size:20px}
+  .focus-item p{grid-column:2 / 3;grid-row:2}
+  .focus-arrow{grid-column:3;grid-row:1 / 3}
 
-  .nav-links {
-    gap: 18px;
+  .steps{grid-template-columns:1fr}
+  .step:nth-child(n){margin-top:0}
+
+  .project-stage{height:520px}
+  .project-panel{
+    width:100%;
+    clip-path:none;
+    padding:32px 26px;
   }
+  .project-stage img{inset:0;height:100%}
 
-  .hero-inner {
-    gap: 30px;
+  .principle-grid{grid-template-columns:1fr}
+  .principle:nth-child(n){margin-top:0}
+
+  .team-grid{grid-template-columns:1fr}
+  .team-photo{height:420px}
+
+  .insight-row{
+    grid-template-columns:1fr;
+    gap:18px;
+    padding:26px 6px;
   }
+  .insight-row:hover{padding-left:6px}
+  .insight-num,
+  .insight-arrow{display:none}
+  .insight-img{height:200px}
 
-  .intro-grid,
-  .about-grid,
-  .global-grid,
-  .approach-grid {
-    gap: 55px;
-  }
-
-  .project-details {
-    padding: 40px;
-  }
-
-  .footer-top {
-    gap: 35px;
-  }
-}
-
-@media(max-width: 800px) {
-  header {
-    height: 75px;
-  }
-
-  .container {
-    width: calc(100% - 40px);
-  }
-
-  .menu-toggle {
-    display: block;
-  }
-
-  .nav-links {
-    position: absolute;
-    top: 75px;
-    left: 0;
-    width: 100%;
-    padding: 25px 25px 35px;
-    background: white;
-    display: none;
-    flex-direction: column;
-    align-items: stretch;
-    gap: 0;
-    border-top: 1px solid var(--line);
-    box-shadow: 0 15px 25px rgba(7,27,62,.08);
-  }
-
-  .nav-links.open {
-    display: flex;
-  }
-
-  .nav-links a {
-    padding: 15px 0;
-    border-bottom: 1px solid var(--line);
-  }
-
-  .nav-links .nav-cta {
-    text-align: center;
-    margin-top: 15px;
-    padding: 15px;
-  }
-
-  .hero {
-    padding-top: 75px;
-  }
-
-  .hero-inner {
-    grid-template-columns: 1fr;
-    padding-bottom: 110px;
-  }
-
-  .hero-content {
-    padding: 70px 0 10px;
-  }
-
-  .hero h1 {
-    font-size: clamp(48px, 10vw, 75px);
-    letter-spacing: -3px;
-  }
-
-  .hero-visual {
-    height: 390px;
-  }
-
-  .hero-bottom-inner {
-    flex-wrap: wrap;
-    gap: 12px;
-    padding: 20px 0;
-  }
-
-  .introduction,
-  .focus,
-  .approach,
-  .opportunities,
-  .about,
-  .projects,
-  .global,
-  .principles,
-  .team,
-  .insights {
-    padding: 90px 0;
-  }
-
-  .intro-grid,
-  .approach-grid,
-  .about-grid,
-  .global-grid,
-  .principles-top {
-    grid-template-columns: 1fr;
-    gap: 40px;
-  }
-
-  .intro-number {
-    font-size: 90px;
-  }
-
-  .focus-header,
-  .opportunities-top,
-  .projects-heading,
-  .impact-header,
-  .team-heading,
-  .insights-heading {
-    display: block;
-  }
-
-  .focus-header p,
-  .opportunities-top p,
-  .impact-header p,
-  .team-heading p {
-    margin-top: 25px;
-  }
-
-  .focus-item {
-    grid-template-columns: 40px 1fr 30px;
-    gap: 15px;
-  }
-
-  .focus-item p {
-    grid-column: 2 / 3;
-    grid-row: 2;
-  }
-
-  .focus-arrow {
-    grid-column: 3;
-    grid-row: 1 / 3;
-  }
-
-  .opportunity-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .opportunity-feature {
-    min-height: 400px;
-  }
-
-  .opportunity-side {
-    grid-template-columns: 1fr 1fr;
-    grid-template-rows: 230px;
-  }
-
-  .about-image-wrap,
-  .about-image-wrap img {
-    min-height: 400px;
-    height: 400px;
-  }
-
-  .about-image-note {
-    right: 0;
-  }
-
-  .project-feature {
-    grid-template-columns: 1fr;
-  }
-
-  .project-image {
-    min-height: 350px;
-    height: 350px;
-  }
-
-  .impact-stats {
-    grid-template-columns: 1fr 1fr;
-  }
-
-  .impact-stat {
-    padding: 25px !important;
-    border-bottom: 1px solid rgba(255,255,255,.2);
-  }
-
-  .impact-stat:nth-child(2) {
-    border-right: 0;
-  }
-
+  .impact-stats{grid-template-columns:1fr 1fr}
+  .impact-stat{padding:28px 20px !important;border-bottom:1px solid var(--line-light)}
+  .impact-stat:nth-child(2n){border-right:0}
   .impact-stat:nth-child(3),
-  .impact-stat:nth-child(4) {
-    border-bottom: 0;
-  }
-
-  .principle-grid {
-    grid-template-columns: 1fr 1fr;
-  }
-
-  .team-grid,
-  .insight-grid {
-    grid-template-columns: 1fr 1fr;
-  }
-
-  .contact-inner {
-    grid-template-columns: 1fr;
-    padding: 45px 35px;
-  }
-
-  .contact-inner .blue-button {
-    width: fit-content;
-  }
-
-  .footer-top {
-    grid-template-columns: 1fr 1fr;
-  }
+  .impact-stat:nth-child(4){border-bottom:0}
 }
 
-@media(max-width: 520px) {
-  .container {
-    width: calc(100% - 36px);
-  }
+@media(max-width:560px){
+  .hero-inner{padding:46px 0 70px}
+  .hero h1{font-size:clamp(42px,13vw,62px);letter-spacing:-.04em}
+  .hero-description{font-size:14px}
+  .hero-meta{gap:26px;margin-top:36px;padding-top:22px}
+  .hero-meta strong{font-size:22px}
 
-  .logo {
-    font-size: 24px;
-  }
+  .hero-stage{height:440px}
+  .carousel{width:130px;height:190px;--radius:160px}
+  .hero-ring{width:300px;height:300px}
+  .hero-ring.r2{width:400px;height:400px}
+  .stage-glow{width:340px;height:340px}
+  .stage-base{width:260px;height:52px;bottom:82px}
+  .hero-float{font-size:9.5px;padding:12px 15px;bottom:56px}
 
-  .hero h1 {
-    font-size: 49px;
-  }
+  .intro{padding:80px 0}
+  .intro-h{font-size:34px}
+  .intro-num{font-size:220px;right:-12%}
 
-  .hero-description {
-    font-size: 13px;
-  }
+  .h2{font-size:34px}
 
-  .hero-actions {
-    flex-wrap: wrap;
-    gap: 20px;
-  }
+  .step span{font-size:36px}
+  .step{padding:26px 22px 30px}
 
-  .hero-visual {
-    height: 300px;
-  }
+  .about-visual{min-height:340px}
+  .about-note{left:18px;bottom:18px;padding:18px 20px}
+  .about-note strong{font-size:24px}
 
-  .hero-bottom-inner {
-    font-size: 9px;
-  }
+  .project-stage{height:420px}
 
-  .section-heading {
-    letter-spacing: -1.5px;
-  }
+  .team-photo{height:330px;border-radius:170px 170px 18px 18px}
 
-  .intro-main h2 {
-    font-size: 39px;
-  }
+  .contact-inner{border-radius:28px}
+  .contact-orb{width:190px;height:190px}
+  .contact-orb .core{width:116px;height:116px;font-size:11.5px}
 
-  .focus-item h3 {
-    font-size: 19px;
-  }
+  .footer-top{grid-template-columns:1fr;gap:36px}
+  .footer-brand p{max-width:none}
+}
 
-  .opportunity-side {
-    grid-template-columns: 1fr;
-    grid-template-rows: 220px 220px;
+@media(prefers-reduced-motion:reduce){
+  *,
+  *::before,
+  *::after{
+    animation-duration:.001ms !important;
+    animation-iteration-count:1 !important;
+    transition-duration:.001ms !important;
   }
-
-  .about-image-wrap,
-  .about-image-wrap img {
-    height: 330px;
-    min-height: 330px;
-  }
-
-  .project-details {
-    padding: 35px 25px;
-  }
-
-  .project-meta {
-    gap: 20px;
-  }
-
-  .global-visual,
-  .global-visual img {
-    height: 300px;
-    min-height: 300px;
-  }
-
-  .global-stat {
-    left: 10px;
-    bottom: 15px;
-  }
-
-  .principle-grid,
-  .team-grid,
-  .insight-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .principle {
-    min-height: auto;
-  }
-
-  .team-photo {
-    height: 330px;
-  }
-
-  .impact-stat strong {
-    font-size: 34px;
-  }
-
-  .contact-inner {
-    padding: 40px 25px;
-  }
-
-  .contact-content h2 {
-    font-size: 39px;
-  }
-
-  .footer-top {
-    grid-template-columns: 1fr 1fr;
-    gap: 40px 20px;
-  }
-
-  .footer-brand {
-    grid-column: 1 / -1;
-  }
-
-  .footer-bottom {
-    flex-direction: column;
-    align-items: flex-start;
-    line-height: 1.8;
-  }
-
-  .footer-legal {
-    flex-wrap: wrap;
-    gap: 15px;
-  }
+  .reveal{opacity:1;transform:none}
 }
 </style>
 </head>
 
 <body>
 
-<!-- HEADER -->
-<header>
-  <div class="container navbar">
-    <a href="index.html" class="logo">FOM<span>TAX</span></a>
+<div class="progress" id="progress"></div>
 
-    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
-      ☰
-    </button>
+<!-- ============================ HEADER ============================ -->
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="index.html" class="brand"><b>FOM</b><span>TAX</span></a>
 
-    <nav class="nav-links" id="navLinks">
+    <nav class="nav">
       <a href="about.html">About</a>
       <a href="what-we-do.html">What we do</a>
       <a href="our-approach.html">Our approach</a>
@@ -1691,19 +1757,35 @@ footer {
       <a href="insights.html">Insights</a>
       <a href="contact.html" class="nav-cta">Let's talk ↗</a>
     </nav>
+
+    <button class="burger" id="burger" aria-label="Toggle navigation" aria-expanded="false">☰</button>
   </div>
 </header>
 
+<!-- mobile menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="about.html"><i>01</i>About</a>
+  <a href="what-we-do.html"><i>02</i>What we do</a>
+  <a href="our-approach.html"><i>03</i>Our approach</a>
+  <a href="projects.html"><i>04</i>Projects</a>
+  <a href="our-people.html"><i>05</i>Our people</a>
+  <a href="insights.html"><i>06</i>Insights</a>
+  <a href="contact.html"><i>07</i>Let's talk ↗</a>
+</div>
+
 <main>
 
-<!-- HERO -->
+<!-- ============================ HERO ============================ -->
 <section class="hero" id="home">
-  <div class="container hero-inner">
+  <div class="wrap hero-inner">
 
     <div class="hero-content">
       <div class="hero-eyebrow">Investment. Development. Growth.</div>
 
-      <h1>Capital for <span>what's next.</span></h1>
+      <h1>
+        <span class="line">Capital for</span>
+        <span class="line">what's <em>next.</em></span>
+      </h1>
 
       <p class="hero-description">
         FOMTAX invests in companies, businesses, real estate and infrastructure.
@@ -1712,51 +1794,91 @@ footer {
       </p>
 
       <div class="hero-actions">
-        <a href="what-we-do.html" class="blue-button">Explore what we do <span class="arrow">↗</span></a>
-        <a href="about.html" class="hero-text-link">Discover FOMTAX</a>
+        <a href="what-we-do.html" class="btn">Explore what we do <span class="arrow">↗</span></a>
+        <a href="about.html" class="btn-ghost">Discover FOMTAX <span>→</span></a>
+      </div>
+
+      <div class="hero-meta">
+        <div>
+          <strong>04</strong>
+          <span>Focus areas</span>
+        </div>
+        <div>
+          <strong>06</strong>
+          <span>Guiding principles</span>
+        </div>
+        <div>
+          <strong>01</strong>
+          <span>Shared ambition</span>
+        </div>
       </div>
     </div>
 
-    <div class="hero-visual">
-      <div class="hero-image active">
-        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=2000&q=90" alt="Modern commercial buildings">
+    <div class="hero-stage" id="heroStage">
+      <div class="stage-glow"></div>
+      <div class="stage-base"></div>
+
+      <div class="hero-ring"></div>
+      <div class="hero-ring r2"></div>
+
+      <div class="carousel-tilt" id="carouselTilt">
+        <div class="carousel">
+          <div class="carousel-face">
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=90" alt="Modern commercial buildings">
+          </div>
+          <div class="carousel-face">
+            <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=900&q=90" alt="Contemporary architecture">
+          </div>
+          <div class="carousel-face">
+            <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=900&q=90" alt="City skyline">
+          </div>
+          <div class="carousel-face">
+            <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=90" alt="Modern business office">
+          </div>
+          <div class="carousel-face">
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=900&q=90" alt="Urban infrastructure">
+          </div>
+          <div class="carousel-face">
+            <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=900&q=90" alt="Corporate workspace">
+          </div>
+        </div>
       </div>
 
-      <div class="hero-image">
-        <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=2000&q=90" alt="Contemporary architecture">
-      </div>
-
-      <div class="hero-image">
-        <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=2000&q=90" alt="City skyline">
-      </div>
-
-      <div class="hero-image-label">Building opportunities. Creating value.</div>
+      <div class="hero-float">Building opportunities. Creating value.</div>
     </div>
 
   </div>
 
-  <div class="hero-bottom">
-    <div class="container hero-bottom-inner">
-      <strong>Investment</strong>
-      <span>01 — 04</span>
-      <strong>Development</strong>
-      <span>Long-term value</span>
+  <div class="ticker">
+    <div class="ticker-track">
+      <div class="ticker-group">
+        <span>Investment</span><i>✦</i>
+        <span>01 — 04</span><i>✦</i>
+        <span>Development</span><i>✦</i>
+        <span>Long-term value</span><i>✦</i>
+      </div>
+      <div class="ticker-group" aria-hidden="true">
+        <span>Investment</span><i>✦</i>
+        <span>01 — 04</span><i>✦</i>
+        <span>Development</span><i>✦</i>
+        <span>Long-term value</span><i>✦</i>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- INTRODUCTION -->
-<section class="introduction" id="introduction">
-  <div class="container intro-grid">
-
-    <div class="intro-side reveal">
-      <span class="section-label">Who we are</span>
-      <div class="intro-number">01</div>
+<!-- ============================ INTRODUCTION ============================ -->
+<section class="intro" id="introduction">
+  <div class="wrap">
+    <div class="intro-top reveal">
+      <span class="label">Who we are</span>
     </div>
 
-    <div class="intro-main reveal">
-      <h2>We invest in ideas, businesses and projects that <span>move the future forward.</span></h2>
+    <h2 class="intro-h reveal">
+      We invest in ideas, businesses and projects that <em>move the future forward.</em>
+    </h2>
 
+    <div class="intro-bottom reveal">
       <p>
         At FOMTAX, we believe meaningful growth comes from recognising
         opportunity, investing with purpose and building strong partnerships.
@@ -1765,25 +1887,23 @@ footer {
         create lasting value.
       </p>
 
-      <div class="intro-bottom">
-        <a href="about.html" class="blue-button">More about FOMTAX <span class="arrow">↗</span></a>
-      </div>
+      <a href="about.html" class="btn">More about FOMTAX <span class="arrow">↗</span></a>
     </div>
-
   </div>
+
+  <div class="intro-num" aria-hidden="true">01</div>
 </section>
 
-<!-- INVESTMENT FOCUS -->
+<!-- ============================ FOCUS ============================ -->
 <section class="focus" id="focus">
-  <div class="container">
+  <div class="wrap">
 
-    <div class="focus-header reveal">
+    <div class="focus-head reveal">
       <div>
-        <span class="section-label">Our areas of focus</span>
-        <h2 class="section-heading">Where we see <span>opportunity.</span></h2>
+        <span class="label">Our areas of focus</span>
+        <h2 class="h2">Where we see <em>opportunity.</em></h2>
       </div>
-
-      <p>
+      <p class="lead">
         We identify opportunities across industries and invest in the people,
         businesses and projects with the potential to create meaningful growth.
       </p>
@@ -1835,15 +1955,16 @@ footer {
   </div>
 </section>
 
-<!-- APPROACH -->
-<section class="approach" id="approach">
-  <div class="container approach-grid">
+<!-- ============================ APPROACH ============================ -->
+<section class="approach is-dark" id="approach">
+  <div class="wrap">
 
-    <div class="approach-intro reveal">
-      <span class="section-label">How we work</span>
-      <h2 class="section-heading">A thoughtful approach to <span>lasting growth.</span></h2>
-
-      <p class="approach-copy">
+    <div class="approach-head reveal">
+      <div>
+        <span class="label">How we work</span>
+        <h2 class="h2">A thoughtful approach to <em>lasting growth.</em></h2>
+      </div>
+      <p class="lead">
         We approach every opportunity with a long-term perspective. By
         understanding the fundamentals, working with the right partners and
         focusing on execution, we aim to create value that extends beyond
@@ -1851,68 +1972,58 @@ footer {
       </p>
     </div>
 
-    <div class="approach-steps">
+    <div class="steps">
 
-      <div class="approach-step reveal">
+      <div class="step reveal">
         <span>01</span>
-        <div>
-          <h3>Identify</h3>
-          <p>We seek out promising companies, projects and opportunities with clear potential.</p>
-        </div>
+        <h3>Identify</h3>
+        <p>We seek out promising companies, projects and opportunities with clear potential.</p>
       </div>
 
-      <div class="approach-step reveal">
+      <div class="step reveal">
         <span>02</span>
-        <div>
-          <h3>Evaluate</h3>
-          <p>We assess fundamentals, understand risks and consider the potential for long-term value.</p>
-        </div>
+        <h3>Evaluate</h3>
+        <p>We assess fundamentals, understand risks and consider the potential for long-term value.</p>
       </div>
 
-      <div class="approach-step reveal">
+      <div class="step reveal">
         <span>03</span>
-        <div>
-          <h3>Partner</h3>
-          <p>We build relationships with capable people and organisations who share our ambitions.</p>
-        </div>
+        <h3>Partner</h3>
+        <p>We build relationships with capable people and organisations who share our ambitions.</p>
       </div>
 
-      <div class="approach-step reveal">
+      <div class="step reveal">
         <span>04</span>
-        <div>
-          <h3>Build and grow</h3>
-          <p>We support development, strengthen businesses and work towards sustainable progress.</p>
-        </div>
+        <h3>Build and grow</h3>
+        <p>We support development, strengthen businesses and work towards sustainable progress.</p>
       </div>
 
     </div>
   </div>
 </section>
 
-<!-- OPPORTUNITIES -->
+<!-- ============================ OPPORTUNITIES ============================ -->
 <section class="opportunities" id="opportunities">
-  <div class="container">
+  <div class="wrap">
 
-    <div class="opportunities-top reveal">
+    <div class="opp-head reveal">
       <div>
-        <span class="section-label">Our opportunities</span>
-        <h2 class="section-heading">Investing across <span>connected industries.</span></h2>
+        <span class="label">Our opportunities</span>
+        <h2 class="h2">Investing across <em>connected industries.</em></h2>
       </div>
-
-      <p>
+      <p class="lead">
         Our investment interests are connected by one ambition:
         to support growth, strengthen businesses and develop opportunities
         that can deliver lasting results.
       </p>
     </div>
 
-    <div class="opportunity-grid">
+    <div class="opp-grid">
 
-      <div class="opportunity-feature reveal">
+      <div class="opp-card big reveal">
         <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=85" alt="Commercial property development">
-
-        <div class="opportunity-feature-content">
-          <span>01 / Property and development</span>
+        <div class="opp-content">
+          <span class="tag">01 / Property and development</span>
           <h3>Real estate with a long-term perspective.</h3>
           <p>
             Supporting property opportunities and development projects
@@ -1921,125 +2032,112 @@ footer {
         </div>
       </div>
 
-      <div class="opportunity-side">
-
-        <div class="opportunity-small reveal">
-          <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1000&q=85" alt="Modern business office">
-          <div class="opportunity-small-content">
-            <span>02 / Business</span>
-            <h3>Backing business growth.</h3>
-          </div>
+      <div class="opp-card mid reveal">
+        <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1000&q=85" alt="Modern business office">
+        <div class="opp-content">
+          <span class="tag">02 / Business</span>
+          <h3>Backing business growth.</h3>
         </div>
-
-        <div class="opportunity-small reveal">
-          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1000&q=85" alt="Urban infrastructure">
-          <div class="opportunity-small-content">
-            <span>03 / Infrastructure</span>
-            <h3>Building essential foundations.</h3>
-          </div>
-        </div>
-
       </div>
+
+      <div class="opp-card small reveal">
+        <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1000&q=85" alt="Urban infrastructure">
+        <div class="opp-content">
+          <span class="tag">03 / Infrastructure</span>
+          <h3>Building essential foundations.</h3>
+        </div>
+      </div>
+
     </div>
   </div>
 </section>
 
-<!-- ABOUT -->
+<!-- ============================ ABOUT ============================ -->
 <section class="about" id="about">
-  <div class="container about-grid">
 
-    <div class="about-image-wrap reveal">
-      <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1200&q=85" alt="Modern corporate workspace">
+  <div class="about-visual reveal">
+    <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1400&q=85" alt="Modern corporate workspace">
 
-      <div class="about-image-note">
-        <strong>FOMTAX</strong>
-        <span>Creating value through investment, partnerships and development.</span>
-      </div>
+    <div class="about-note">
+      <strong>FOMTAX</strong>
+      <span>Creating value through investment, partnerships and development.</span>
     </div>
-
-    <div class="about-content reveal">
-      <span class="section-label">About FOMTAX</span>
-
-      <h2 class="section-heading">Driven by opportunity. <span>Focused on value.</span></h2>
-
-      <p>
-        FOMTAX is focused on investment, real estate, infrastructure and
-        long-term value creation. We invest in companies, businesses and
-        projects with the potential to grow, develop and make a meaningful impact.
-      </p>
-
-      <p>
-        Our approach is built around recognising opportunities, forming
-        strategic relationships and supporting the growth of the ventures
-        we work with.
-      </p>
-
-      <p>
-        We believe that sustainable progress comes from a combination of
-        thoughtful investment, strong partnerships and a clear vision
-        for the future.
-      </p>
-
-      <a href="contact.html" class="blue-button">Connect with us <span class="arrow">↗</span></a>
-    </div>
-
   </div>
+
+  <div class="about-body reveal">
+    <span class="label">About FOMTAX</span>
+
+    <h2 class="h2">Driven by opportunity. <em>Focused on value.</em></h2>
+
+    <p>
+      FOMTAX is focused on investment, real estate, infrastructure and
+      long-term value creation. We invest in companies, businesses and
+      projects with the potential to grow, develop and make a meaningful impact.
+    </p>
+
+    <p>
+      Our approach is built around recognising opportunities, forming
+      strategic relationships and supporting the growth of the ventures
+      we work with.
+    </p>
+
+    <p>
+      We believe that sustainable progress comes from a combination of
+      thoughtful investment, strong partnerships and a clear vision
+      for the future.
+    </p>
+
+    <a href="contact.html" class="btn">Connect with us <span class="arrow">↗</span></a>
+  </div>
+
 </section>
 
-<!-- PROJECTS -->
+<!-- ============================ PROJECTS ============================ -->
 <section class="projects" id="projects">
-  <div class="container">
-
-    <div class="projects-heading reveal">
-      <div>
-        <span class="section-label">Our work</span>
-        <h2 class="section-heading">Turning potential into <span>progress.</span></h2>
-      </div>
+  <div class="wrap">
+    <div class="projects-head reveal">
+      <span class="label">Our work</span>
+      <h2 class="h2">Turning potential into <em>progress.</em></h2>
     </div>
+  </div>
 
-    <div class="project-feature reveal">
+  <div class="project-stage reveal">
+    <img data-parallax src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1800&q=90" alt="Contemporary business district">
 
-      <div class="project-image">
-        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1400&q=90" alt="Contemporary business district">
-      </div>
+    <div class="project-panel">
+      <span class="label">Investment and development</span>
 
-      <div class="project-details">
-        <span class="section-label">Investment and development</span>
+      <h3>Creating opportunities that stand the test of time.</h3>
 
-        <h3>Creating opportunities that stand the test of time.</h3>
+      <p>
+        From business investments to real estate and infrastructure,
+        we focus on opportunities that can generate long-term value.
+        Our work is guided by a commitment to strategic thinking,
+        collaboration and sustainable growth.
+      </p>
 
-        <p>
-          From business investments to real estate and infrastructure,
-          we focus on opportunities that can generate long-term value.
-          Our work is guided by a commitment to strategic thinking,
-          collaboration and sustainable growth.
-        </p>
-
-        <div class="project-meta">
-          <div>
-            <span>Focus</span>
-            <strong>Long-term value</strong>
-          </div>
-
-          <div>
-            <span>Approach</span>
-            <strong>Strategic investment</strong>
-          </div>
+      <div class="project-meta">
+        <div>
+          <span>Focus</span>
+          <strong>Long-term value</strong>
         </div>
-
+        <div>
+          <span>Approach</span>
+          <strong>Strategic investment</strong>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- GLOBAL REACH -->
+<!-- ============================ GLOBAL ============================ -->
 <section class="global" id="global">
-  <div class="container global-grid">
+  <div class="wrap global-grid">
 
     <div class="global-content reveal">
-      <span class="section-label">Our perspective</span>
+      <span class="label">Our perspective</span>
 
-      <h2 class="section-heading">Thinking beyond <span>boundaries.</span></h2>
+      <h2 class="h2">Thinking beyond <em>boundaries.</em></h2>
 
       <p>
         Opportunities can emerge across markets, industries and regions.
@@ -2047,35 +2145,44 @@ footer {
         partnerships and investments that align with our long-term objectives.
       </p>
 
-      <p style="margin-top:18px;">
+      <p>
         By connecting ideas, resources and expertise, we aim to support
         ventures that contribute to business development and wider economic progress.
       </p>
     </div>
 
     <div class="global-visual reveal">
-      <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1200&q=85" alt="Business professionals collaborating">
+
+      <div class="orbits">
+        <div class="orbit o1"></div>
+        <div class="orbit o2"></div>
+        <div class="orbit o3"></div>
+      </div>
+
+      <div class="globe">
+        <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1200&q=85" alt="Business professionals collaborating">
+      </div>
 
       <div class="global-stat">
         <strong>Global</strong>
         <span>A broader perspective on opportunity.</span>
       </div>
+
     </div>
 
   </div>
 </section>
 
-<!-- IMPACT -->
-<section class="impact" id="impact">
-  <div class="container">
+<!-- ============================ IMPACT ============================ -->
+<section class="impact is-dark" id="impact">
+  <div class="wrap">
 
-    <div class="impact-header reveal">
+    <div class="impact-head reveal">
       <div>
-        <span class="section-label">Our ambition</span>
-        <h2 class="section-heading">Growth that creates <span>lasting impact.</span></h2>
+        <span class="label">Our ambition</span>
+        <h2 class="h2">Growth that creates <em>lasting impact.</em></h2>
       </div>
-
-      <p>
+      <p class="lead">
         We look beyond immediate outcomes, focusing on the potential
         for businesses, projects and partnerships to create enduring value.
       </p>
@@ -2107,17 +2214,16 @@ footer {
   </div>
 </section>
 
-<!-- PRINCIPLES -->
+<!-- ============================ PRINCIPLES ============================ -->
 <section class="principles" id="principles">
-  <div class="container">
+  <div class="wrap">
 
-    <div class="principles-top reveal">
+    <div class="principles-head reveal">
       <div>
-        <span class="section-label">What guides us</span>
-        <h2 class="section-heading">The principles behind <span>our decisions.</span></h2>
+        <span class="label">What guides us</span>
+        <h2 class="h2">The principles behind <em>our decisions.</em></h2>
       </div>
-
-      <p>
+      <p class="lead">
         Every opportunity we pursue is considered through a set of principles
         that guide how we invest, collaborate and work towards sustainable growth.
       </p>
@@ -2125,7 +2231,7 @@ footer {
 
     <div class="principle-grid">
 
-      <div class="principle reveal">
+      <div class="principle reveal" data-tilt>
         <span class="principle-number">01 / PURPOSE</span>
         <h3>Purposeful investment</h3>
         <p>
@@ -2134,7 +2240,7 @@ footer {
         </p>
       </div>
 
-      <div class="principle reveal">
+      <div class="principle reveal" data-tilt>
         <span class="principle-number">02 / INTEGRITY</span>
         <h3>Integrity and trust</h3>
         <p>
@@ -2143,7 +2249,7 @@ footer {
         </p>
       </div>
 
-      <div class="principle reveal">
+      <div class="principle reveal" data-tilt>
         <span class="principle-number">03 / VISION</span>
         <h3>Long-term vision</h3>
         <p>
@@ -2152,7 +2258,7 @@ footer {
         </p>
       </div>
 
-      <div class="principle reveal">
+      <div class="principle reveal" data-tilt>
         <span class="principle-number">04 / PARTNERSHIP</span>
         <h3>Working together</h3>
         <p>
@@ -2161,7 +2267,7 @@ footer {
         </p>
       </div>
 
-      <div class="principle reveal">
+      <div class="principle reveal" data-tilt>
         <span class="principle-number">05 / GROWTH</span>
         <h3>Continuous development</h3>
         <p>
@@ -2170,7 +2276,7 @@ footer {
         </p>
       </div>
 
-      <div class="principle reveal">
+      <div class="principle reveal" data-tilt>
         <span class="principle-number">06 / IMPACT</span>
         <h3>Creating lasting value</h3>
         <p>
@@ -2183,17 +2289,16 @@ footer {
   </div>
 </section>
 
-<!-- TEAM -->
+<!-- ============================ TEAM ============================ -->
 <section class="team" id="team">
-  <div class="container">
+  <div class="wrap">
 
-    <div class="team-heading reveal">
+    <div class="team-head reveal">
       <div>
-        <span class="section-label">Our people</span>
-        <h2 class="section-heading">People behind <span>the vision.</span></h2>
+        <span class="label">Our people</span>
+        <h2 class="h2">People behind <em>the vision.</em></h2>
       </div>
-
-      <p>
+      <p class="lead">
         Strong businesses and successful projects are built by people.
         We value expertise, collaboration and shared ambition.
       </p>
@@ -2235,68 +2340,79 @@ footer {
   </div>
 </section>
 
-<!-- INSIGHTS -->
+<!-- ============================ INSIGHTS ============================ -->
 <section class="insights" id="insights">
-  <div class="container">
+  <div class="wrap">
 
-    <div class="insights-heading reveal">
+    <div class="insights-head reveal">
       <div>
-        <span class="section-label">Ideas and perspectives</span>
-        <h2 class="section-heading">Thinking about <span>what's next.</span></h2>
+        <span class="label">Ideas and perspectives</span>
+        <h2 class="h2">Thinking about <em>what's next.</em></h2>
       </div>
-
-      <a href="contact.html" class="blue-button">Start a conversation <span class="arrow">↗</span></a>
+      <a href="contact.html" class="btn">Start a conversation <span class="arrow">↗</span></a>
     </div>
 
-    <div class="insight-grid">
+    <div class="insight-list">
 
-      <article class="insight-card reveal">
-        <div class="insight-image">
-          <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=85" alt="Business district">
+      <article class="insight-row reveal">
+        <span class="insight-num">01</span>
+        <div class="insight-img">
+          <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=700&q=85" alt="Business district">
         </div>
-        <span class="insight-category">Investment</span>
-        <h3>Recognising opportunities for long-term business growth.</h3>
-        <p>
-          Understanding the potential behind companies and the role
-          strategic investment can play in their development.
-        </p>
+        <div class="insight-body">
+          <span class="insight-cat">Investment</span>
+          <h3>Recognising opportunities for long-term business growth.</h3>
+          <p>
+            Understanding the potential behind companies and the role
+            strategic investment can play in their development.
+          </p>
+        </div>
+        <span class="insight-arrow">↗</span>
       </article>
 
-      <article class="insight-card reveal">
-        <div class="insight-image">
-          <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=900&q=85" alt="Modern architecture">
+      <article class="insight-row reveal">
+        <span class="insight-num">02</span>
+        <div class="insight-img">
+          <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=700&q=85" alt="Modern architecture">
         </div>
-        <span class="insight-category">Real estate</span>
-        <h3>Building value through thoughtful property development.</h3>
-        <p>
-          Exploring how careful planning and long-term thinking
-          contribute to meaningful development.
-        </p>
+        <div class="insight-body">
+          <span class="insight-cat">Real estate</span>
+          <h3>Building value through thoughtful property development.</h3>
+          <p>
+            Exploring how careful planning and long-term thinking
+            contribute to meaningful development.
+          </p>
+        </div>
+        <span class="insight-arrow">↗</span>
       </article>
 
-      <article class="insight-card reveal">
-        <div class="insight-image">
-          <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=85" alt="Business collaboration">
+      <article class="insight-row reveal">
+        <span class="insight-num">03</span>
+        <div class="insight-img">
+          <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=700&q=85" alt="Business collaboration">
         </div>
-        <span class="insight-category">Partnerships</span>
-        <h3>The importance of strategic relationships in business.</h3>
-        <p>
-          How collaboration, shared ambition and complementary expertise
-          can unlock new opportunities.
-        </p>
+        <div class="insight-body">
+          <span class="insight-cat">Partnerships</span>
+          <h3>The importance of strategic relationships in business.</h3>
+          <p>
+            How collaboration, shared ambition and complementary expertise
+            can unlock new opportunities.
+          </p>
+        </div>
+        <span class="insight-arrow">↗</span>
       </article>
 
     </div>
   </div>
 </section>
 
-<!-- CONTACT -->
+<!-- ============================ CONTACT ============================ -->
 <section class="contact" id="contact">
-  <div class="container">
+  <div class="wrap">
 
     <div class="contact-inner reveal">
       <div class="contact-content">
-        <span class="section-label">Let's connect</span>
+        <span class="label">Let's connect</span>
 
         <h2>Have an opportunity in mind?</h2>
 
@@ -2307,9 +2423,18 @@ footer {
         </p>
       </div>
 
-      <a href="mailto:info@fomtax.com" class="blue-button">
-        Get in touch <span class="arrow">↗</span>
+      <a href="mailto:info@fomtax.com" class="contact-orb" aria-label="Get in touch">
+        <svg class="orb-ring" viewBox="0 0 240 240" aria-hidden="true">
+          <defs>
+            <path id="orbPath" d="M120,120 m-92,0 a92,92 0 1,1 184,0 a92,92 0 1,1 -184,0"/>
+          </defs>
+          <text>
+            <textPath href="#orbPath" startOffset="0">LET'S CONNECT · LET'S CONNECT · LET'S CONNECT · LET'S CONNECT · </textPath>
+          </text>
+        </svg>
+        <span class="core">Get in touch<b>↗</b></span>
       </a>
+
     </div>
 
   </div>
@@ -2317,14 +2442,14 @@ footer {
 
 </main>
 
-<!-- FOOTER -->
+<!-- ============================ FOOTER ============================ -->
 <footer>
-  <div class="container">
+  <div class="wrap">
 
     <div class="footer-top">
 
       <div class="footer-brand">
-        <a href="index.html" class="logo">FOM<span>TAX</span></a>
+        <a href="index.html" class="brand"><b>FOM</b><span>TAX</span></a>
 
         <p>
           Investing in companies, businesses and projects.
@@ -2333,7 +2458,7 @@ footer {
         </p>
       </div>
 
-      <div class="footer-column">
+      <div class="footer-col">
         <h4>Explore</h4>
         <a href="about.html">About FOMTAX</a>
         <a href="what-we-do.html">What we do</a>
@@ -2342,7 +2467,7 @@ footer {
         <a href="our-people.html">Our people</a>
       </div>
 
-      <div class="footer-column">
+      <div class="footer-col">
         <h4>Our interests</h4>
         <a href="what-we-do.html">Business investment</a>
         <a href="what-we-do.html">Real estate</a>
@@ -2350,7 +2475,7 @@ footer {
         <a href="what-we-do.html">Strategic partnerships</a>
       </div>
 
-      <div class="footer-column">
+      <div class="footer-col">
         <h4>Get in touch</h4>
         <a href="mailto:info@fomtax.com">Email us</a>
         <a href="contact.html">Start a conversation</a>
@@ -2359,6 +2484,8 @@ footer {
       </div>
 
     </div>
+
+    <div class="footer-word" aria-hidden="true">FOMTAX</div>
 
     <div class="footer-bottom">
       <span>© <span id="year"></span> FOMTAX. All rights reserved.</span>
@@ -2375,62 +2502,157 @@ footer {
 </footer>
 
 <script>
-/* MOBILE NAVIGATION */
+/* ============================================================
+   HEADER SCROLL STATE
+   ============================================================ */
+const header = document.getElementById('siteHeader');
+let lastScroll = 0;
 
-const menuToggle = document.getElementById("menuToggle");
-const navLinks = document.getElementById("navLinks");
+function updateHeader(){
+  if(window.scrollY > 40) header.classList.add('scrolled');
+  else header.classList.remove('scrolled');
+}
+updateHeader();
+window.addEventListener('scroll', updateHeader, {passive:true});
 
-menuToggle.addEventListener("click", () => {
-  const isOpen = navLinks.classList.toggle("open");
-  menuToggle.setAttribute("aria-expanded", isOpen);
-  menuToggle.innerHTML = isOpen ? "&times;" : "☰";
+/* ============================================================
+   SCROLL PROGRESS BAR
+   ============================================================ */
+const progressBar = document.getElementById('progress');
+let progressTicking = false;
+
+function updateProgress(){
+  const h = document.documentElement.scrollHeight - window.innerHeight;
+  const p = h > 0 ? (window.scrollY / h) * 100 : 0;
+  progressBar.style.width = p + '%';
+  progressTicking = false;
+}
+
+window.addEventListener('scroll', () => {
+  if(!progressTicking){
+    progressTicking = true;
+    requestAnimationFrame(updateProgress);
+  }
+}, {passive:true});
+updateProgress();
+
+/* ============================================================
+   MOBILE MENU
+   ============================================================ */
+const burger = document.getElementById('burger');
+const mobileMenu = document.getElementById('mobileMenu');
+
+burger.addEventListener('click', () => {
+  const open = mobileMenu.classList.toggle('open');
+  document.body.classList.toggle('menu-open', open);
+  burger.setAttribute('aria-expanded', open);
+  burger.innerHTML = open ? '&times;' : '☰';
+  document.body.style.overflow = open ? 'hidden' : '';
 });
 
-document.querySelectorAll(".nav-links a").forEach(link => {
-  link.addEventListener("click", () => {
-    navLinks.classList.remove("open");
-    menuToggle.setAttribute("aria-expanded", "false");
-    menuToggle.innerHTML = "☰";
+mobileMenu.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click', () => {
+    mobileMenu.classList.remove('open');
+    document.body.classList.remove('menu-open');
+    document.body.style.overflow = '';
+    burger.setAttribute('aria-expanded', 'false');
+    burger.innerHTML = '☰';
   });
 });
 
-/* HERO IMAGE SLIDER */
-
-const heroImages = document.querySelectorAll(".hero-image");
-let currentHeroImage = 0;
-
-function changeHeroImage() {
-  heroImages[currentHeroImage].classList.remove("active");
-
-  currentHeroImage = (currentHeroImage + 1) % heroImages.length;
-
-  heroImages[currentHeroImage].classList.add("active");
-}
-
-setInterval(changeHeroImage, 5000);
-
-/* SCROLL REVEAL */
-
-const revealElements = document.querySelectorAll(".reveal");
+/* ============================================================
+   SCROLL REVEAL
+   ============================================================ */
+const revealEls = document.querySelectorAll('.reveal');
 
 const revealObserver = new IntersectionObserver((entries) => {
   entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add("visible");
+    if(entry.isIntersecting){
+      entry.target.classList.add('visible');
       revealObserver.unobserve(entry.target);
     }
   });
-}, {
-  threshold: 0.12
+}, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+revealEls.forEach(el => revealObserver.observe(el));
+
+/* ============================================================
+   3D TILT ON PRINCIPLE CARDS
+   ============================================================ */
+document.querySelectorAll('[data-tilt]').forEach(card => {
+  card.addEventListener('mousemove', (e) => {
+    const r = card.getBoundingClientRect();
+    const x = (e.clientX - r.left) / r.width - 0.5;
+    const y = (e.clientY - r.top) / r.height - 0.5;
+    card.style.transform =
+      `perspective(900px) rotateY(${x * 9}deg) rotateX(${-y * 9}deg) translateY(-6px)`;
+  });
+
+  card.addEventListener('mouseleave', () => {
+    card.style.transform = '';
+  });
 });
 
-revealElements.forEach(element => {
-  revealObserver.observe(element);
+/* ============================================================
+   HERO CAROUSEL — MOUSE PARALLAX TILT
+   ============================================================ */
+const heroStage = document.getElementById('heroStage');
+const carouselTilt = document.getElementById('carouselTilt');
+
+if(heroStage && carouselTilt){
+  heroStage.addEventListener('mousemove', (e) => {
+    const r = heroStage.getBoundingClientRect();
+    const x = (e.clientX - r.left) / r.width - 0.5;
+    const y = (e.clientY - r.top) / r.height - 0.5;
+    carouselTilt.style.setProperty('--tiltX', (-y * 9).toFixed(2) + 'deg');
+    carouselTilt.style.setProperty('--tiltY', (x * 12).toFixed(2) + 'deg');
+  });
+
+  heroStage.addEventListener('mouseleave', () => {
+    carouselTilt.style.setProperty('--tiltX', '0deg');
+    carouselTilt.style.setProperty('--tiltY', '0deg');
+  });
+}
+
+/* ============================================================
+   PARALLAX ON PROJECT STAGE IMAGE
+   ============================================================ */
+const parallaxEls = document.querySelectorAll('[data-parallax]');
+let parallaxTicking = false;
+
+function updateParallax(){
+  const vh = window.innerHeight;
+  parallaxEls.forEach(el => {
+    const r = el.getBoundingClientRect();
+    if(r.bottom > 0 && r.top < vh){
+      const progress = (r.top + r.height / 2 - vh / 2) / vh;
+      el.style.transform = `translateY(${progress * 46}px)`;
+    }
+  });
+  parallaxTicking = false;
+}
+
+window.addEventListener('scroll', () => {
+  if(!parallaxTicking){
+    parallaxTicking = true;
+    requestAnimationFrame(updateParallax);
+  }
+}, {passive:true});
+updateParallax();
+
+/* ============================================================
+   COPYRIGHT YEAR
+   ============================================================ */
+document.getElementById('year').textContent = new Date().getFullYear();
+
+/* ============================================================
+   PAUSE HEAVY ANIMATIONS WHEN TAB HIDDEN
+   ============================================================ */
+document.addEventListener('visibilitychange', () => {
+  const state = document.hidden ? 'paused' : 'running';
+  document.querySelectorAll('.carousel, .hero-ring, .orbit, .orb-ring, .ticker-track')
+    .forEach(el => { el.style.animationPlayState = state; });
 });
-
-/* AUTOMATIC COPYRIGHT YEAR */
-
-document.getElementById("year").textContent = new Date().getFullYear();
 </script>
 
 </body>
